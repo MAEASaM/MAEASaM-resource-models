@@ -717,7 +717,7 @@
                     "edgeid": "530d2744-40a0-4f75-87c5-5d2e67ba76aa",
                     "graph_id": "aa6f74eb-1cc3-405a-b36e-ad9c1342b1bb",
                     "name": null,
-                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P67_refers_to",
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P75i_is_possessed_by",
                     "rangenode_id": "e1a767a6-3f4c-41a5-8951-d72c78a359b8",
                     "source_identifier_id": null
                 },
@@ -1851,7 +1851,7 @@
                     "nodeid": "7830ecec-03a7-4a8a-88b8-e551dc30e6c8",
                     "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
                     "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
-                    "sortorder": 0,
+                    "sortorder": 1,
                     "source_identifier_id": null,
                     "sourcebranchpublication_id": null
                 },
@@ -1885,9 +1885,9 @@
                     "name": "Rights holder",
                     "nodegroup_id": "34046ff4-61e7-4c7c-ab43-b9b3ba596b91",
                     "nodeid": "e1a767a6-3f4c-41a5-8951-d72c78a359b8",
-                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E1_CRM_Entity",
-                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P67_refers_to",
-                    "sortorder": 0,
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E39_Actor",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P75i_is_possessed_by",
+                    "sortorder": 2,
                     "source_identifier_id": null,
                     "sourcebranchpublication_id": null
                 },
@@ -1912,7 +1912,7 @@
                     "nodeid": "8978b4aa-f73d-43dd-a5de-9250506cae27",
                     "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E62_String",
                     "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P3_has_note",
-                    "sortorder": 0,
+                    "sortorder": 3,
                     "source_identifier_id": null,
                     "sourcebranchpublication_id": null
                 },
@@ -1937,7 +1937,7 @@
                     "nodeid": "201c2bc4-b772-4b0e-abb2-317b95ea4cf3",
                     "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E62_String",
                     "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P3_has_note",
-                    "sortorder": 0,
+                    "sortorder": 4,
                     "source_identifier_id": null,
                     "sourcebranchpublication_id": null
                 }

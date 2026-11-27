@@ -2279,7 +2279,7 @@
                     "edgeid": "9dc151d6-1a8f-41c4-aff6-faae18ec45bf",
                     "graph_id": "15bb7d39-f1f1-44f5-bcf5-37029ff5f53e",
                     "name": null,
-                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P67_refers_to",
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P75i_is_possessed_by",
                     "rangenode_id": "190fddfa-9f89-4552-a93e-69c6499f31a7"
                 },
                 {
@@ -2633,7 +2633,7 @@
                     "nodeid": "1cc66d73-6559-11f0-a406-00505683efec",
                     "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
                     "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
-                    "sortorder": 0,
+                    "sortorder": 1,
                     "sourcebranchpublication_id": null
                 },
                 {
@@ -4087,7 +4087,7 @@
                     "nodeid": "ff431385-6558-11f0-88c1-00505683efec",
                     "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E62_String",
                     "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P3_has_note",
-                    "sortorder": 0,
+                    "sortorder": 4,
                     "sourcebranchpublication_id": null
                 },
                 {
@@ -4133,7 +4133,7 @@
                     "nodeid": "ffa9389d-6558-11f0-829e-00505683efec",
                     "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E62_String",
                     "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P3_has_note",
-                    "sortorder": 0,
+                    "sortorder": 3,
                     "sourcebranchpublication_id": null
                 },
                 {
@@ -4325,9 +4325,9 @@
                     "name": "Rights holder",
                     "nodegroup_id": "f13b4094-6558-11f0-9e87-00505683efec",
                     "nodeid": "190fddfa-9f89-4552-a93e-69c6499f31a7",
-                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E1_CRM_Entity",
-                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P67_refers_to",
-                    "sortorder": 0,
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E39_Actor",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P75i_is_possessed_by",
+                    "sortorder": 2,
                     "sourcebranchpublication_id": null
                 },
                 {
