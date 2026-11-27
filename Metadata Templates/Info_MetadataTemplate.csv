@@ -1,6 +1,6 @@
 ﻿Arches terminology,Universal terminology,User form,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25
-CIDOC CRM Semantic Node Class,CIDOC CRM Semantic Node Class,,E42 Identifier,,E31 Document,,,,,,,,,,,,,,,E30 Right,,E66 Formation,,,E66 Formation,,
-CIDOC CRM Node Class,CIDOC CRM Node Class,,E42 Identifier,E42 Identifier,E55 Type,E35 Title,E39 Actor,E74 Group,E50 Date,E31 Document,E31 Document,E42 Identifier,E42 Identifier,E42 Identifier,E62 String,E62 String,E51 Contact Point,E56 Language,E62 String,E30 Right,E30 Right,E39 Actor,E62 String,E50 Date,E82 Actor Appellation,E50 Date,E50 Date
+CIDOC CRM Semantic Node Class,CIDOC CRM Semantic Node Class,,E42 Identifier,,E31 Document,,,,,,,,,,,,,,,E30 Right,,E65 Creation,,,E65 Creation,,
+CIDOC CRM Node Class,CIDOC CRM Node Class,,E42 Identifier,E42 Identifier,E55 Type,E35 Title,E62 String,E62 String,E63 Beginning of Existence,E73 Information Object,E31 Document,E42 Identifier,E42 Identifier,E42 Identifier,E62 String,E62 String,E42 Identifier,E56 Language,E62 String,E62 String,E62 String,E39 Actor,E62 String,E52 Time-Span,E39 Actor,E52 Time-Span,E52 Time-Span
 CIDOC CRM Scope note,CIDOC CRM Scope note,,"This class comprises strings or codes assigned to instances of E1 CRM Entity in order to identify them uniquely and permanently within the context of one or more organisations. Such codes are often known as inventory numbers, registration codes, etc. and are typically composed of alphanumeric sequences. The class E42 Identifier is not normally used for machine-generated identifiers used for automated processing unless these are also used by human agent.","This class comprises strings or codes assigned to instances of E1 CRM Entity in order to identify them uniquely and permanently within the context of one or more organisations. Such codes are often known as inventory numbers, registration codes, etc. and are typically composed of alphanumeric sequences. The class E42 Identifier is not normally used for machine-generated identifiers used for automated processing unless these are also used by human agent.","This class comprises concepts denoted by terms from thesauri and controlled vocabularies used to
 characterize and classify instances of CRM classes. Instances of E55 Type represent concepts in
 contrast to instances of E41 Appellation which are used to name instances of CRM classes.
@@ -11,25 +11,22 @@ properties","This class comprises the names assigned to works, such as texts, ar
 such as “chair”, “painting” or “book” (the latter are common nouns that stand for instances of E55
 Type). Titles may be assigned by the creator of the work itself, or by a social group.
 This class also comprises the translations of titles that are used as surrogates for the original titles in
-different social contexts.","This class comprises people, either individually or in groups, who have the potential to perform
-intentional actions of kinds for which someone may be held responsible.
-The CRM does not attempt to model the inadvertent actions of such actors. Individual people should be
-documented as instances of E21 Person, whereas groups should be documented as instances of either
-E74 Group or its subclass E40 Legal Body.","This class comprises any gatherings or organizations of E39 Actors that act collectively or in a similar
-way due to any form of unifying relationship. In the wider sense this class also comprises official
-positions which used to be regarded in certain contexts as one actor, independent of the current holder
-of the office, such as the president of a country. In such cases, it may happen that the Group never had
-more than one member. A joint pseudonym (i.e., a name that seems indicative of an individual but
-that is actually used as a persona by two or more people) is a particular case of E74 Group A gathering of people becomes an E74 Group when it exhibits organizational characteristics usually
-typified by a set of ideas or beliefs held in common, or actions performed together. These might be
-communication, creating some common artifact, a common purpose such as study, worship, business,
-sports, etc. Nationality can be modelled as membership in an E74 Group (cf. HumanML markup).
-Married couples and other concepts of family are regarded as particular examples of E74 Group.","This class comprises specific forms of E49 Time Appellation.
-Dates may vary in their degree of precision.","his class comprises identifiable immaterial items that make propositions about reality.
-These propositions may be expressed in text, graphics, images, audiograms, videograms or by other
-similar means. Documentation databases are regarded as a special case of E31 Document. This class
-should not be confused with the term “document” in Information Technology, which is compatible
-with E73 Information Object.","his class comprises identifiable immaterial items that make propositions about reality.
+different social contexts.","This class comprises the instances of E59 Primitive Values used for documentation such as free text
+strings, bitmaps, vector graphics, etc.
+E62 String is not further elaborated upon within the mode","This class comprises the instances of E59 Primitive Values used for documentation such as free text
+strings, bitmaps, vector graphics, etc.
+E62 String is not further elaborated upon within the mode","This class comprises events that bring into existence any E77 Persistent Item. 
+It may be used for temporal reasoning about things (intellectual products, physical items, groups of people, living beings) beginning to exist; it serves as a hook for determination of a terminus post quem and ante quem.","This class comprises identifiable immaterial items, such as a poems, jokes, data sets, images, texts,
+ multimedia objects, procedural prescriptions, computer program code, algorithm or mathematical
+ formulae, that have an objectively recognizable structure and are documented as single units. The
+ encoding structure known as a ""named graph"" also falls under this class, so that each ""named graph"" is
+ an instance of an E73 Information Object.
+ An E73 Information Object does not depend on a specific physical carrier, which can include human
+ memory, and it can exist on one or more carriers simultaneously.
+ Instances of E73 Information Object of a linguistic nature should be declared as instances of the E33
+ Linguistic Object subclass. Instances of E73 Information Object of a documentary nature should be
+ declared as instances of the E31 Document subclass. Conceptual items such as types and classes are not
+ instances of E73 Information Object, nor are ideas without a reproducible expression","his class comprises identifiable immaterial items that make propositions about reality.
 These propositions may be expressed in text, graphics, images, audiograms, videograms or by other
 similar means. Documentation databases are regarded as a special case of E31 Document. This class
 should not be confused with the term “document” in Information Technology, which is compatible
@@ -37,21 +34,18 @@ with E73 Information Object.","This class comprises strings or codes assigned to
 strings, bitmaps, vector graphics, etc.
 E62 String is not further elaborated upon within the mode","This class comprises the instances of E59 Primitive Values used for documentation such as free text
 strings, bitmaps, vector graphics, etc.
-E62 String is not further elaborated upon within the mode","This class comprises identifiers employed, or understood, by communication services to direct
-communications to an instance of E39 Actor. These include E-mail addresses, telephone numbers, post
-office boxes, Fax numbers, URLs etc. Most postal addresses can be considered both as instances of
-E44 Place Appellation and E51 Contact Point. In such cases the subclass E45 Address should be used. URLs are addresses used by machines to access another machine through an http request. Since the
-accessed machine acts on behalf of the E39 Actor providing the machine, URLs are considered as
-instances of E51 Contact Point to that E39 Actor.","This class is a specialization of E55 Type and comprises the natural languages in the sense of concepts.
+E62 String is not further elaborated upon within the mode","This class comprises strings or codes assigned to instances of E1 CRM Entity in order to identify them uniquely and permanently within the context of one or more organisations. Such codes are often known as inventory numbers, registration codes, etc. and are typically composed of alphanumeric sequences. The class E42 Identifier is not normally used for machine-generated identifiers used for automated processing unless these are also used by human agent.","This class is a specialization of E55 Type and comprises the natural languages in the sense of concepts.
 This type is used categorically in the model without reference to instances of it, i.e. the Model does not
 foresee the description of instances of instances of E56 Language, e.g.: “instances of Mandarin
 Chinese”.
 It is recommended that internationally or nationally agreed codes and terminology are used to denote
 instances of E56 Language, such as those defined in ISO 639:1988","This class comprises the instances of E59 Primitive Values used for documentation such as free text
 strings, bitmaps, vector graphics, etc.
-E62 String is not further elaborated upon within the mode","This class comprises legal privileges concerning material and immaterial things or their derivatives.
-These include reproduction and property rights.","This class comprises legal privileges concerning material and immaterial things or their derivatives.
-These include reproduction and property rights.","This class comprises people, either individually or in groups, who have the potential to perform intentional actions of kinds for which someone may be held responsible.  (Definition of the CIDOC Conceptual Reference Model version 6.2)
+E62 String is not further elaborated upon within the mode","This class comprises the instances of E59 Primitive Values used for documentation such as free text
+strings, bitmaps, vector graphics, etc.
+E62 String is not further elaborated upon within the mode","This class comprises the instances of E59 Primitive Values used for documentation such as free text
+strings, bitmaps, vector graphics, etc.
+E62 String is not further elaborated upon within the mode","This class comprises people, either individually or in groups, who have the potential to perform intentional actions of kinds for which someone may be held responsible.  (Definition of the CIDOC Conceptual Reference Model version 6.2)
  
 The CRM does not attempt to model the inadvertent actions of such actors. Individual people should be documented as instances of E21 Person, whereas groups should be documented as instances of either E74 Group or its subclass E40 Legal Body.
  
@@ -60,15 +54,53 @@ London and Continental Railways (E40)
 the Governor of the Bank of England in 1975 (E21)
 Sir Ian McKellan (E21)","This class comprises the instances of E59 Primitive Values used for documentation such as free text
 strings, bitmaps, vector graphics, etc.
-E62 String is not further elaborated upon within the mode","This class comprises specific forms of E49 Time Appellation.
-Dates may vary in their degree of precision","This class comprises any sort of name, number, code or symbol characteristically used to identify an E39 Actor.
-An E39 Actor will typically have more than one E82 Actor Appellation, and instances of E82 Actor
-Appellation in turn may have alternative representations. The distinction between corporate and
-personal names, which is particularly important in library applications, should be made by explicitly
-linking the E82 Actor Appellation to an instance of either E21 Person or E74 Group/E40 Legal Body.
-If this is not possible, the distinction can be made through the use of the P2 has type mechanism.","This class comprises specific forms of E49 Time Appellation.
-Dates may vary in their degree of precision","This class comprises specific forms of E49 Time Appellation.
-Dates may vary in their degree of precision"
+E62 String is not further elaborated upon within the mode","This class comprises abstract temporal extents, in the sense of Galilean physics, having a beginning, an end and a duration. 
+ 
+Time Span has no other semantic connotations. Time-Spans are used to define the temporal extent of instances of E4 Period, E5 Event and any other phenomena valid for a certain time. An E52 Time-Span may be identified by one or more instances of E49 Time Appellation. 
+ 
+Since our knowledge of history is imperfect, instances of E52 Time-Span can best be considered as approximations of the actual Time-Spans of temporal entities. The properties of E52 Time-Span are intended to allow these approximations to be expressed precisely.  An extreme case of approximation, might, for example, define an E52 Time-Span having unknown beginning, end and duration. Used as a common E52 Time-Span for two events, it would nevertheless define them as being simultaneous, even if nothing else was known. (Definition of the CIDOC Conceptual Reference Model version 6.2)
+ 
+Automatic processing and querying of instances of E52 Time-Span is facilitated if data can be parsed into an E61 Time Primitive.
+ 
+Examples:
+1961
+From 12-17-1993 to 12-8-1996
+14h30 – 16h22 4th July 1945
+9.30 am 1.1.1999 to 2.00 pm 1.1.1999
+duration of the Ming Dynasty","This class comprises people, either individually or in groups, who have the potential to perform intentional actions of kinds for which someone may be held responsible.  (Definition of the CIDOC Conceptual Reference Model version 6.2)
+ 
+The CRM does not attempt to model the inadvertent actions of such actors. Individual people should be documented as instances of E21 Person, whereas groups should be documented as instances of either E74 Group or its subclass E40 Legal Body.
+ 
+Examples:
+London and Continental Railways (E40)
+the Governor of the Bank of England in 1975 (E21)
+Sir Ian McKellan (E21)","This class comprises abstract temporal extents, in the sense of Galilean physics, having a beginning, an end and a duration. 
+ 
+Time Span has no other semantic connotations. Time-Spans are used to define the temporal extent of instances of E4 Period, E5 Event and any other phenomena valid for a certain time. An E52 Time-Span may be identified by one or more instances of E49 Time Appellation. 
+ 
+Since our knowledge of history is imperfect, instances of E52 Time-Span can best be considered as approximations of the actual Time-Spans of temporal entities. The properties of E52 Time-Span are intended to allow these approximations to be expressed precisely.  An extreme case of approximation, might, for example, define an E52 Time-Span having unknown beginning, end and duration. Used as a common E52 Time-Span for two events, it would nevertheless define them as being simultaneous, even if nothing else was known. (Definition of the CIDOC Conceptual Reference Model version 6.2)
+ 
+Automatic processing and querying of instances of E52 Time-Span is facilitated if data can be parsed into an E61 Time Primitive.
+ 
+Examples:
+1961
+From 12-17-1993 to 12-8-1996
+14h30 – 16h22 4th July 1945
+9.30 am 1.1.1999 to 2.00 pm 1.1.1999
+duration of the Ming Dynasty","This class comprises abstract temporal extents, in the sense of Galilean physics, having a beginning, an end and a duration. 
+ 
+Time Span has no other semantic connotations. Time-Spans are used to define the temporal extent of instances of E4 Period, E5 Event and any other phenomena valid for a certain time. An E52 Time-Span may be identified by one or more instances of E49 Time Appellation. 
+ 
+Since our knowledge of history is imperfect, instances of E52 Time-Span can best be considered as approximations of the actual Time-Spans of temporal entities. The properties of E52 Time-Span are intended to allow these approximations to be expressed precisely.  An extreme case of approximation, might, for example, define an E52 Time-Span having unknown beginning, end and duration. Used as a common E52 Time-Span for two events, it would nevertheless define them as being simultaneous, even if nothing else was known. (Definition of the CIDOC Conceptual Reference Model version 6.2)
+ 
+Automatic processing and querying of instances of E52 Time-Span is facilitated if data can be parsed into an E61 Time Primitive.
+ 
+Examples:
+1961
+From 12-17-1993 to 12-8-1996
+14h30 – 16h22 4th July 1945
+9.30 am 1.1.1999 to 2.00 pm 1.1.1999
+duration of the Ming Dynasty"
 Semantic Node (card),Group,Group,Identifiers,,Publication information,,,,,,,,,,,,,,,Copyright/Access,,Recording details,,,Uploading details,,
 Node (En),Metadata (En),Metadata (En),MAEASaM ID,Zotero Key,Resource type,Title of resource,Author,Publisher,Year of publication,Book or journal information,Book or journal edition,DOI,ISBN,ISSN,Page numbers,Volume,URL,Language,Abstract Note,Copyright,APA Reference,Recorder,Comment,Created at,Uploader,Uploaded at,Last modified at
 Node (Fr),Metadata (Fr),Metadata (Fr),MAEASaM ID,Clé Zotero,Type de la ressource,Titre de la ressource,Auteur,Éditeur,Année de publication,Informations sur les livres ou les revues,Édition d'un livre ou d'une revue,DOI,ISBN,ISSN,Numéros de page,Volume,URL,Langue,Résumé,Droits d'auteur,Référence APA,Enregistreur,Commentaire,Ressource créée à,Auteur du téléversement,Date de téléversement,Dernière modification de la ressource

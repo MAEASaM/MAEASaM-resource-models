@@ -1,6 +1,6 @@
 ﻿Arches terminology,Universal terminology,User form,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24
-CIDOC CRM Semantic Node Class,CIDOC CRM Semantic Node Class,,E42 Identifier,,,,E53 Place,,E73 Information object,,,,,,,E30 Right,,,,,E66 Formation,,,E66 Formation,,
-CIDOC CRM Node Class,CIDOC CRM Node Class,,E42 Identifier,E42 Identifier,E42 Identifier,E42 Identifier,E53 Place,E17 Type Assignment,E17 Type Assignment,E84 Information Carrier,E60 Number,E53 Place,E60 Number,E53 Place,E60 Number,E55 Type,E55 Type,E1 CRM Entity,E62 String,E62 String,E39 Actor,E62 String,E50 Date,E82 Actor Appellation,E50 Date,E50 Date
+CIDOC CRM Semantic Node Class,CIDOC CRM Semantic Node Class,,E42 Identifier,,,,E53 Place,,E73 Information object,,,,,,,E30 Right,,,,,E65 Creation,,,E65 Creation,,
+CIDOC CRM Node Class,CIDOC CRM Node Class,,E42 Identifier,E42 Identifier,E42 Identifier,E42 Identifier,E94 Space Primitive,E17 Type Assignment,E17 Type Assignment,E84 Information Carrier,E60 Number,E27 Site,E60 Number,E73 Information Object,E60 Number,E55 Type,E55 Type,E39 Actor,E62 String,E62 String,E39 Actor,E62 String,E52 Time-Span,E39 Actor,E52 Time-Span,E52 Time-Span
 CIDOC CRM Scope note,CIDOC CRM Scope note,,"This class comprises strings or codes assigned to instances of E1 CRM Entity in order to identify them
 uniquely and permanently within the context of one or more organisations. Such codes are often known
 as inventory numbers, registration codes, etc. and are typically composed of alphanumeric sequences.
@@ -17,20 +17,20 @@ processing unless these are also used by human agents","This class comprises str
 uniquely and permanently within the context of one or more organisations. Such codes are often known
 as inventory numbers, registration codes, etc. and are typically composed of alphanumeric sequences.
 The class E42 Identifier is not normally used for machine-generated identifiers used for automated
-processing unless these are also used by human agents","This class comprises extents in space, in particular on the surface of the earth, in the pure sense of
-physics: independent from temporal phenomena and matter.
-The instances of E53 Place are usually determined by reference to the position of “immobile” objects
-such as buildings, cities, mountains, rivers, or dedicated geodetic marks. A Place can be determined by combining a frame of reference and a location with respect to this frame. It may be identified by one or
-more instances of E44 Place Appellation.
-It is sometimes argued that instances of E53 Place are best identified by global coordinates or absolute
-reference systems. However, relative references are often more relevant in the context of cultural
-documentation and tend to be more precise. In particular, we are often interested in position in relation
-to large, mobile objects, such as ships. For example, the Place at which Nelson died is known with
-reference to a large mobile object – H.M.S Victory. A resolution of this Place in terms of absolute
-coordinates would require knowledge of the movements of the vessel and the precise time of death,
-either of which may be revised, and the result would lack historical and cultural relevance.
-Any object can serve as a frame of reference for E53 Place determination. The model foresees the
-notion of a ""section"" of an E19 Physical Object as a valid E53 Place determination","This class comprises the actions of classifying items of whatever kind. Such items include objects,
+processing unless these are also used by human agents","This class comprises instances of E59 Primitive Value for space that should be implemented with
+ appropriate validation, precision and references to spatial coordinate systems to express geometries on
+ or relative to earth, or any other stable constellations of matter, relevant to cultural and scientific
+ documentation.
+ An E94 Space Primitive defines an E53 Place in the sense of a declarative place as elaborated in
+ CRMgeo (Doerr and Hiebel 2013), which means that the identity of the place is derived from its
+ geometric definition. This declarative place allows for the application of all place properties to relate
+ phenomenal places to their approximations expressed with geometries.
+ Instances of E94 Space Primitive provide the ability to link CRM encoded data to the kinds of
+ geometries used in maps or Geoinformation systems. They may be used for visualisation of the
+ instances of E53 Place they define, in their geographic context and for computing topological relations
+ between places based on these geometries.
+ E94 Space Primitive is not further elaborated upon within this model. Statement of compatibility with
+ OPENGIS","This class comprises the actions of classifying items of whatever kind. Such items include objects,
 specimens, people, actions and concepts.
 This class allows for the documentation of the context of classification acts in cases where the value of
 the classification depends on the personal opinion of the classifier, and the date that the classification
@@ -51,45 +51,41 @@ Numbers are fundamentally distinct from identifiers in continua, such as instanc
 Spatial Coordinate, even though their encoding may be similar. Instances of E60 Number can be
 combined with each other in algebraic operations to yield other instances of E60 Number, e.g., 1+1=2.
 Identifiers in continua may be combined with numbers expressing distances to yield new identifiers,
-e.g., 1924-01-31 + 2 days = 1924-02-02. Cf. E54 Dimension","This class comprises extents in space, in particular on the surface of the earth, in the pure sense of
-physics: independent from temporal phenomena and matter.
-The instances of E53 Place are usually determined by reference to the position of “immobile” objects
-such as buildings, cities, mountains, rivers, or dedicated geodetic marks. A Place can be determined by combining a frame of reference and a location with respect to this frame. It may be identified by one or
-more instances of E44 Place Appellation.
-It is sometimes argued that instances of E53 Place are best identified by global coordinates or absolute
-reference systems. However, relative references are often more relevant in the context of cultural
-documentation and tend to be more precise. In particular, we are often interested in position in relation
-to large, mobile objects, such as ships. For example, the Place at which Nelson died is known with
-reference to a large mobile object – H.M.S Victory. A resolution of this Place in terms of absolute
-coordinates would require knowledge of the movements of the vessel and the precise time of death,
-either of which may be revised, and the result would lack historical and cultural relevance.
-Any object can serve as a frame of reference for E53 Place determination. The model foresees the
-notion of a ""section"" of an E19 Physical Object as a valid E53 Place determination","This class comprises any encoding of computable (algebraic) values such as integers, real numbers,
+e.g., 1924-01-31 + 2 days = 1924-02-02. Cf. E54 Dimension","This class comprises pieces of land or sea floor.
+In contrast to the purely geometric notion of E53 Place, this class describes constellations of matter on
+the surface of the Earth or other celestial body, which can be represented by photographs, paintings and
+maps.
+Instances of E27 Site are composed of relatively immobile material items and features in a particular
+configuration at a particular location.","This class comprises any encoding of computable (algebraic) values such as integers, real numbers,
 complex numbers, vectors, tensors etc., including intervals of these values to express limited precision.
 Numbers are fundamentally distinct from identifiers in continua, such as instances of E50 Date and E47
 Spatial Coordinate, even though their encoding may be similar. Instances of E60 Number can be
 combined with each other in algebraic operations to yield other instances of E60 Number, e.g., 1+1=2.
 Identifiers in continua may be combined with numbers expressing distances to yield new identifiers,
-e.g., 1924-01-31 + 2 days = 1924-02-02. Cf. E54 Dimension","This class comprises extents in space, in particular on the surface of the earth, in the pure sense of
-physics: independent from temporal phenomena and matter.
-The instances of E53 Place are usually determined by reference to the position of “immobile” objects
-such as buildings, cities, mountains, rivers, or dedicated geodetic marks. A Place can be determined by combining a frame of reference and a location with respect to this frame. It may be identified by one or
-more instances of E44 Place Appellation.
-It is sometimes argued that instances of E53 Place are best identified by global coordinates or absolute
-reference systems. However, relative references are often more relevant in the context of cultural
-documentation and tend to be more precise. In particular, we are often interested in position in relation
-to large, mobile objects, such as ships. For example, the Place at which Nelson died is known with
-reference to a large mobile object – H.M.S Victory. A resolution of this Place in terms of absolute
-coordinates would require knowledge of the movements of the vessel and the precise time of death,
-either of which may be revised, and the result would lack historical and cultural relevance.
-Any object can serve as a frame of reference for E53 Place determination. The model foresees the
-notion of a ""section"" of an E19 Physical Object as a valid E53 Place determination","This class comprises any encoding of computable (algebraic) values such as integers, real numbers,
+e.g., 1924-01-31 + 2 days = 1924-02-02. Cf. E54 Dimension","This class comprises identifiable immaterial items, such as a poems, jokes, data sets, images, texts,
+ multimedia objects, procedural prescriptions, computer program code, algorithm or mathematical
+ formulae, that have an objectively recognizable structure and are documented as single units. The
+ encoding structure known as a ""named graph"" also falls under this class, so that each ""named graph"" is
+ an instance of an E73 Information Object.
+ An E73 Information Object does not depend on a specific physical carrier, which can include human
+ memory, and it can exist on one or more carriers simultaneously.
+ Instances of E73 Information Object of a linguistic nature should be declared as instances of the E33
+ Linguistic Object subclass. Instances of E73 Information Object of a documentary nature should be
+ declared as instances of the E31 Document subclass. Conceptual items such as types and classes are not
+ instances of E73 Information Object, nor are ideas without a reproducible expression","This class comprises any encoding of computable (algebraic) values such as integers, real numbers,
 complex numbers, vectors, tensors etc., including intervals of these values to express limited precision.
 Numbers are fundamentally distinct from identifiers in continua, such as instances of E50 Date and E47
 Spatial Coordinate, even though their encoding may be similar. Instances of E60 Number can be
 combined with each other in algebraic operations to yield other instances of E60 Number, e.g., 1+1=2.
 Identifiers in continua may be combined with numbers expressing distances to yield new identifiers,
-e.g., 1924-01-31 + 2 days = 1924-02-02. Cf. E54 Dimension",This class comprises concepts denoted by terms from thesauri and controlled vocabularies used to characterize and classify instances of CRM classes.,This class comprises concepts denoted by terms from thesauri and controlled vocabularies used to characterize and classify instances of CRM classes.,"This class comprises all things in the universe of discourse of the CIDOC Conceptual Reference Model. It is an abstract concept providing for three general properties: 1. Identification by name or appellation, and in particular by a preferred identifier 2. Classification by type, allowing further refinement of the specific subclass an instance belongs to 3. Attachment of free text for the expression of anything not captured by formal properties With the exception of E59 Primitive Value, all other classes within the CRM are directly or indirectly specialisations of E1 CRM Entity.","This class comprises the instances of E59 Primitive Values used for documentation such as free text
+e.g., 1924-01-31 + 2 days = 1924-02-02. Cf. E54 Dimension",This class comprises concepts denoted by terms from thesauri and controlled vocabularies used to characterize and classify instances of CRM classes.,This class comprises concepts denoted by terms from thesauri and controlled vocabularies used to characterize and classify instances of CRM classes.,"This class comprises people, either individually or in groups, who have the potential to perform intentional actions of kinds for which someone may be held responsible.  (Definition of the CIDOC Conceptual Reference Model version 6.2)
+ 
+The CRM does not attempt to model the inadvertent actions of such actors. Individual people should be documented as instances of E21 Person, whereas groups should be documented as instances of either E74 Group or its subclass E40 Legal Body.
+ 
+Examples:
+London and Continental Railways (E40)
+the Governor of the Bank of England in 1975 (E21)
+Sir Ian McKellan (E21)","This class comprises the instances of E59 Primitive Values used for documentation such as free text
 strings, bitmaps, vector graphics, etc.
 E62 String is not further elaborated upon within the mode","This class comprises the instances of E59 Primitive Values used for documentation such as free text
 strings, bitmaps, vector graphics, etc.
@@ -102,15 +98,53 @@ London and Continental Railways (E40)
 the Governor of the Bank of England in 1975 (E21)
 Sir Ian McKellan (E21)","This class comprises the instances of E59 Primitive Values used for documentation such as free text
 strings, bitmaps, vector graphics, etc.
-E62 String is not further elaborated upon within the mode","This class comprises specific forms of E49 Time Appellation.
-Dates may vary in their degree of precision.","This class comprises any sort of name, number, code or symbol characteristically used to identify an E39 Actor.
-An E39 Actor will typically have more than one E82 Actor Appellation, and instances of E82 Actor
-Appellation in turn may have alternative representations. The distinction between corporate and
-personal names, which is particularly important in library applications, should be made by explicitly
-linking the E82 Actor Appellation to an instance of either E21 Person or E74 Group/E40 Legal Body.
-If this is not possible, the distinction can be made through the use of the P2 has type mechanism.","This class comprises specific forms of E49 Time Appellation.
-Dates may vary in their degree of precision.","This class comprises specific forms of E49 Time Appellation.
-Dates may vary in their degree of precision."
+E62 String is not further elaborated upon within the mode","This class comprises abstract temporal extents, in the sense of Galilean physics, having a beginning, an end and a duration. 
+ 
+Time Span has no other semantic connotations. Time-Spans are used to define the temporal extent of instances of E4 Period, E5 Event and any other phenomena valid for a certain time. An E52 Time-Span may be identified by one or more instances of E49 Time Appellation. 
+ 
+Since our knowledge of history is imperfect, instances of E52 Time-Span can best be considered as approximations of the actual Time-Spans of temporal entities. The properties of E52 Time-Span are intended to allow these approximations to be expressed precisely.  An extreme case of approximation, might, for example, define an E52 Time-Span having unknown beginning, end and duration. Used as a common E52 Time-Span for two events, it would nevertheless define them as being simultaneous, even if nothing else was known. (Definition of the CIDOC Conceptual Reference Model version 6.2)
+ 
+Automatic processing and querying of instances of E52 Time-Span is facilitated if data can be parsed into an E61 Time Primitive.
+ 
+Examples:
+1961
+From 12-17-1993 to 12-8-1996
+14h30 – 16h22 4th July 1945
+9.30 am 1.1.1999 to 2.00 pm 1.1.1999
+duration of the Ming Dynasty","This class comprises people, either individually or in groups, who have the potential to perform intentional actions of kinds for which someone may be held responsible.  (Definition of the CIDOC Conceptual Reference Model version 6.2)
+ 
+The CRM does not attempt to model the inadvertent actions of such actors. Individual people should be documented as instances of E21 Person, whereas groups should be documented as instances of either E74 Group or its subclass E40 Legal Body.
+ 
+Examples:
+London and Continental Railways (E40)
+the Governor of the Bank of England in 1975 (E21)
+Sir Ian McKellan (E21)","This class comprises abstract temporal extents, in the sense of Galilean physics, having a beginning, an end and a duration. 
+ 
+Time Span has no other semantic connotations. Time-Spans are used to define the temporal extent of instances of E4 Period, E5 Event and any other phenomena valid for a certain time. An E52 Time-Span may be identified by one or more instances of E49 Time Appellation. 
+ 
+Since our knowledge of history is imperfect, instances of E52 Time-Span can best be considered as approximations of the actual Time-Spans of temporal entities. The properties of E52 Time-Span are intended to allow these approximations to be expressed precisely.  An extreme case of approximation, might, for example, define an E52 Time-Span having unknown beginning, end and duration. Used as a common E52 Time-Span for two events, it would nevertheless define them as being simultaneous, even if nothing else was known. (Definition of the CIDOC Conceptual Reference Model version 6.2)
+ 
+Automatic processing and querying of instances of E52 Time-Span is facilitated if data can be parsed into an E61 Time Primitive.
+ 
+Examples:
+1961
+From 12-17-1993 to 12-8-1996
+14h30 – 16h22 4th July 1945
+9.30 am 1.1.1999 to 2.00 pm 1.1.1999
+duration of the Ming Dynasty","This class comprises abstract temporal extents, in the sense of Galilean physics, having a beginning, an end and a duration. 
+ 
+Time Span has no other semantic connotations. Time-Spans are used to define the temporal extent of instances of E4 Period, E5 Event and any other phenomena valid for a certain time. An E52 Time-Span may be identified by one or more instances of E49 Time Appellation. 
+ 
+Since our knowledge of history is imperfect, instances of E52 Time-Span can best be considered as approximations of the actual Time-Spans of temporal entities. The properties of E52 Time-Span are intended to allow these approximations to be expressed precisely.  An extreme case of approximation, might, for example, define an E52 Time-Span having unknown beginning, end and duration. Used as a common E52 Time-Span for two events, it would nevertheless define them as being simultaneous, even if nothing else was known. (Definition of the CIDOC Conceptual Reference Model version 6.2)
+ 
+Automatic processing and querying of instances of E52 Time-Span is facilitated if data can be parsed into an E61 Time Primitive.
+ 
+Examples:
+1961
+From 12-17-1993 to 12-8-1996
+14h30 – 16h22 4th July 1945
+9.30 am 1.1.1999 to 2.00 pm 1.1.1999
+duration of the Ming Dynasty"
 Semantic Node (card),Group,Group,Identifiers,,,,Geometry,,Related resource models,,,,,,,Copyright/Access,,,,,Recording details,,,Uploading details,,
 Node (En),Metadata (En),Metadata (En),MAEASaM ID,Grid square long,Grid square short,SASES ID,Geometry (WKT),Remote sensing survey progress status,Map status,Related maps,Number of maps,Related sites,Number of sites,Related remote sensing sites,Number of remote sensing sites,Licence,Access level,Rights holder,Rights Notes,Preferred Citation,Recorder,Comment,Created at,Uploader,Uploaded at,Last modified at
 Node (Fr),Metadata (Fr),Metadata (Fr),MAEASaM ID,Carré de grille (long),Carré de grille (court),Identifiant SASES,Géométrie (WKT),État d'avancement de la prospection par télédétection,Statut de la carte,Cartes associées,Nombre de cartes,Sites associés,Nombre de sites,Sites de télédétection associés,Nombre de sites de télédétection,Licence,Niveau d’accès,Titulaire des droits,Informations sur les droits d'auteur,Citation recommandée,Enregistreur,Commentaire,Date de l'enregistrement,Auteur du téléversement,Date de téléversement,Dernière modification d'enregistrement
