@@ -1,6 +1,6 @@
-﻿Arches terminology,Universal terminology,User form,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19
-CIDOC CRM Semantic Node Class,CIDOC CRM Semantic Node Class,,E42 Identifier,E41 Appellation,,,,E55 Type,E53 Place,E62 String,E30 Right,,,,,E66 Formation,,,E66 Formation,,
-CIDOC CRM Node Class,CIDOC CRM Node Class,,E42 Identifier,E41 Appellation,E55 Type,E41 Appellation,E41 Appellation,E55 Type,E53 Place,E62 String,E55 Type,E55 Type,E1 CRM Entity,E62 String,E62 String,E39 Actor,E62 String,E50 Date,E82 Actor Appellation,E50 Date,E50 Date
+﻿Arches terminology,Universal terminology,User form,1,2,3,6,7,4,5,8,9,10,11,12,13,14,15,16,17,18,19
+CIDOC CRM Semantic Node Class,CIDOC CRM Semantic Node Class,,E42 Identifier,E41 Appellation,,E55 Type,E53 Place,,,E62 String,E30 Right,,,,,E65 Creation,,,E65 Creation,,
+CIDOC CRM Node Class,CIDOC CRM Node Class,,E42 Identifier,E41 Appellation,E55 Type,E55 Type,E94 Space Primitive,E53 Place,E53 Place,E62 String,E55 Type,E55 Type,E39 Actor,E62 String,E62 String,E39 Actor,E62 String,E52 Time-Span,E39 Actor,E52 Time-Span,E52 Time-Span
 CIDOC CRM Scope note,CIDOC CRM Scope note,,"This class comprises strings or codes assigned to instances of E1 CRM Entity in order to identify them
 uniquely and permanently within the context of one or more organisations. Such codes are often known
 as inventory numbers, registration codes, etc. and are typically composed of alphanumeric sequences.
@@ -35,31 +35,33 @@ Specific subclasses of E41 Appellation should be used when instances of E41 Appe
 characteristic form are used for particular objects. Instances of E49 Time Appellation, for example,
 which take the form of instances of E50 Date, can be easily recognised.
 E41 Appellation should not be confused with the act of naming something. Cf. E15 Identifier
-Assignment","This class comprises signs, either meaningful or not, or arrangements of signs following a specific
-syntax, that are used or can be used to refer to and identify a specific instance of some class or category
-within a certain context.
-Instances of E41 Appellation do not identify things by their meaning, even if they happen to have one,
-but instead by convention, tradition, or agreement. Instances of E41 Appellation are cultural constructs;
-as such, they have a context, a history, and a use in time and space by some group of users. A given
-instance of E41 Appellation can have alternative forms, i.e., other instances of E41 Appellation that are
-always regarded as equivalent independent from the thing it denotes.
-Specific subclasses of E41 Appellation should be used when instances of E41 Appellation of a
-characteristic form are used for particular objects. Instances of E49 Time Appellation, for example,
-which take the form of instances of E50 Date, can be easily recognised.
-E41 Appellation should not be confused with the act of naming something. Cf. E15 Identifier
-Assignment","This class comprises signs, either meaningful or not, or arrangements of signs following a specific
-syntax, that are used or can be used to refer to and identify a specific instance of some class or category
-within a certain context.
-Instances of E41 Appellation do not identify things by their meaning, even if they happen to have one,
-but instead by convention, tradition, or agreement. Instances of E41 Appellation are cultural constructs;
-as such, they have a context, a history, and a use in time and space by some group of users. A given
-instance of E41 Appellation can have alternative forms, i.e., other instances of E41 Appellation that are
-always regarded as equivalent independent from the thing it denotes.
-Specific subclasses of E41 Appellation should be used when instances of E41 Appellation of a
-characteristic form are used for particular objects. Instances of E49 Time Appellation, for example,
-which take the form of instances of E50 Date, can be easily recognised.
-E41 Appellation should not be confused with the act of naming something. Cf. E15 Identifier
-Assignment","This class comprises extents in space, in particular on the surface of the earth, in the pure sense of
+Assignment","This class comprises instances of E59 Primitive Value for space that should be implemented with
+ appropriate validation, precision and references to spatial coordinate systems to express geometries on
+ or relative to earth, or any other stable constellations of matter, relevant to cultural and scientific
+ documentation.
+ An E94 Space Primitive defines an E53 Place in the sense of a declarative place as elaborated in
+ CRMgeo (Doerr and Hiebel 2013), which means that the identity of the place is derived from its
+ geometric definition. This declarative place allows for the application of all place properties to relate
+ phenomenal places to their approximations expressed with geometries.
+ Instances of E94 Space Primitive provide the ability to link CRM encoded data to the kinds of
+ geometries used in maps or Geoinformation systems. They may be used for visualisation of the
+ instances of E53 Place they define, in their geographic context and for computing topological relations
+ between places based on these geometries.
+ E94 Space Primitive is not further elaborated upon within this model. Statement of compatibility with
+ OPENGIS","This class comprises extents in space, in particular on the surface of the earth, in the pure sense of
+physics: independent from temporal phenomena and matter.
+The instances of E53 Place are usually determined by reference to the position of “immobile” objects
+such as buildings, cities, mountains, rivers, or dedicated geodetic marks. A Place can be determined by combining a frame of reference and a location with respect to this frame. It may be identified by one or
+more instances of E44 Place Appellation.
+It is sometimes argued that instances of E53 Place are best identified by global coordinates or absolute
+reference systems. However, relative references are often more relevant in the context of cultural
+documentation and tend to be more precise. In particular, we are often interested in position in relation
+to large, mobile objects, such as ships. For example, the Place at which Nelson died is known with
+reference to a large mobile object – H.M.S Victory. A resolution of this Place in terms of absolute
+coordinates would require knowledge of the movements of the vessel and the precise time of death,
+either of which may be revised, and the result would lack historical and cultural relevance.
+Any object can serve as a frame of reference for E53 Place determination. The model foresees the
+notion of a ""section"" of an E19 Physical Object as a valid E53 Place determination.","This class comprises extents in space, in particular on the surface of the earth, in the pure sense of
 physics: independent from temporal phenomena and matter.
 The instances of E53 Place are usually determined by reference to the position of “immobile” objects
 such as buildings, cities, mountains, rivers, or dedicated geodetic marks. A Place can be determined by combining a frame of reference and a location with respect to this frame. It may be identified by one or
@@ -86,45 +88,90 @@ contrast to instances of E41 Appellation which are used to name instances of CRM
 E55 Type is the CRM’s interface to domain specific ontologies and thesauri. These can be represented
 in the CRM as subclasses of E55 Type, forming hierarchies of terms, i.e. instances of E55 Type linked
 via P127 has broader term (has narrower term). Such hierarchies may be extended with additional
-properties.","This class comprises all things in the universe of discourse of the CIDOC Conceptual Reference Model. It is an abstract concept providing for three general properties: 1. Identification by name or appellation, and in particular by a preferred identifier 2. Classification by type, allowing further refinement of the specific subclass an instance belongs to 3. Attachment of free text for the expression of anything not captured by formal properties With the exception of E59 Primitive Value, all other classes within the CRM are directly or indirectly specialisations of E1 CRM Entity.","This class comprises the instances of E59 Primitive Values used for documentation such as free text
+properties.","This class comprises people, either individually or in groups, who have the potential to perform intentional actions of kinds for which someone may be held responsible.  (Definition of the CIDOC Conceptual Reference Model version 6.2)
+ 
+The CRM does not attempt to model the inadvertent actions of such actors. Individual people should be documented as instances of E21 Person, whereas groups should be documented as instances of either E74 Group or its subclass E40 Legal Body.
+ 
+Examples:
+London and Continental Railways (E40)
+the Governor of the Bank of England in 1975 (E21)
+Sir Ian McKellan (E21)","This class comprises the instances of E59 Primitive Values used for documentation such as free text
 strings, bitmaps, vector graphics, etc.
 E62 String is not further elaborated upon within the model","This class comprises the instances of E59 Primitive Values used for documentation such as free text
 strings, bitmaps, vector graphics, etc.
 E62 String is not further elaborated upon within the model",,"This class comprises the instances of E59 Primitive Values used for documentation such as free text
 strings, bitmaps, vector graphics, etc.
-E62 String is not further elaborated upon within the model","This class comprises specific forms of E49 Time Appellation.
-Dates may vary in their degree of precision.","This class comprises any sort of name, number, code or symbol characteristically used to identify an E39 Actor.
-An E39 Actor will typically have more than one E82 Actor Appellation, and instances of E82 Actor
-Appellation in turn may have alternative representations. The distinction between corporate and
-personal names, which is particularly important in library applications, should be made by explicitly
-linking the E82 Actor Appellation to an instance of either E21 Person or E74 Group/E40 Legal Body.
-If this is not possible, the distinction can be made through the use of the P2 has type mechanism.","This class comprises specific forms of E49 Time Appellation.
-Dates may vary in their degree of precision.","This class comprises specific forms of E49 Time Appellation.
-Dates may vary in their degree of precision."
-Semantic Node (card),Group,Group,Identifiers,Name,,,,Administrative area level,Geometry,Description,Copyright/Access,,,,,Recording details,,,Uploading details,,
-Node (En),Metadata (En),Metadata (En),MAEASaM ID,Administrative area name,Name type,Part of,Country,Administrative level,Geometry (WKT),Description,Licence,Access level,Rights holder,Rights Notes,Preferred Citation,Recorder,Comment,Created at,Uploader,Uploaded at,Last modified at
-Node (Fr),Metadata (Fr),Metadata (Fr),MAEASaM ID,,Type de nom,,,,Géométrie (WKT),Description,,,,,,,Commentaire,,,,
+E62 String is not further elaborated upon within the model","This class comprises abstract temporal extents, in the sense of Galilean physics, having a beginning, an end and a duration. 
+ 
+Time Span has no other semantic connotations. Time-Spans are used to define the temporal extent of instances of E4 Period, E5 Event and any other phenomena valid for a certain time. An E52 Time-Span may be identified by one or more instances of E49 Time Appellation. 
+ 
+Since our knowledge of history is imperfect, instances of E52 Time-Span can best be considered as approximations of the actual Time-Spans of temporal entities. The properties of E52 Time-Span are intended to allow these approximations to be expressed precisely.  An extreme case of approximation, might, for example, define an E52 Time-Span having unknown beginning, end and duration. Used as a common E52 Time-Span for two events, it would nevertheless define them as being simultaneous, even if nothing else was known. (Definition of the CIDOC Conceptual Reference Model version 6.2)
+ 
+Automatic processing and querying of instances of E52 Time-Span is facilitated if data can be parsed into an E61 Time Primitive.
+ 
+Examples:
+1961
+From 12-17-1993 to 12-8-1996
+14h30 – 16h22 4th July 1945
+9.30 am 1.1.1999 to 2.00 pm 1.1.1999
+duration of the Ming Dynasty","This class comprises people, either individually or in groups, who have the potential to perform intentional actions of kinds for which someone may be held responsible.  (Definition of the CIDOC Conceptual Reference Model version 6.2)
+ 
+The CRM does not attempt to model the inadvertent actions of such actors. Individual people should be documented as instances of E21 Person, whereas groups should be documented as instances of either E74 Group or its subclass E40 Legal Body.
+ 
+Examples:
+London and Continental Railways (E40)
+the Governor of the Bank of England in 1975 (E21)
+Sir Ian McKellan (E21)","This class comprises abstract temporal extents, in the sense of Galilean physics, having a beginning, an end and a duration. 
+ 
+Time Span has no other semantic connotations. Time-Spans are used to define the temporal extent of instances of E4 Period, E5 Event and any other phenomena valid for a certain time. An E52 Time-Span may be identified by one or more instances of E49 Time Appellation. 
+ 
+Since our knowledge of history is imperfect, instances of E52 Time-Span can best be considered as approximations of the actual Time-Spans of temporal entities. The properties of E52 Time-Span are intended to allow these approximations to be expressed precisely.  An extreme case of approximation, might, for example, define an E52 Time-Span having unknown beginning, end and duration. Used as a common E52 Time-Span for two events, it would nevertheless define them as being simultaneous, even if nothing else was known. (Definition of the CIDOC Conceptual Reference Model version 6.2)
+ 
+Automatic processing and querying of instances of E52 Time-Span is facilitated if data can be parsed into an E61 Time Primitive.
+ 
+Examples:
+1961
+From 12-17-1993 to 12-8-1996
+14h30 – 16h22 4th July 1945
+9.30 am 1.1.1999 to 2.00 pm 1.1.1999
+duration of the Ming Dynasty","This class comprises abstract temporal extents, in the sense of Galilean physics, having a beginning, an end and a duration. 
+ 
+Time Span has no other semantic connotations. Time-Spans are used to define the temporal extent of instances of E4 Period, E5 Event and any other phenomena valid for a certain time. An E52 Time-Span may be identified by one or more instances of E49 Time Appellation. 
+ 
+Since our knowledge of history is imperfect, instances of E52 Time-Span can best be considered as approximations of the actual Time-Spans of temporal entities. The properties of E52 Time-Span are intended to allow these approximations to be expressed precisely.  An extreme case of approximation, might, for example, define an E52 Time-Span having unknown beginning, end and duration. Used as a common E52 Time-Span for two events, it would nevertheless define them as being simultaneous, even if nothing else was known. (Definition of the CIDOC Conceptual Reference Model version 6.2)
+ 
+Automatic processing and querying of instances of E52 Time-Span is facilitated if data can be parsed into an E61 Time Primitive.
+ 
+Examples:
+1961
+From 12-17-1993 to 12-8-1996
+14h30 – 16h22 4th July 1945
+9.30 am 1.1.1999 to 2.00 pm 1.1.1999
+duration of the Ming Dynasty"
+Semantic Node (card),Group,Group,Identifiers,Name,,Administrative area level,Geometry,,,Description,Copyright/Access,,,,,Recording details,,,Uploading details,,
+Node (En),Metadata (En),Metadata (En),MAEASaM ID,Administrative area name,Name type,Administrative level,Geometry (WKT),Part of,Country,Description,Licence,Access level,Rights holder,Rights Notes,Preferred Citation,Recorder,Comment,Created at,Uploader,Uploaded at,Last modified at
+Node (Fr),Metadata (Fr),Metadata (Fr),MAEASaM ID,,Type de nom,,Géométrie (WKT),,,Description,,,,,,,Commentaire,,,,
 Node (Ar),Metadata (Ar),Metadata (Ar),MAEASaM ID,,,,,,,,,,,,,,,,,,
 Node (Pt),Metadata (Pt),Metadata (Pt),MAEASaM ID,,,,,,,,,,,,,,,,,,
-Data Type,Data Type,Data Type,String,String,Concept-list,Resource-Instance-List,String,Concept-list,GeoJSON-feature-collection,String,Concept-list,Concept-list,Resource-Instance-List,String,String,Resource-Instance-List,String,Date,Resource-Instance-List,Date,Date
-Collection,Collection,Collection,N/A,N/A,Name type (cv),Administrative (rm),N/A,Administrative area level (cv),N/A,N/A,Licences (cv),Access levels (cv),Actor (rm),N/A,N/A,Actor (rm),N/A,N/A,Actor (rm),N/A,N/A
-,Necessity,Necessity,Mandatory,Mandatory,Mandatory,Mandatory if applicable,Mandatory,Mandatory,If applicable,Optional,Mandatory,Mandatory,Mandatory,Optional,Mandatory,Mandatory,Optional,Mandatory,Mandatory,Mandatory,Mandatory
-,Cardinality,Cardinality,1,1,1,0..n,1,1,1..n,0..n,1,1,1..n,0..1,1,1..n,0..n,1,1,1,1
-,Dublin Core Equivalent,Dublin Core Equivalent,http://purl.org/dc/terms/identifier,http://purl.org/dc/terms/title,http://purl.org/dc/terms/type,http://purl.org/dc/terms/isPartOf,http://purl.org/dc/terms/coverage,No direct equivalent,http://purl.org/dc/terms/spatial,http://purl.org/dc/terms/description,http://purl.org/dc/terms/license,http://purl.org/dc/terms/accessRights,http://purl.org/dc/terms/rightsHolder,http://purl.org/dc/terms/rights,http://purl.org/dc/terms/bibliographicCitation,http://purl.org/dc/terms/contributor,http://purl.org/dc/terms/description,http://purl.org/dc/terms/created,http://purl.org/dc/terms/contributor,http://purl.org/dc/terms/dateSubmitted,http://purl.org/dc/terms/modified
-,Operational Info,Operational Info,Primary Key,N/A,N/A,Foreign Key,N/A,N/A,N/A,N/A,N/A,N/A,Foreign Key,N/A,Auto-Populated,Foreign Key,N/A,N/A,Foreign Key,Auto-Populated,Auto-Populated
-MAEASaM Scope Note (En),Definition (En),Definition (En),A unique identifier assigned to each resource. Format: ADMN-[3-letter country code]-9-digit number (e.g. ADMN-ZWE-000000001).,The name of the administrative area.,"The type of name attribution applied to the administrative area name, such as primary, additional, or historical.","Links to the MAEASaM ID of the administrative area that the relevant area is part of, where applicable. Generally, level 1 areas link to level 0, and level 2 areas link to level 1.","The name of the country in which the administrative area is located. For level 0 areas, this should match the value given in the administrative area name.","The administrative level of the relevant administrative area within the overall hierarchy (e.g. Level 0, Level 1, Level 2).",The geometric extent of the administrative area. Coordinates should be provided in Well-known Text (WKT) format.,Provide a description of the administrative area.,The licence under which the digital resource may be used or reused.,The level of access permitted for the digital resource.,The person or organisation holding or managing rights associated with the resource.,"Additional information about rights, permissions, restrictions, or copyright status that is not captured by the other rights and access fields.",The recommended citation to use when referring to or reusing the resource.,The individual or organisation responsible for creating the resource record.,Any additional information relevant to this resource that the recorder feels should be documented.,The date on which the resource record was created in the database.,The name of the individual that uploaded this resource record to Arches.,The date on which this resource record was added to Arches.,The most recent date on which the resource record was modified.
-,Input Instructions (En),Input Instructions (En),Please enter the information as free text.,Please enter the information as free text.,"Please write the term exactly as recorded in the ""Name type (cv)"" controlled vocabulary.","Please write the MAEASaM ID of the relevant record from the ""Administrative (rm)"" resource instance.",Please enter the information as free text.,"Please write the term exactly as recorded in the ""Administrative area level (cv)"" controlled vocabulary.",Please provide the geometry as coordinates in Well-Known Text (WKT) format.,Please enter the information as free text.,"Please write the term exactly as recorded in the ""Licences (cv)"" controlled vocabulary.","Please write the term exactly as recorded in the ""Access levels (cv)"" controlled vocabulary.","Please write the MAEASaM ID of the relevant record from the ""Actor (rm)"" resource instance.",Please enter the information as free text.,This field is automatically populated by the system. Leave this field blank.,"Please write the MAEASaM ID of the relevant record from the ""Actor (rm)"" resource instance.",Please enter the information as free text.,Please enter the date in ISO format (YYYY-MM-DD).,"Please write the MAEASaM ID of the relevant record from the ""Actor (rm)"" resource instance.",This field is automatically populated by the system. Leave this field blank.,This field is automatically populated by the system. Leave this field blank.
+Data Type,Data Type,Data Type,String,String,Concept-list,Concept-list,GeoJSON-feature-collection,Resource-Instance-List,String,String,Concept-list,Concept-list,Resource-Instance-List,String,String,Resource-Instance-List,String,Date,Resource-Instance-List,Date,Date
+Collection,Collection,Collection,N/A,N/A,Name type (cv),Administrative area level (cv),N/A,Administrative (rm),N/A,N/A,Licences (cv),Access levels (cv),Actor (rm),N/A,N/A,Actor (rm),N/A,N/A,Actor (rm),N/A,N/A
+,Necessity,Necessity,Mandatory,Mandatory,Mandatory,Mandatory,If applicable,Mandatory if applicable,Mandatory,Optional,Mandatory,Mandatory,Mandatory,Optional,Mandatory,Mandatory,Optional,Mandatory,Mandatory,Mandatory,Mandatory
+,Cardinality,Cardinality,1,1,1,1,1..n,0..n,1,0..n,1,1,1..n,0..1,1,1..n,0..n,1,1,1,1
+,Dublin Core Equivalent,Dublin Core Equivalent,http://purl.org/dc/terms/identifier,http://purl.org/dc/terms/title,http://purl.org/dc/terms/type,No direct equivalent,http://purl.org/dc/terms/spatial,http://purl.org/dc/terms/isPartOf,http://purl.org/dc/terms/coverage,http://purl.org/dc/terms/description,http://purl.org/dc/terms/license,http://purl.org/dc/terms/accessRights,http://purl.org/dc/terms/rightsHolder,http://purl.org/dc/terms/rights,http://purl.org/dc/terms/bibliographicCitation,http://purl.org/dc/terms/contributor,http://purl.org/dc/terms/description,http://purl.org/dc/terms/created,http://purl.org/dc/terms/contributor,http://purl.org/dc/terms/dateSubmitted,http://purl.org/dc/terms/modified
+,Operational Info,Operational Info,Primary Key,N/A,N/A,N/A,N/A,Foreign Key,N/A,N/A,N/A,N/A,Foreign Key,N/A,Auto-Populated,Foreign Key,N/A,N/A,Foreign Key,Auto-Populated,Auto-Populated
+MAEASaM Scope Note (En),Definition (En),Definition (En),A unique identifier assigned to each resource. Format: ADMN-[3-letter country code]-9-digit number (e.g. ADMN-ZWE-000000001).,The name of the administrative area.,"The type of name attribution applied to the administrative area name, such as primary, additional, or historical.","The administrative level of the relevant administrative area within the overall hierarchy (e.g. Level 0, Level 1, Level 2).",The geometric extent of the administrative area. Coordinates should be provided in Well-known Text (WKT) format.,"Links to the MAEASaM ID of the administrative area that the relevant area is part of, where applicable. Generally, level 1 areas link to level 0, and level 2 areas link to level 1.","The name of the country in which the administrative area is located. For level 0 areas, this should match the value given in the administrative area name.",Provide a description of the administrative area.,The licence under which the digital resource may be used or reused.,The level of access permitted for the digital resource.,The person or organisation holding or managing rights associated with the resource.,"Additional information about rights, permissions, restrictions, or copyright status that is not captured by the other rights and access fields.",The recommended citation to use when referring to or reusing the resource.,The individual or organisation responsible for creating the resource record.,Any additional information relevant to this resource that the recorder feels should be documented.,The date on which the resource record was created in the database.,The name of the individual that uploaded this resource record to Arches.,The date on which this resource record was added to Arches.,The most recent date on which the resource record was modified.
+,Input Instructions (En),Input Instructions (En),Please enter the information as free text.,Please enter the information as free text.,"Please write the term exactly as recorded in the ""Name type (cv)"" controlled vocabulary.","Please write the term exactly as recorded in the ""Administrative area level (cv)"" controlled vocabulary.",Please provide the geometry as coordinates in Well-Known Text (WKT) format.,"Please write the MAEASaM ID of the relevant record from the ""Administrative (rm)"" resource instance.",Please enter the information as free text.,Please enter the information as free text.,"Please write the term exactly as recorded in the ""Licences (cv)"" controlled vocabulary.","Please write the term exactly as recorded in the ""Access levels (cv)"" controlled vocabulary.","Please write the MAEASaM ID of the relevant record from the ""Actor (rm)"" resource instance.",Please enter the information as free text.,This field is automatically populated by the system. Leave this field blank.,"Please write the MAEASaM ID of the relevant record from the ""Actor (rm)"" resource instance.",Please enter the information as free text.,Please enter the date in ISO format (YYYY-MM-DD).,"Please write the MAEASaM ID of the relevant record from the ""Actor (rm)"" resource instance.",This field is automatically populated by the system. Leave this field blank.,This field is automatically populated by the system. Leave this field blank.
 MAEASaM Scope Note (Fr),Definition (Fr),Definition (Fr),Identifiant unique attribué à chaque ressource saisie.,,,,,,,,,,,,,La personne ou l'organisation responsable de la création de l'enregistrement de la ressource.,,,,,
 MAEASaM Scope  Note (Ar),Definition (Ar),Definition (Ar),,,,,,,,,,,,,,الشخص أو المنظمة المسؤولة عن إنشاء سجل المورد.,,,,,
 MAEASaM Scope  Note (Pt),Definition (Pt),Definition (Pt),,,,,,,,,,,,,,A pessoa ou organização responsável pela criação do registo do recurso.,,,,,
-Example 1,Example 1,Example 1,ADMN-ZWE-000000001,Zimbabwe,Primary name,,Zimbabwe,Level 0,,Remember to avoid special characters as far as possible.,,,,,,,Remember to avoid special characters as far as possible.,,Renier Hendrik van der Merwe,2026-03-03,2026-03-03
-Example 2,Example 2,Example 2,ADMN-ZWE-000000002,Bulawayo,Primary name,ADMN-ZWE-000000001,Zimbabwe,Level 1,,Remember to avoid special characters as far as possible.,,,,,,,Remember to avoid special characters as far as possible.,,Renier Hendrik van der Merwe,2026-03-03,2026-03-03
+Example 1,Example 1,Example 1,ADMN-ZWE-000000001,Zimbabwe,Primary name,Level 0,,,Zimbabwe,Remember to avoid special characters as far as possible.,,,,,,,Remember to avoid special characters as far as possible.,,Renier Hendrik van der Merwe,2026-03-03,2026-03-03
+Example 2,Example 2,Example 2,ADMN-ZWE-000000002,Bulawayo,Primary name,Level 1,,ADMN-ZWE-000000001,Zimbabwe,Remember to avoid special characters as far as possible.,,,,,,,Remember to avoid special characters as far as possible.,,Renier Hendrik van der Merwe,2026-03-03,2026-03-03
 ,,,,,,,,,,,,,,,,,,,,,
-,Data Type Legend,,Country ,Code (ISO 3166-1 alpha-3),,Language,Code (ISO 639-1),,,,,,,,,,,,,,
-,String,,Benin,BEN,,English,en,,,,,,,,,,,,,,
-,Semantic,,Botswana,BWA,,French,fr,,,,,,,,,,,,,,
-,GeoJSON-feature-collection,,Democratic Republic of the Congo,COD,,Arabic,ar,,,,,,,,,,,,,,
-,Date/EDTF,,Ethiopia,ETH,,Portugeuse,pt,,,,,,,,,,,,,,
+,Data Type Legend,,Country ,Code (ISO 3166-1 alpha-3),,,,Language,Code (ISO 639-1),,,,,,,,,,,,
+,String,,Benin,BEN,,,,English,en,,,,,,,,,,,,
+,Semantic,,Botswana,BWA,,,,French,fr,,,,,,,,,,,,
+,GeoJSON-feature-collection,,Democratic Republic of the Congo,COD,,,,Arabic,ar,,,,,,,,,,,,
+,Date/EDTF,,Ethiopia,ETH,,,,Portugeuse,pt,,,,,,,,,,,,
 ,Resource-Instance-List,,Ghana,GHA,,,,,,,,,,,,,,,,,
 ,Number,,Guinea-Bissau,GNB,,,,,,,,,,,,,,,,,
 ,Concept-list,,Kenya,KEN,,,,,,,,,,,,,,,,,
