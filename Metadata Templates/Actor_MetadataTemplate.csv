@@ -1,6 +1,6 @@
 ﻿Arches terminology,Universal terminology,User form,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19
-CIDOC CRM Semantic Node Class,CIDOC CRM Semantic Node Class,,E42 Identifier,E39 Actor,,,,E74 Group,,,,E27 Site,,,E62 String,E66 Formation,,,E66 Formation,,
-CIDOC CRM Node Class,CIDOC CRM Node Class,,E42 Identifier,E41 Appellation,E55 Type,E51 Contact Point,E55 Type,E74 Group,E55 Type,E50 Date,E50 Date,E45 Address,E53 Place,E53 Place,E62 String,E39 Actor,E62 String,E50 Date,E82 Actor Appellation,E50 Date,E50 Date
+CIDOC CRM Semantic Node Class,CIDOC CRM Semantic Node Class,,E42 Identifier,E39 Actor,,,,E74 Group,,,,E27 Site,,,E62 String,E65 Creation,,,E65 Creation,,
+CIDOC CRM Node Class,CIDOC CRM Node Class,,E42 Identifier,E41 Appellation,E55 Type,E51 Contact Point,E55 Type,E74 Group,E55 Type,E85 Joining,E86 Leaving,E45 Address,E53 Place,E94 Space Primitive,E62 String,E39 Actor,E62 String,E52 Time-Span,E39 Actor,E52 Time-Span,E52 Time-Span
 CIDOC CRM Scope note,CIDOC CRM Scope note,,"This class comprises strings or codes assigned to instances of E1 CRM Entity in order to identify them
 uniquely and permanently within the context of one or more organisations. Such codes are often known
 as inventory numbers, registration codes, etc. and are typically composed of alphanumeric sequences.
@@ -41,9 +41,9 @@ An E39 Actor will typically have more than one E82 Actor Appellation, and instan
 Appellation in turn may have alternative representations. The distinction between corporate and
 personal names, which is particularly important in library applications, should be made by explicitly
 linking the E82 Actor Appellation to an instance of either E21 Person or E74 Group/E40 Legal Body.
-If this is not possible, the distinction can be made through the use of the P2 has type mechanism","This class comprises specific forms of E49 Time Appellation.
-Dates may vary in their degree of precision.","This class comprises specific forms of E49 Time Appellation.
-Dates may vary in their degree of precision.","This class comprises identifiers expressed in coding systems for places, such as postal addresses used
+If this is not possible, the distinction can be made through the use of the P2 has type mechanism","This class comprises the activities that result in an instance of E39 Actor becoming a member of an instance of E74 Group. This class does not imply initiative by either party. It may be the initiative of a third party.
+Typical scenarios include becoming a member of a social organisation, becoming employee of a company, marriage, the adoption of a child by a family and the inauguration of somebody into an official position.","This class comprises the activities that result in an instance of E39 Actor to be disassociated from an instance of E74 Group. This class does not imply initiative by either party. It may be the initiative of a third party. 
+Typical scenarios include the termination of membership in a social organisation, ending the employment at a company, divorce, and the end of tenure of somebody in an official position.","This class comprises identifiers expressed in coding systems for places, such as postal addresses used
 for mailing.
 An E45 Address can be considered both as the name of an E53 Place and as an E51 Contact Point for
 an E39 Actor. This dual aspect is reflected in the multiple inheritance. However, some forms of mailing addresses, such as a postal box, are only instances of E51 Contact Point, since they do not identify any
@@ -60,20 +60,20 @@ reference to a large mobile object – H.M.S Victory. A resolution of this Place
 coordinates would require knowledge of the movements of the vessel and the precise time of death,
 either of which may be revised, and the result would lack historical and cultural relevance.
 Any object can serve as a frame of reference for E53 Place determination. The model foresees the
-notion of a ""section"" of an E19 Physical Object as a valid E53 Place determination","This class comprises extents in space, in particular on the surface of the earth, in the pure sense of
-physics: independent from temporal phenomena and matter.
-The instances of E53 Place are usually determined by reference to the position of “immobile” objects
-such as buildings, cities, mountains, rivers, or dedicated geodetic marks. A Place can be determined by combining a frame of reference and a location with respect to this frame. It may be identified by one or
-more instances of E44 Place Appellation.
-It is sometimes argued that instances of E53 Place are best identified by global coordinates or absolute
-reference systems. However, relative references are often more relevant in the context of cultural
-documentation and tend to be more precise. In particular, we are often interested in position in relation
-to large, mobile objects, such as ships. For example, the Place at which Nelson died is known with
-reference to a large mobile object – H.M.S Victory. A resolution of this Place in terms of absolute
-coordinates would require knowledge of the movements of the vessel and the precise time of death,
-either of which may be revised, and the result would lack historical and cultural relevance.
-Any object can serve as a frame of reference for E53 Place determination. The model foresees the
-notion of a ""section"" of an E19 Physical Object as a valid E53 Place determination","This class comprises the instances of E59 Primitive Values used for documentation such as free text
+notion of a ""section"" of an E19 Physical Object as a valid E53 Place determination","This class comprises instances of E59 Primitive Value for space that should be implemented with
+ appropriate validation, precision and references to spatial coordinate systems to express geometries on
+ or relative to earth, or any other stable constellations of matter, relevant to cultural and scientific
+ documentation.
+ An E94 Space Primitive defines an E53 Place in the sense of a declarative place as elaborated in
+ CRMgeo (Doerr and Hiebel 2013), which means that the identity of the place is derived from its
+ geometric definition. This declarative place allows for the application of all place properties to relate
+ phenomenal places to their approximations expressed with geometries.
+ Instances of E94 Space Primitive provide the ability to link CRM encoded data to the kinds of
+ geometries used in maps or Geoinformation systems. They may be used for visualisation of the
+ instances of E53 Place they define, in their geographic context and for computing topological relations
+ between places based on these geometries.
+ E94 Space Primitive is not further elaborated upon within this model. Statement of compatibility with
+ OPENGIS","This class comprises the instances of E59 Primitive Values used for documentation such as free text
 strings, bitmaps, vector graphics, etc.
 E62 String is not further elaborated upon within the model","This class comprises people, either individually or in groups, who have the potential to perform intentional actions of kinds for which someone may be held responsible.  (Definition of the CIDOC Conceptual Reference Model version 6.2)
  
@@ -84,15 +84,53 @@ London and Continental Railways (E40)
 the Governor of the Bank of England in 1975 (E21)
 Sir Ian McKellan (E21)","This class comprises the instances of E59 Primitive Values used for documentation such as free text
 strings, bitmaps, vector graphics, etc.
-E62 String is not further elaborated upon within the model","This class comprises specific forms of E49 Time Appellation.
-Dates may vary in their degree of precision.","This class comprises any sort of name, number, code or symbol characteristically used to identify an E39 Actor.
-An E39 Actor will typically have more than one E82 Actor Appellation, and instances of E82 Actor
-Appellation in turn may have alternative representations. The distinction between corporate and
-personal names, which is particularly important in library applications, should be made by explicitly
-linking the E82 Actor Appellation to an instance of either E21 Person or E74 Group/E40 Legal Body.
-If this is not possible, the distinction can be made through the use of the P2 has type mechanism.","This class comprises specific forms of E49 Time Appellation.
-Dates may vary in their degree of precision.","This class comprises specific forms of E49 Time Appellation.
-Dates may vary in their degree of precision."
+E62 String is not further elaborated upon within the model","This class comprises abstract temporal extents, in the sense of Galilean physics, having a beginning, an end and a duration. 
+ 
+Time Span has no other semantic connotations. Time-Spans are used to define the temporal extent of instances of E4 Period, E5 Event and any other phenomena valid for a certain time. An E52 Time-Span may be identified by one or more instances of E49 Time Appellation. 
+ 
+Since our knowledge of history is imperfect, instances of E52 Time-Span can best be considered as approximations of the actual Time-Spans of temporal entities. The properties of E52 Time-Span are intended to allow these approximations to be expressed precisely.  An extreme case of approximation, might, for example, define an E52 Time-Span having unknown beginning, end and duration. Used as a common E52 Time-Span for two events, it would nevertheless define them as being simultaneous, even if nothing else was known. (Definition of the CIDOC Conceptual Reference Model version 6.2)
+ 
+Automatic processing and querying of instances of E52 Time-Span is facilitated if data can be parsed into an E61 Time Primitive.
+ 
+Examples:
+1961
+From 12-17-1993 to 12-8-1996
+14h30 – 16h22 4th July 1945
+9.30 am 1.1.1999 to 2.00 pm 1.1.1999
+duration of the Ming Dynasty","This class comprises people, either individually or in groups, who have the potential to perform intentional actions of kinds for which someone may be held responsible.  (Definition of the CIDOC Conceptual Reference Model version 6.2)
+ 
+The CRM does not attempt to model the inadvertent actions of such actors. Individual people should be documented as instances of E21 Person, whereas groups should be documented as instances of either E74 Group or its subclass E40 Legal Body.
+ 
+Examples:
+London and Continental Railways (E40)
+the Governor of the Bank of England in 1975 (E21)
+Sir Ian McKellan (E21)","This class comprises abstract temporal extents, in the sense of Galilean physics, having a beginning, an end and a duration. 
+ 
+Time Span has no other semantic connotations. Time-Spans are used to define the temporal extent of instances of E4 Period, E5 Event and any other phenomena valid for a certain time. An E52 Time-Span may be identified by one or more instances of E49 Time Appellation. 
+ 
+Since our knowledge of history is imperfect, instances of E52 Time-Span can best be considered as approximations of the actual Time-Spans of temporal entities. The properties of E52 Time-Span are intended to allow these approximations to be expressed precisely.  An extreme case of approximation, might, for example, define an E52 Time-Span having unknown beginning, end and duration. Used as a common E52 Time-Span for two events, it would nevertheless define them as being simultaneous, even if nothing else was known. (Definition of the CIDOC Conceptual Reference Model version 6.2)
+ 
+Automatic processing and querying of instances of E52 Time-Span is facilitated if data can be parsed into an E61 Time Primitive.
+ 
+Examples:
+1961
+From 12-17-1993 to 12-8-1996
+14h30 – 16h22 4th July 1945
+9.30 am 1.1.1999 to 2.00 pm 1.1.1999
+duration of the Ming Dynasty","This class comprises abstract temporal extents, in the sense of Galilean physics, having a beginning, an end and a duration. 
+ 
+Time Span has no other semantic connotations. Time-Spans are used to define the temporal extent of instances of E4 Period, E5 Event and any other phenomena valid for a certain time. An E52 Time-Span may be identified by one or more instances of E49 Time Appellation. 
+ 
+Since our knowledge of history is imperfect, instances of E52 Time-Span can best be considered as approximations of the actual Time-Spans of temporal entities. The properties of E52 Time-Span are intended to allow these approximations to be expressed precisely.  An extreme case of approximation, might, for example, define an E52 Time-Span having unknown beginning, end and duration. Used as a common E52 Time-Span for two events, it would nevertheless define them as being simultaneous, even if nothing else was known. (Definition of the CIDOC Conceptual Reference Model version 6.2)
+ 
+Automatic processing and querying of instances of E52 Time-Span is facilitated if data can be parsed into an E61 Time Primitive.
+ 
+Examples:
+1961
+From 12-17-1993 to 12-8-1996
+14h30 – 16h22 4th July 1945
+9.30 am 1.1.1999 to 2.00 pm 1.1.1999
+duration of the Ming Dynasty"
 Semantic Node (card),Group,Group,Identifiers,Actor,,,,Association,,,,Location,,,Description,Recording details,,,Uploading details,,
 Node (En),Metadata (En),Metadata (En),MAEASaM ID,Name,Name type,Contact information,Actor type,Associated with,Nature of association,Start date,End date,Address,Country,Geometry (WKT),Description,Recorder,Comment,Created at,Uploader,Uploaded at,Last modified at
 Node (Fr),Metadata (Fr),Metadata (Fr),MAEASaM ID,Nom,Type de nom,Coordonnées,Type d'acteur,Associé à,Nature de l'association,Date de début,Date de fin,Adresse,Pays,Géométrie,Description,Enregistreur,Commentaire,Date de l'enregistrement,Auteur du téléversement,Date de téléversement,Dernière modification d'enregistrement
