@@ -1,44 +1,52 @@
 ﻿Arches terminology,Universal terminology,User form,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62
-CIDOC CRM Semantic Node Class,CIDOC CRM Semantic Node Class,,E42 Identifier,E7 Activity,E50 Date,E39 Actor,,,E53 Place,,,,,,,,E4 Period,E16 Measurement,,,,E41 Appellation,,E41 Appellation,E55,,,E17 Type Assignment,,,,,,,,,,,E17 Type Assignment,,,,,,,,,,,,,E62 String,,E30 Right,,,,,E66 Formation,,,E66 Formation,,
-CIDOC CRM Node Class,CIDOC CRM Node Class,,E42 Identifier,E7 Activity,E50 Date,E39 Actor,E53 Place,E55 Type,E26 Physical Feature,E53 Place,E17 Type Assignment,E55 Type,E7 Activity,E55 Type,E55 Type,E27 Site,E4 Period,E55 Type,E58 Measurement Unit,E16 Measurement,E53 Place,E53 Place,E41 Appellation,E41 Appellation,E55 Type,E55 Type,E50 Date,E39 Actor,E55 Type,E50 Date,E16 Measurement,E3 Condition State,E50 Date,E39 Actor,E50 Date,E55 Type,E55 Type,E55 Type,E17 Type Assignment,E17 Type Assignment,E62 String,E62 String,E50 Date,E39 Actor,E50 Date,E17 Type Assignment,E55 Type,E17 Type Assignment,E17 Type Assignment,E62 String,E62 String,E62 String,E31 Document,E55 Type,E55 Type,E39 Actor,E62 String,E62 String,E39 Actor,E62 String,E50 Date,E82 Actor Appellation,E50 Date,E50 Date
-CIDOC CRM Scope note,CIDOC CRM Scope note,,"This class comprises strings or codes assigned to instances of E1 CRM Entity in order to identify them uniquely and permanently within the context of one or more organisations. Such codes are often known as inventory numbers, registration codes, etc. and are typically composed of alphanumeric sequences. The class E42 Identifier is not normally used for machine-generated identifiers used for automated processing unless these are also used by human agent. The class E42 Identifier is not normally used for machine-generated identifiers used for automated processing unless these are also used by human agent.","This class comprises actions intentionally carried out by instances of E39 Actor that result in changes
-of state in the cultural, social, or physical systems documented.
-This notion includes complex, composite and long-lasting actions such as the building of a settlement
-or a war, as well as simple, short-lived actions such as the opening of a door.","This class comprises specific forms of E49 Time Appellation. (Definition of the CIDOC Conceptual Reference Model version 6.2.2)
- 
-Dates may vary in their degree of precision.","This class comprises people, either individually or in groups, who have the potential to perform
-intentional actions of kinds for which someone may be held responsible.","This class comprises extents in space, in particular on the surface of the earth, in the pure sense of
-physics: independent from temporal phenomena and matter.
-The instances of E53 Place are usually determined by reference to the position of “immobile” objects
-such as buildings, cities, mountains, rivers, or dedicated geodetic marks. A Place can be determined by combining a frame of reference and a location with respect to this frame. It may be identified by one or
-more instances of E44 Place Appellation.
-It is sometimes argued that instances of E53 Place are best identified by global coordinates or absolute
-reference systems. However, relative references are often more relevant in the context of cultural
-documentation and tend to be more precise. In particular, we are often interested in position in relation
-to large, mobile objects, such as ships. For example, the Place at which Nelson died is known with
-reference to a large mobile object – H.M.S Victory. A resolution of this Place in terms of absolute
-coordinates would require knowledge of the movements of the vessel and the precise time of death,
-either of which may be revised, and the result would lack historical and cultural relevance.
-Any object can serve as a frame of reference for E53 Place determination. The model foresees the
-notion of a ""section"" of an E19 Physical Object as a valid E53 Place determination","This class comprises concepts denoted by terms from thesauri and controlled vocabularies used to
+CIDOC CRM Semantic Node Class,CIDOC CRM Semantic Node Class,,E42 Identifier,E7 Activity,,,E53 Place,,E53 Place,,,,,,,E27 Site,E50 Date,E16 Measurement,,,E53 Place,,E53 Place,,,E7 Activity,,,,,,E17 Type Assignment,,,,,,,E17 Type Assignment,,,,E17 Type Assignment,,,,,,,,,E62 String,E31 Document,E30 Right,,,,,E65 Creation,,,E65 Creation,,
+CIDOC CRM Node Class,CIDOC CRM Node Class,,E42 Identifier,E55 Type,E52 Time-Span,E39 Actor,E94 Space Primitive,E55 Type,E55 Type,E53 Place,E55 Type,E55 Type,E55 Type,E55 Type,E55 Type,E27 Site,E50 Date,E55 Type,E58 Measurement Unit,E16 Measurement,E53 Place,E53 Place,E53 Place,E55 Type,E55 Type,E55 Type,E52 Time-Span,E39 Actor,E55 Type,E50 Date,E16 Measurement,E3 Condition State,E52 Time-Span,E39 Actor,E50 Date,E55 Type,E55 Type,E55 Type,E55 Type,E55 Type,E62 String,E62 String,E52 Time-Span,E39 Actor,E50 Date,E55 Type,E55 Type,E55 Type,E55 Type,E62 String,E62 String,E62 String,E31 Document,E55 Type,E55 Type,E39 Actor,E62 String,E62 String,E39 Actor,E62 String,E52 Time-Span,E39 Actor,E52 Time-Span,E52 Time-Span
+CIDOC CRM Scope note,CIDOC CRM Scope note,,"This class comprises strings or codes assigned to instances of E1 CRM Entity in order to identify them uniquely and permanently within the context of one or more organisations. Such codes are often known as inventory numbers, registration codes, etc. and are typically composed of alphanumeric sequences. The class E42 Identifier is not normally used for machine-generated identifiers used for automated processing unless these are also used by human agent. The class E42 Identifier is not normally used for machine-generated identifiers used for automated processing unless these are also used by human agent.","This class comprises concepts denoted by terms from thesauri and controlled vocabularies used to
 characterize and classify instances of CRM classes. Instances of E55 Type represent concepts in
 contrast to instances of E41 Appellation which are used to name instances of CRM classes.
 E55 Type is the CRM’s interface to domain specific ontologies and thesauri. These can be represented
 in the CRM as subclasses of E55 Type, forming hierarchies of terms, i.e. instances of E55 Type linked
 via P127 has broader term (has narrower term). Such hierarchies may be extended with additional
-properties.","This class comprises identifiable features that are physically attached in an integral way to particular
-physical objects.
-Instances of E26 Physical Feature share many of the attributes of instances of E19 Physical Object.
-They may have a one-, two- or three-dimensional geometric extent, but there are no natural borders that
-separate them completely in an objective way from the carrier objects. For example, a doorway is a
-feature but the door itself, being attached by hinges, is not.
-Instances of E26 Physical Feature can be features in a narrower sense, such as scratches, holes, reliefs,
-surface colours, reflection zones in an opal crystal or a density change in a piece of wood. In the wider
-sense, they are portions of particular objects with partially imaginary borders, such as the core of the
-Earth, an area of property on the surface of the Earth, a landscape or the head of a contiguous marble
-statue. They can be measured and dated, and it is sometimes possible to state who or what is or was
-responsible for them. They cannot be separated from the carrier object, but a segment of the carrier
-object may be identified (or sometimes removed) carrying the complete feature","This class comprises extents in space, in particular on the surface of the earth, in the pure sense of
+properties.","This class comprises abstract temporal extents, in the sense of Galilean physics, having a beginning, an end and a duration. 
+ 
+Time Span has no other semantic connotations. Time-Spans are used to define the temporal extent of instances of E4 Period, E5 Event and any other phenomena valid for a certain time. An E52 Time-Span may be identified by one or more instances of E49 Time Appellation. 
+ 
+Since our knowledge of history is imperfect, instances of E52 Time-Span can best be considered as approximations of the actual Time-Spans of temporal entities. The properties of E52 Time-Span are intended to allow these approximations to be expressed precisely.  An extreme case of approximation, might, for example, define an E52 Time-Span having unknown beginning, end and duration. Used as a common E52 Time-Span for two events, it would nevertheless define them as being simultaneous, even if nothing else was known. (Definition of the CIDOC Conceptual Reference Model version 6.2)
+ 
+Automatic processing and querying of instances of E52 Time-Span is facilitated if data can be parsed into an E61 Time Primitive.
+ 
+Examples:
+1961
+From 12-17-1993 to 12-8-1996
+14h30 – 16h22 4th July 1945
+9.30 am 1.1.1999 to 2.00 pm 1.1.1999
+duration of the Ming Dynasty","This class comprises people, either individually or in groups, who have the potential to perform
+intentional actions of kinds for which someone may be held responsible.","This class comprises instances of E59 Primitive Value for space that should be implemented with
+ appropriate validation, precision and references to spatial coordinate systems to express geometries on
+ or relative to earth, or any other stable constellations of matter, relevant to cultural and scientific
+ documentation.
+ An E94 Space Primitive defines an E53 Place in the sense of a declarative place as elaborated in
+ CRMgeo (Doerr and Hiebel 2013), which means that the identity of the place is derived from its
+ geometric definition. This declarative place allows for the application of all place properties to relate
+ phenomenal places to their approximations expressed with geometries.
+ Instances of E94 Space Primitive provide the ability to link CRM encoded data to the kinds of
+ geometries used in maps or Geoinformation systems. They may be used for visualisation of the
+ instances of E53 Place they define, in their geographic context and for computing topological relations
+ between places based on these geometries.
+ E94 Space Primitive is not further elaborated upon within this model. Statement of compatibility with
+ OPENGIS","This class comprises concepts denoted by terms from thesauri and controlled vocabularies used to
+characterize and classify instances of CRM classes. Instances of E55 Type represent concepts in
+contrast to instances of E41 Appellation which are used to name instances of CRM classes.
+E55 Type is the CRM’s interface to domain specific ontologies and thesauri. These can be represented
+in the CRM as subclasses of E55 Type, forming hierarchies of terms, i.e. instances of E55 Type linked
+via P127 has broader term (has narrower term). Such hierarchies may be extended with additional
+properties.","This class comprises concepts denoted by terms from thesauri and controlled vocabularies used to
+characterize and classify instances of CRM classes. Instances of E55 Type represent concepts in
+contrast to instances of E41 Appellation which are used to name instances of CRM classes.
+E55 Type is the CRM’s interface to domain specific ontologies and thesauri. These can be represented
+in the CRM as subclasses of E55 Type, forming hierarchies of terms, i.e. instances of E55 Type linked
+via P127 has broader term (has narrower term). Such hierarchies may be extended with additional
+properties.","This class comprises extents in space, in particular on the surface of the earth, in the pure sense of
 physics: independent from temporal phenomena and matter.
 The instances of E53 Place are usually determined by reference to the position of “immobile” objects
 such as buildings, cities, mountains, rivers, or dedicated geodetic marks. A Place can be determined by combining a frame of reference and a location with respect to this frame. It may be identified by one or
@@ -49,21 +57,25 @@ documentation and tend to be more precise. In particular, we are often intereste
 to large, mobile objects, such as ships. For example, the Place at which Nelson died is known with
 reference to a large mobile object – H.M.S Victory. A resolution of this Place in terms of absolute
 coordinates would require knowledge of the movements of the vessel and the precise time of death,
-either of which may be revised, and the result would lack historical and cultural relevance","This class comprises the actions of classifying items of whatever kind. Such items include objects,
-specimens, people, actions and concepts.
-This class allows for the documentation of the context of classification acts in cases where the value of
-the classification depends on the personal opinion of the classifier, and the date that the classification
-was made. This class also encompasses the notion of ""determination,"" i.e. the systematic and molecular
-identification of a specimen in biology","This class comprises concepts denoted by terms from thesauri and controlled vocabularies used to
+either of which may be revised, and the result would lack historical and cultural relevance","This class comprises concepts denoted by terms from thesauri and controlled vocabularies used to
+characterize and classify instances of CRM classes. Instances of E55 Type represent concepts in
+contrast to instances of E41 Appellation which are used to name instances of CRM classes.
+E55 Type is the CRM’s interface to domain specific ontologies and thesauri. These can be represented
+in the CRM as subclasses of E55 Type, forming hierarchies of terms, i.e. instances of E55 Type linked
+via P127 has broader term (has narrower term). Such hierarchies may be extended with additional
+properties.","This class comprises concepts denoted by terms from thesauri and controlled vocabularies used to
+characterize and classify instances of CRM classes. Instances of E55 Type represent concepts in
+contrast to instances of E41 Appellation which are used to name instances of CRM classes.
+E55 Type is the CRM’s interface to domain specific ontologies and thesauri. These can be represented
+in the CRM as subclasses of E55 Type, forming hierarchies of terms, i.e. instances of E55 Type linked
+via P127 has broader term (has narrower term). Such hierarchies may be extended with additional
+properties.","This class comprises concepts denoted by terms from thesauri and controlled vocabularies used to
 characterize and classify instances of CRM classes. Instances of E55 Type represent concepts in
 contrast to instances of E41 Appellation which are used to name instances of CRM classes.
 E55 Type is the CRM’s interface to domain specific ontologies and thesauri. These can be represented
 in the CRM as subclasses of E55 Type, forming hierarchies of terms, i.e. instances of E55 Type linked
 via P127 has broader term (has narrower term). Such hierarchies may be extended with additional
 properties.","This class comprises actions intentionally carried out by instances of E39 Actor that result in changes
-of state in the cultural, social, or physical systems documented.
-This notion includes complex, composite and long-lasting actions such as the building of a settlement
-or a war, as well as simple, short-lived actions such as the opening of a door.","This class comprises actions intentionally carried out by instances of E39 Actor that result in changes
 of state in the cultural, social, or physical systems documented.
 This notion includes complex, composite and long-lasting actions such as the building of a settlement
 or a war, as well as simple, short-lived actions such as the opening of a door.","This class comprises concepts denoted by terms from thesauri and controlled vocabularies used to
@@ -77,14 +89,15 @@ In contrast to the purely geometric notion of E53 Place, this class describes co
 the surface of the Earth or other celestial body, which can be represented by photographs, paintings and
 maps.
 Instances of E27 Site are composed of relatively immobile material items and features in a particular
-configuration at a particular location.","This class comprises sets of coherent phenomena or cultural manifestations occurring in time and
-space.
-It is the social or physical coherence of these phenomena that identify an E4 Period and not the
-associated spatiotemporal extent. This extent is only the “ground” or space in an abstract physical sense
-that the actual process of growth, spread and retreat has covered. Consequently, different periods can
-overlap and coexist in time and space, such as when a nomadic culture exists in the same area and time
-as a sedentary culture. This also means that overlapping land use rights, common among first nations,
-amounts to overlapping periods",This class comprises concepts denoted by terms from thesauri and controlled vocabularies used to characterize and classify instances of CRM classes.,"This class is a specialization of E55 Type and comprises the types of measurement units: feet, inches,
+configuration at a particular location.","This class comprises specific forms of E49 Time Appellation. (Definition of the CIDOC Conceptual Reference Model version 6.2.2) 
+ 
+Dates may vary in their degree of precision. 
+ 
+Examples:
+“1900”
+“4-4-1959”
+“19-MAR-1922”
+“19640604”",This class comprises concepts denoted by terms from thesauri and controlled vocabularies used to characterize and classify instances of CRM classes.,"This class is a specialization of E55 Type and comprises the types of measurement units: feet, inches,
 centimetres, litres, lumens, etc. This type is used categorically in the model without reference to instances of it, i.e. the Model does not
 foresee the description of instances of instances of E58 Measurement Unit, e.g.: “instances of cm”.
 Système International (SI) units or internationally recognized non-SI terms should be used whenever
@@ -111,15 +124,20 @@ documentation and tend to be more precise. In particular, we are often intereste
 to large, mobile objects, such as ships. For example, the Place at which Nelson died is known with
 reference to a large mobile object – H.M.S Victory. A resolution of this Place in terms of absolute
 coordinates would require knowledge of the movements of the vessel and the precise time of death,
-either of which may be revised, and the result would lack historical and cultural relevance","This class comprises signs, either meaningful or not, or arrangements of signs following a specific syntax, that are used or can be used to refer to and identify a specific instance of some class or category within a certain context.
- 
-Instances of E41 Appellation do not identify things by their meaning, even if they happen to have one, but instead by convention, tradition, or agreement. Instances of E41 Appellation are cultural constructs; as such, they have a context, a history, and a use in time and space by some group of users. A given instance of E41 Appellation can have alternative forms, i.e., other instances of E41 Appellation that are always regarded as equivalent independent from the thing it denotes. 
- 
-Specific subclasses of E41 Appellation should be used when instances of E41 Appellation of a characteristic form are used for particular objects. Instances of E49 Time Appellation, for example, which take the form of instances of E50 Date, can be easily recognised.","This class comprises signs, either meaningful or not, or arrangements of signs following a specific syntax, that are used or can be used to refer to and identify a specific instance of some class or category within a certain context.
- 
-Instances of E41 Appellation do not identify things by their meaning, even if they happen to have one, but instead by convention, tradition, or agreement. Instances of E41 Appellation are cultural constructs; as such, they have a context, a history, and a use in time and space by some group of users. A given instance of E41 Appellation can have alternative forms, i.e., other instances of E41 Appellation that are always regarded as equivalent independent from the thing it denotes. 
- 
-Specific subclasses of E41 Appellation should be used when instances of E41 Appellation of a characteristic form are used for particular objects. Instances of E49 Time Appellation, for example, which take the form of instances of E50 Date, can be easily recognised.","This class comprises concepts denoted by terms from thesauri and controlled vocabularies used to
+either of which may be revised, and the result would lack historical and cultural relevance","This class comprises extents in space, in particular on the surface of the earth, in the pure sense of
+physics: independent from temporal phenomena and matter.
+The instances of E53 Place are usually determined by reference to the position of “immobile” objects
+such as buildings, cities, mountains, rivers, or dedicated geodetic marks. A Place can be determined by combining a frame of reference and a location with respect to this frame. It may be identified by one or
+more instances of E44 Place Appellation.
+It is sometimes argued that instances of E53 Place are best identified by global coordinates or absolute
+reference systems. However, relative references are often more relevant in the context of cultural
+documentation and tend to be more precise. In particular, we are often interested in position in relation
+to large, mobile objects, such as ships. For example, the Place at which Nelson died is known with
+reference to a large mobile object – H.M.S Victory. A resolution of this Place in terms of absolute
+coordinates would require knowledge of the movements of the vessel and the precise time of death,
+either of which may be revised, and the result would lack historical and cultural relevance.
+Any object can serve as a frame of reference for E53 Place determination. The model foresees the
+notion of a ""section"" of an E19 Physical Object as a valid E53 Place determination.","This class comprises concepts denoted by terms from thesauri and controlled vocabularies used to
 characterize and classify instances of CRM classes. Instances of E55 Type represent concepts in
 contrast to instances of E41 Appellation which are used to name instances of CRM classes.
 E55 Type is the CRM’s interface to domain specific ontologies and thesauri. These can be represented
@@ -131,10 +149,26 @@ contrast to instances of E41 Appellation which are used to name instances of CRM
 E55 Type is the CRM’s interface to domain specific ontologies and thesauri. These can be represented
 in the CRM as subclasses of E55 Type, forming hierarchies of terms, i.e. instances of E55 Type linked
 via P127 has broader term (has narrower term). Such hierarchies may be extended with additional
-properties.","This class comprises identifiers employed, or understood, by communication services to direct
-communications to an instance of E39 Actor. These include E-mail addresses, telephone numbers, post
-office boxes, Fax numbers, URLs etc. Most postal addresses can be considered both as instances of
-E44 Place Appellation and E51 Contact Point. In such cases the subclass E45 Address should be used.","This class comprises people, either individually or in groups, who have the potential to perform
+properties.","This class comprises concepts denoted by terms from thesauri and controlled vocabularies used to
+characterize and classify instances of CRM classes. Instances of E55 Type represent concepts in
+contrast to instances of E41 Appellation which are used to name instances of CRM classes.
+E55 Type is the CRM’s interface to domain specific ontologies and thesauri. These can be represented
+in the CRM as subclasses of E55 Type, forming hierarchies of terms, i.e. instances of E55 Type linked
+via P127 has broader term (has narrower term). Such hierarchies may be extended with additional
+properties.","This class comprises abstract temporal extents, in the sense of Galilean physics, having a beginning, an end and a duration. 
+ 
+Time Span has no other semantic connotations. Time-Spans are used to define the temporal extent of instances of E4 Period, E5 Event and any other phenomena valid for a certain time. An E52 Time-Span may be identified by one or more instances of E49 Time Appellation. 
+ 
+Since our knowledge of history is imperfect, instances of E52 Time-Span can best be considered as approximations of the actual Time-Spans of temporal entities. The properties of E52 Time-Span are intended to allow these approximations to be expressed precisely.  An extreme case of approximation, might, for example, define an E52 Time-Span having unknown beginning, end and duration. Used as a common E52 Time-Span for two events, it would nevertheless define them as being simultaneous, even if nothing else was known. (Definition of the CIDOC Conceptual Reference Model version 6.2)
+ 
+Automatic processing and querying of instances of E52 Time-Span is facilitated if data can be parsed into an E61 Time Primitive.
+ 
+Examples:
+1961
+From 12-17-1993 to 12-8-1996
+14h30 – 16h22 4th July 1945
+9.30 am 1.1.1999 to 2.00 pm 1.1.1999
+duration of the Ming Dynasty","This class comprises people, either individually or in groups, who have the potential to perform
 intentional actions of kinds for which someone may be held responsible.","This class comprises concepts denoted by terms from thesauri and controlled vocabularies used to
 characterize and classify instances of CRM classes. Instances of E55 Type represent concepts in
 contrast to instances of E41 Appellation which are used to name instances of CRM classes.
@@ -151,10 +185,20 @@ during a specific E52 Time Span. In general, the time-span for which a certain c
 asserted may be shorter than the real time-span, for which this condition held.
 The nature of that condition can be described using P2 has type. For example, the E3 Condition State
 “condition of the SS Great Britain between 22 September 1846 and 27 August 1847” can be
-characterized as E55 Type “wrecked”","This class comprises identifiers employed, or understood, by communication services to direct
-communications to an instance of E39 Actor. These include E-mail addresses, telephone numbers, post
-office boxes, Fax numbers, URLs etc. Most postal addresses can be considered both as instances of
-E44 Place Appellation and E51 Contact Point. In such cases the subclass E45 Address should be used.","This class comprises people, either individually or in groups, who have the potential to perform
+characterized as E55 Type “wrecked”","This class comprises abstract temporal extents, in the sense of Galilean physics, having a beginning, an end and a duration. 
+ 
+Time Span has no other semantic connotations. Time-Spans are used to define the temporal extent of instances of E4 Period, E5 Event and any other phenomena valid for a certain time. An E52 Time-Span may be identified by one or more instances of E49 Time Appellation. 
+ 
+Since our knowledge of history is imperfect, instances of E52 Time-Span can best be considered as approximations of the actual Time-Spans of temporal entities. The properties of E52 Time-Span are intended to allow these approximations to be expressed precisely.  An extreme case of approximation, might, for example, define an E52 Time-Span having unknown beginning, end and duration. Used as a common E52 Time-Span for two events, it would nevertheless define them as being simultaneous, even if nothing else was known. (Definition of the CIDOC Conceptual Reference Model version 6.2)
+ 
+Automatic processing and querying of instances of E52 Time-Span is facilitated if data can be parsed into an E61 Time Primitive.
+ 
+Examples:
+1961
+From 12-17-1993 to 12-8-1996
+14h30 – 16h22 4th July 1945
+9.30 am 1.1.1999 to 2.00 pm 1.1.1999
+duration of the Ming Dynasty","This class comprises people, either individually or in groups, who have the potential to perform
 intentional actions of kinds for which someone may be held responsible.","This class comprises identifiers employed, or understood, by communication services to direct communications to an instance of E39 Actor. These include E-mail addresses, telephone numbers, post office boxes, Fax numbers, URLs etc. Most postal addresses can be considered both as instances of E44 Place Appellation and E51 Contact Point. In such cases the subclass E45 Address should be used.","This class comprises concepts denoted by terms from thesauri and controlled vocabularies used to
 characterize and classify instances of CRM classes. Instances of E55 Type represent concepts in
 contrast to instances of E41 Appellation which are used to name instances of CRM classes.
@@ -173,42 +217,60 @@ contrast to instances of E41 Appellation which are used to name instances of CRM
 E55 Type is the CRM’s interface to domain specific ontologies and thesauri. These can be represented
 in the CRM as subclasses of E55 Type, forming hierarchies of terms, i.e. instances of E55 Type linked
 via P127 has broader term (has narrower term). Such hierarchies may be extended with additional
-properties.","This class comprises the actions of classifying items of whatever kind. Such items include objects,
-specimens, people, actions and concepts.
-This class allows for the documentation of the context of classification acts in cases where the value of
-the classification depends on the personal opinion of the classifier, and the date that the classification
-was made. This class also encompasses the notion of ""determination,"" i.e. the systematic and molecular
-identification of a specimen in biology","This class comprises the actions of classifying items of whatever kind. Such items include objects,
-specimens, people, actions and concepts.
-This class allows for the documentation of the context of classification acts in cases where the value of
-the classification depends on the personal opinion of the classifier, and the date that the classification
-was made. This class also encompasses the notion of ""determination,"" i.e. the systematic and molecular
-identification of a specimen in biology","This class comprises the instances of E59 Primitive Values used for documentation such as free text
-strings, bitmaps, vector graphics, etc.","This class comprises the instances of E59 Primitive Values used for documentation such as free text
-strings, bitmaps, vector graphics, etc.
-E62 String is not further elaborated upon within the mode","This class comprises identifiers employed, or understood, by communication services to direct communications to an instance of E39 Actor. These include E-mail addresses, telephone numbers, post office boxes, Fax numbers, URLs etc. Most postal addresses can be considered both as instances of E44 Place Appellation and E51 Contact Point. In such cases the subclass E45 Address should be used.","This class comprises people, either individually or in groups, who have the potential to perform
-intentional actions of kinds for which someone may be held responsible.","This class comprises identifiers employed, or understood, by communication services to direct communications to an instance of E39 Actor. These include E-mail addresses, telephone numbers, post office boxes, Fax numbers, URLs etc. Most postal addresses can be considered both as instances of E44 Place Appellation and E51 Contact Point. In such cases the subclass E45 Address should be used.","This class comprises the actions of classifying items of whatever kind. Such items include objects,
-specimens, people, actions and concepts.
-This class allows for the documentation of the context of classification acts in cases where the value of
-the classification depends on the personal opinion of the classifier, and the date that the classification
-was made. This class also encompasses the notion of ""determination,"" i.e. the systematic and molecular
-identification of a specimen in biology","This class comprises concepts denoted by terms from thesauri and controlled vocabularies used to
+properties.","This class comprises concepts denoted by terms from thesauri and controlled vocabularies used to
 characterize and classify instances of CRM classes. Instances of E55 Type represent concepts in
 contrast to instances of E41 Appellation which are used to name instances of CRM classes.
 E55 Type is the CRM’s interface to domain specific ontologies and thesauri. These can be represented
 in the CRM as subclasses of E55 Type, forming hierarchies of terms, i.e. instances of E55 Type linked
 via P127 has broader term (has narrower term). Such hierarchies may be extended with additional
-properties.","This class comprises the actions of classifying items of whatever kind. Such items include objects,
-specimens, people, actions and concepts.
-This class allows for the documentation of the context of classification acts in cases where the value of
-the classification depends on the personal opinion of the classifier, and the date that the classification
-was made. This class also encompasses the notion of ""determination,"" i.e. the systematic and molecular
-identification of a specimen in biology","This class comprises the actions of classifying items of whatever kind. Such items include objects,
-specimens, people, actions and concepts.
-This class allows for the documentation of the context of classification acts in cases where the value of
-the classification depends on the personal opinion of the classifier, and the date that the classification
-was made. This class also encompasses the notion of ""determination,"" i.e. the systematic and molecular
-identification of a specimen in biology","This class comprises the instances of E59 Primitive Values used for documentation such as free text
+properties.","This class comprises concepts denoted by terms from thesauri and controlled vocabularies used to
+characterize and classify instances of CRM classes. Instances of E55 Type represent concepts in
+contrast to instances of E41 Appellation which are used to name instances of CRM classes.
+E55 Type is the CRM’s interface to domain specific ontologies and thesauri. These can be represented
+in the CRM as subclasses of E55 Type, forming hierarchies of terms, i.e. instances of E55 Type linked
+via P127 has broader term (has narrower term). Such hierarchies may be extended with additional
+properties.","This class comprises the instances of E59 Primitive Values used for documentation such as free text
+strings, bitmaps, vector graphics, etc.","This class comprises the instances of E59 Primitive Values used for documentation such as free text
+strings, bitmaps, vector graphics, etc.
+E62 String is not further elaborated upon within the mode","This class comprises abstract temporal extents, in the sense of Galilean physics, having a beginning, an end and a duration. 
+ 
+Time Span has no other semantic connotations. Time-Spans are used to define the temporal extent of instances of E4 Period, E5 Event and any other phenomena valid for a certain time. An E52 Time-Span may be identified by one or more instances of E49 Time Appellation. 
+ 
+Since our knowledge of history is imperfect, instances of E52 Time-Span can best be considered as approximations of the actual Time-Spans of temporal entities. The properties of E52 Time-Span are intended to allow these approximations to be expressed precisely.  An extreme case of approximation, might, for example, define an E52 Time-Span having unknown beginning, end and duration. Used as a common E52 Time-Span for two events, it would nevertheless define them as being simultaneous, even if nothing else was known. (Definition of the CIDOC Conceptual Reference Model version 6.2)
+ 
+Automatic processing and querying of instances of E52 Time-Span is facilitated if data can be parsed into an E61 Time Primitive.
+ 
+Examples:
+1961
+From 12-17-1993 to 12-8-1996
+14h30 – 16h22 4th July 1945
+9.30 am 1.1.1999 to 2.00 pm 1.1.1999
+duration of the Ming Dynasty","This class comprises people, either individually or in groups, who have the potential to perform
+intentional actions of kinds for which someone may be held responsible.","This class comprises identifiers employed, or understood, by communication services to direct communications to an instance of E39 Actor. These include E-mail addresses, telephone numbers, post office boxes, Fax numbers, URLs etc. Most postal addresses can be considered both as instances of E44 Place Appellation and E51 Contact Point. In such cases the subclass E45 Address should be used.","This class comprises concepts denoted by terms from thesauri and controlled vocabularies used to
+characterize and classify instances of CRM classes. Instances of E55 Type represent concepts in
+contrast to instances of E41 Appellation which are used to name instances of CRM classes.
+E55 Type is the CRM’s interface to domain specific ontologies and thesauri. These can be represented
+in the CRM as subclasses of E55 Type, forming hierarchies of terms, i.e. instances of E55 Type linked
+via P127 has broader term (has narrower term). Such hierarchies may be extended with additional
+properties.","This class comprises concepts denoted by terms from thesauri and controlled vocabularies used to
+characterize and classify instances of CRM classes. Instances of E55 Type represent concepts in
+contrast to instances of E41 Appellation which are used to name instances of CRM classes.
+E55 Type is the CRM’s interface to domain specific ontologies and thesauri. These can be represented
+in the CRM as subclasses of E55 Type, forming hierarchies of terms, i.e. instances of E55 Type linked
+via P127 has broader term (has narrower term). Such hierarchies may be extended with additional
+properties.","This class comprises concepts denoted by terms from thesauri and controlled vocabularies used to
+characterize and classify instances of CRM classes. Instances of E55 Type represent concepts in
+contrast to instances of E41 Appellation which are used to name instances of CRM classes.
+E55 Type is the CRM’s interface to domain specific ontologies and thesauri. These can be represented
+in the CRM as subclasses of E55 Type, forming hierarchies of terms, i.e. instances of E55 Type linked
+via P127 has broader term (has narrower term). Such hierarchies may be extended with additional
+properties.","This class comprises concepts denoted by terms from thesauri and controlled vocabularies used to
+characterize and classify instances of CRM classes. Instances of E55 Type represent concepts in
+contrast to instances of E41 Appellation which are used to name instances of CRM classes.
+E55 Type is the CRM’s interface to domain specific ontologies and thesauri. These can be represented
+in the CRM as subclasses of E55 Type, forming hierarchies of terms, i.e. instances of E55 Type linked
+via P127 has broader term (has narrower term). Such hierarchies may be extended with additional
+properties.","This class comprises the instances of E59 Primitive Values used for documentation such as free text
 strings, bitmaps, vector graphics, etc.","This class comprises the instances of E59 Primitive Values used for documentation such as free text
 strings, bitmaps, vector graphics, etc.","This class comprises the instances of E59 Primitive Values used for documentation such as free text
 strings, bitmaps, vector graphics, etc.
@@ -236,15 +298,53 @@ London and Continental Railways (E40)
 the Governor of the Bank of England in 1975 (E21)
 Sir Ian McKellan (E21)","This class comprises the instances of E59 Primitive Values used for documentation such as free text
 strings, bitmaps, vector graphics, etc.
-E62 String is not further elaborated upon within the mode","This class comprises specific forms of E49 Time Appellation.
-Dates may vary in their degree of precision.","This class comprises any sort of name, number, code or symbol characteristically used to identify an E39 Actor.
-An E39 Actor will typically have more than one E82 Actor Appellation, and instances of E82 Actor
-Appellation in turn may have alternative representations. The distinction between corporate and
-personal names, which is particularly important in library applications, should be made by explicitly
-linking the E82 Actor Appellation to an instance of either E21 Person or E74 Group/E40 Legal Body.
-If this is not possible, the distinction can be made through the use of the P2 has type mechanism.","This class comprises specific forms of E49 Time Appellation.
-Dates may vary in their degree of precision.","This class comprises specific forms of E49 Time Appellation.
-Dates may vary in their degree of precision."
+E62 String is not further elaborated upon within the mode","This class comprises abstract temporal extents, in the sense of Galilean physics, having a beginning, an end and a duration. 
+ 
+Time Span has no other semantic connotations. Time-Spans are used to define the temporal extent of instances of E4 Period, E5 Event and any other phenomena valid for a certain time. An E52 Time-Span may be identified by one or more instances of E49 Time Appellation. 
+ 
+Since our knowledge of history is imperfect, instances of E52 Time-Span can best be considered as approximations of the actual Time-Spans of temporal entities. The properties of E52 Time-Span are intended to allow these approximations to be expressed precisely.  An extreme case of approximation, might, for example, define an E52 Time-Span having unknown beginning, end and duration. Used as a common E52 Time-Span for two events, it would nevertheless define them as being simultaneous, even if nothing else was known. (Definition of the CIDOC Conceptual Reference Model version 6.2)
+ 
+Automatic processing and querying of instances of E52 Time-Span is facilitated if data can be parsed into an E61 Time Primitive.
+ 
+Examples:
+1961
+From 12-17-1993 to 12-8-1996
+14h30 – 16h22 4th July 1945
+9.30 am 1.1.1999 to 2.00 pm 1.1.1999
+duration of the Ming Dynasty","This class comprises people, either individually or in groups, who have the potential to perform intentional actions of kinds for which someone may be held responsible.  (Definition of the CIDOC Conceptual Reference Model version 6.2)
+ 
+The CRM does not attempt to model the inadvertent actions of such actors. Individual people should be documented as instances of E21 Person, whereas groups should be documented as instances of either E74 Group or its subclass E40 Legal Body.
+ 
+Examples:
+London and Continental Railways (E40)
+the Governor of the Bank of England in 1975 (E21)
+Sir Ian McKellan (E21)","This class comprises abstract temporal extents, in the sense of Galilean physics, having a beginning, an end and a duration. 
+ 
+Time Span has no other semantic connotations. Time-Spans are used to define the temporal extent of instances of E4 Period, E5 Event and any other phenomena valid for a certain time. An E52 Time-Span may be identified by one or more instances of E49 Time Appellation. 
+ 
+Since our knowledge of history is imperfect, instances of E52 Time-Span can best be considered as approximations of the actual Time-Spans of temporal entities. The properties of E52 Time-Span are intended to allow these approximations to be expressed precisely.  An extreme case of approximation, might, for example, define an E52 Time-Span having unknown beginning, end and duration. Used as a common E52 Time-Span for two events, it would nevertheless define them as being simultaneous, even if nothing else was known. (Definition of the CIDOC Conceptual Reference Model version 6.2)
+ 
+Automatic processing and querying of instances of E52 Time-Span is facilitated if data can be parsed into an E61 Time Primitive.
+ 
+Examples:
+1961
+From 12-17-1993 to 12-8-1996
+14h30 – 16h22 4th July 1945
+9.30 am 1.1.1999 to 2.00 pm 1.1.1999
+duration of the Ming Dynasty","This class comprises abstract temporal extents, in the sense of Galilean physics, having a beginning, an end and a duration. 
+ 
+Time Span has no other semantic connotations. Time-Spans are used to define the temporal extent of instances of E4 Period, E5 Event and any other phenomena valid for a certain time. An E52 Time-Span may be identified by one or more instances of E49 Time Appellation. 
+ 
+Since our knowledge of history is imperfect, instances of E52 Time-Span can best be considered as approximations of the actual Time-Spans of temporal entities. The properties of E52 Time-Span are intended to allow these approximations to be expressed precisely.  An extreme case of approximation, might, for example, define an E52 Time-Span having unknown beginning, end and duration. Used as a common E52 Time-Span for two events, it would nevertheless define them as being simultaneous, even if nothing else was known. (Definition of the CIDOC Conceptual Reference Model version 6.2)
+ 
+Automatic processing and querying of instances of E52 Time-Span is facilitated if data can be parsed into an E61 Time Primitive.
+ 
+Examples:
+1961
+From 12-17-1993 to 12-8-1996
+14h30 – 16h22 4th July 1945
+9.30 am 1.1.1999 to 2.00 pm 1.1.1999
+duration of the Ming Dynasty"
 Semantic Node (card),Group,Group,Identifiers,Activity summary,,,Geometry information,,Site description,,,,,,,Related site,Chronology,Measurements,,,MAEASaM grid,,Administrative information,,,Survey details,,,,,,Condition assessment,,,,,,,,,,,Threats,,,,,,,,,Additional information,Sources,Copyright/Access,,,,,Recording details,,,Uploading details,,
 Node (En),Metadata (En),Metadata (En),MAEASaM ID,Activity type,Activity date,Activity actor,Geometry (WKT),Geometry qualifier,Evidence,Evidence shape,Interpretation,Interpretation certainty,Ground truthing,Land use land cover,Climatic zone,Related site,Chronology,Measurement type,Measurement unit,Measurement value,Grid level 1,Grid level 2,Administrative area name,Administrative area type,Administrative area level,Survey type,Survey date,Surveyor name,Image type,Date of image,Spatial resolution,Overall condition,Assessment date,Assessor name,Date of image used,Disturbance cause,Disturbance frequency,Disturbance effect,Extent of impact,Severity of impact,Condition comments,Recommendation for management of disturbance,Threat assessment date,Threat assessor name,Date of image used,Basis of threat assessment,Threat type,Threat severity,Probability of threat affecting site,Threat comments,Recommendation for management of threat,Additional information,Sources,Licence,Access level,Rights holder,Rights Notes,Preferred Citation,Recorder,Comment,Created at,Uploader,Uploaded at,Last modified at
 Node (Fr),Metadata (Fr),Metadata (Fr),MAEASaM ID,Type d’activité,Date de l’activité,Acteur de l’activité,Géométrie (WKT),Qualificatif de géométrie,Preuves,Forme des preuves,Interprétation,Certitude d'interprétation,Le sol a été vérifié,Utilisation du sol Couverture du sol,Zone climatique,Site associé,Chronologie,Type de mesure,Unité de mesure,Valeur de la mesure,Niveau de grille 1,Niveau de grille2,Nom de la zone d'administration,Type de zone administrative,Niveau administratif,Type d'enquête,Date de l'enquête,Nom de l’enquêteur / de l’enquêtrice,Type d'image,Date de l'image,Résolution spatiale,État général,Date d'évaluation,Nom de l'évaluateur,Date de l'image utilisée,Cause de la perturbation,Fréquence de la perturbation,Effet de la perturbation,Étendue de l’impact,Gravité de l'impact,Commentaires sur les perturbations,Recommandation pour la gestion des perturbations,Date de l'évaluation de la menace,Nom de l'évaluateur de la menace,Date de l'image utilisée,Base de l'évaluation de la menace,Type de menace,Gravité de la menace,Probabilité que la menace affecte le site,Commentaires sur les menaces,Recommandation pour la gestion de la menace,Informations complémentaires,Sources,Licence,Niveau d’accès,Titulaire des droits,Informations sur les droits d'auteur,Citation recommandée,Enregistreur,Commentaire,Date de l'enregistrement,Auteur du téléversement,Date de téléversement,Dernière modification d'enregistrement

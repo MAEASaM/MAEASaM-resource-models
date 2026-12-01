@@ -996,7 +996,7 @@
                     "label": {
                         "en": "MAEASaM ID"
                     },
-                    "node_id": "3471c0cc-f0c8-11ee-b0a7-493e03c8740a",
+                    "node_id": "5bfec7a4-c0aa-44e1-a1c8-b098663516dd",
                     "sortorder": 0,
                     "visible": true,
                     "widget_id": "10000000-0000-0000-0000-000000000001"
@@ -1635,7 +1635,7 @@
                     "edgeid": "093bef68-e956-40c5-9d71-a92bd66c1529",
                     "graph_id": "15bb7d39-f1f1-44f5-bcf5-37029ff5f53e",
                     "name": null,
-                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P121_overlaps_with",
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P168_place_is_defined_by",
                     "rangenode_id": "f82bd9ac-f0d8-11ee-b0a7-493e03c8740a"
                 },
                 {
@@ -1662,7 +1662,7 @@
                     "edgeid": "1515e85e-68e8-41b5-854d-10b41e8edd5d",
                     "graph_id": "15bb7d39-f1f1-44f5-bcf5-37029ff5f53e",
                     "name": null,
-                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P141_assigned",
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P14_carried_out_by",
                     "rangenode_id": "f4425d1c-f0e6-11ee-b0a7-493e03c8740a"
                 },
                 {
@@ -1680,7 +1680,7 @@
                     "edgeid": "1bd74338-a50d-4dfd-a734-a50654eb88c7",
                     "graph_id": "15bb7d39-f1f1-44f5-bcf5-37029ff5f53e",
                     "name": null,
-                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P9_consists_of",
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
                     "rangenode_id": "82beb2fa-57eb-11f0-a27b-00505683efec"
                 },
                 {
@@ -1689,7 +1689,7 @@
                     "edgeid": "1c432742-94d6-4ba4-8f67-cfc444448b95",
                     "graph_id": "15bb7d39-f1f1-44f5-bcf5-37029ff5f53e",
                     "name": null,
-                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P1i_identifies",
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
                     "rangenode_id": "ef8ecdde-f0da-11ee-b0a7-493e03c8740a"
                 },
                 {
@@ -1716,7 +1716,7 @@
                     "edgeid": "23272616-1f00-41bc-8d25-fd25c05e4544",
                     "graph_id": "15bb7d39-f1f1-44f5-bcf5-37029ff5f53e",
                     "name": null,
-                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P11_had_participant",
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P14_carried_out_by",
                     "rangenode_id": "97da8c7e-57fb-11f0-a350-00505683efec"
                 },
                 {
@@ -1752,7 +1752,7 @@
                     "edgeid": "3284d0a6-1284-4e7b-8958-2cf25c8a3690",
                     "graph_id": "15bb7d39-f1f1-44f5-bcf5-37029ff5f53e",
                     "name": null,
-                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P15i_influenced",
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P39i_was_measured_by",
                     "rangenode_id": "4c2a2130-f0e8-11ee-b0a7-493e03c8740a"
                 },
                 {
@@ -1761,7 +1761,7 @@
                     "edgeid": "34dc80e5-0db0-42d7-896e-38c6c5313c51",
                     "graph_id": "15bb7d39-f1f1-44f5-bcf5-37029ff5f53e",
                     "name": null,
-                    "ontologyproperty": "http://www.ics.forth.gr/isl/CRMdig/L54_is_same-as",
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P67_refers_to",
                     "rangenode_id": "7f773bcc-f0ca-11ee-b0a7-493e03c8740a"
                 },
                 {
@@ -1770,7 +1770,7 @@
                     "edgeid": "351d60ae-410a-44f7-b197-0666057bc3f9",
                     "graph_id": "15bb7d39-f1f1-44f5-bcf5-37029ff5f53e",
                     "name": null,
-                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P9_consists_of",
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
                     "rangenode_id": "a8bd4fa5-57eb-11f0-8457-00505683efec"
                 },
                 {
@@ -1806,7 +1806,7 @@
                     "edgeid": "45430dd7-f24f-46db-ad52-3a1322fba3ba",
                     "graph_id": "15bb7d39-f1f1-44f5-bcf5-37029ff5f53e",
                     "name": null,
-                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P15i_influenced",
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P140i_was_attributed_by",
                     "rangenode_id": "d1b4fe8a-f0e6-11ee-b0a7-493e03c8740a"
                 },
                 {
@@ -1815,7 +1815,7 @@
                     "edgeid": "47eb9278-138d-4035-9f9a-4b3da544c514",
                     "graph_id": "15bb7d39-f1f1-44f5-bcf5-37029ff5f53e",
                     "name": null,
-                    "ontologyproperty": "http://www.ics.forth.gr/isl/CRMdig/L54_is_same-as",
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P67_refers_to",
                     "rangenode_id": "c51c734a-f0d9-11ee-b0a7-493e03c8740a"
                 },
                 {
@@ -1824,7 +1824,7 @@
                     "edgeid": "492ee4c0-5bb0-45ca-854c-dcdcad4c7e92",
                     "graph_id": "15bb7d39-f1f1-44f5-bcf5-37029ff5f53e",
                     "name": null,
-                    "ontologyproperty": "http://www.ics.forth.gr/isl/CRMdig/L54_is_same-as",
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
                     "rangenode_id": "99f2b682-f0cc-11ee-b0a7-493e03c8740a"
                 },
                 {
@@ -1842,7 +1842,7 @@
                     "edgeid": "5b800c3f-2f01-4588-878b-63ca71dc9ba5",
                     "graph_id": "15bb7d39-f1f1-44f5-bcf5-37029ff5f53e",
                     "name": null,
-                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P141_assigned",
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
                     "rangenode_id": "e0e08284-f0e7-11ee-b0a7-493e03c8740a"
                 },
                 {
@@ -1896,7 +1896,7 @@
                     "edgeid": "6c403a13-4638-44cd-8aa7-d14dd373376e",
                     "graph_id": "15bb7d39-f1f1-44f5-bcf5-37029ff5f53e",
                     "name": null,
-                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P15i_influenced",
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
                     "rangenode_id": "fdc9b024-f0cd-11ee-b0a7-493e03c8740a"
                 },
                 {
@@ -1977,7 +1977,7 @@
                     "edgeid": "9ad55ef9-d208-4a8e-ae2b-d69ae336f641",
                     "graph_id": "15bb7d39-f1f1-44f5-bcf5-37029ff5f53e",
                     "name": null,
-                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P12_occurred_in_the_presence_of",
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P4_has_time-span",
                     "rangenode_id": "1b010d4e-f0e3-11ee-b0a7-493e03c8740a"
                 },
                 {
@@ -2004,7 +2004,7 @@
                     "edgeid": "b545bf20-12ff-4924-bd2b-85a6dcf6f929",
                     "graph_id": "15bb7d39-f1f1-44f5-bcf5-37029ff5f53e",
                     "name": null,
-                    "ontologyproperty": "http://www.ics.forth.gr/isl/CRMdig/L54_is_same-as",
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P67_refers_to",
                     "rangenode_id": "dc4bd846-57e9-11f0-a22c-00505683efec"
                 },
                 {
@@ -2013,7 +2013,7 @@
                     "edgeid": "bcd7163a-3cfd-4c54-86f1-b3e41811614b",
                     "graph_id": "15bb7d39-f1f1-44f5-bcf5-37029ff5f53e",
                     "name": null,
-                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P9_consists_of",
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
                     "rangenode_id": "a9561003-2c1e-11f0-a2cd-00505683efec"
                 },
                 {
@@ -2022,7 +2022,7 @@
                     "edgeid": "be379422-4456-4640-acfc-3ae3971ad8e2",
                     "graph_id": "15bb7d39-f1f1-44f5-bcf5-37029ff5f53e",
                     "name": null,
-                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P141_assigned",
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
                     "rangenode_id": "831dd86a-f0e5-11ee-b0a7-493e03c8740a"
                 },
                 {
@@ -2031,7 +2031,7 @@
                     "edgeid": "c1d6cd36-3505-4b99-b047-92217290b14b",
                     "graph_id": "15bb7d39-f1f1-44f5-bcf5-37029ff5f53e",
                     "name": null,
-                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P92_brought_into_existence",
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P4_has_time-span",
                     "rangenode_id": "60c4dbb5-57fb-11f0-9462-00505683efec"
                 },
                 {
@@ -2058,7 +2058,7 @@
                     "edgeid": "cbf5be67-415d-45c1-b49e-eef3b4189d8d",
                     "graph_id": "15bb7d39-f1f1-44f5-bcf5-37029ff5f53e",
                     "name": null,
-                    "ontologyproperty": "http://www.ics.forth.gr/isl/CRMdig/L54_is_same-as",
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P4_has_time-span",
                     "rangenode_id": "d33995f8-2c1e-11f0-b476-00505683efec"
                 },
                 {
@@ -2067,7 +2067,7 @@
                     "edgeid": "ce1f88a1-662d-400a-bcae-c63f297cf467",
                     "graph_id": "15bb7d39-f1f1-44f5-bcf5-37029ff5f53e",
                     "name": null,
-                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P9_consists_of",
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
                     "rangenode_id": "c55d52c4-57ea-11f0-b3e7-00505683efec"
                 },
                 {
@@ -2076,7 +2076,7 @@
                     "edgeid": "d4867e82-ad4d-4b56-a58b-8be697a3de5d",
                     "graph_id": "15bb7d39-f1f1-44f5-bcf5-37029ff5f53e",
                     "name": null,
-                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P1i_identifies",
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P89_falls_within",
                     "rangenode_id": "74dffc20-f0da-11ee-b0a7-493e03c8740a"
                 },
                 {
@@ -2085,7 +2085,7 @@
                     "edgeid": "d4a897d9-8739-43c3-b4b6-7b223b20a3d4",
                     "graph_id": "15bb7d39-f1f1-44f5-bcf5-37029ff5f53e",
                     "name": null,
-                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P15i_influenced",
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P140i_was_attributed_by",
                     "rangenode_id": "28b3556c-f0e0-11ee-b0a7-493e03c8740a"
                 },
                 {
@@ -2103,7 +2103,7 @@
                     "edgeid": "dc3de506-600e-45e2-8112-d5c59c3787f8",
                     "graph_id": "15bb7d39-f1f1-44f5-bcf5-37029ff5f53e",
                     "name": null,
-                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P15i_influenced",
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P16i_was_used_for",
                     "rangenode_id": "a75e0c2c-f0db-11ee-b0a7-493e03c8740a"
                 },
                 {
@@ -2130,7 +2130,7 @@
                     "edgeid": "e599872d-3b4a-43aa-8ebb-5f656a070720",
                     "graph_id": "15bb7d39-f1f1-44f5-bcf5-37029ff5f53e",
                     "name": null,
-                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P1_is_identified_by",
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P67_refers_to",
                     "rangenode_id": "507db354-f0da-11ee-b0a7-493e03c8740a"
                 },
                 {
@@ -2139,7 +2139,7 @@
                     "edgeid": "ea1db53e-1768-4e16-8d4f-f42b0624d8ae",
                     "graph_id": "15bb7d39-f1f1-44f5-bcf5-37029ff5f53e",
                     "name": null,
-                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P12_occurred_in_the_presence_of",
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P4_has_time-span",
                     "rangenode_id": "0b65af94-f0dd-11ee-b0a7-493e03c8740a"
                 },
                 {
@@ -2166,7 +2166,7 @@
                     "edgeid": "ed70bc8a-11e9-4ca0-b88e-84e2e1befca6",
                     "graph_id": "15bb7d39-f1f1-44f5-bcf5-37029ff5f53e",
                     "name": null,
-                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P15i_influenced",
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
                     "rangenode_id": "7d79910c-f0d0-11ee-b0a7-493e03c8740a"
                 },
                 {
@@ -2184,7 +2184,7 @@
                     "edgeid": "f3eb3e44-cf15-4053-baef-d2be1821aea9",
                     "graph_id": "15bb7d39-f1f1-44f5-bcf5-37029ff5f53e",
                     "name": null,
-                    "ontologyproperty": "http://www.ics.forth.gr/isl/CRMdig/L54_is_same-as",
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P4_has_time-span",
                     "rangenode_id": "cc214254-6908-11ef-ba90-4b5560e246ab"
                 },
                 {
@@ -2193,7 +2193,7 @@
                     "edgeid": "fdca29ff-cdf2-4e1d-b9f1-e56a470e931f",
                     "graph_id": "15bb7d39-f1f1-44f5-bcf5-37029ff5f53e",
                     "name": null,
-                    "ontologyproperty": "http://www.ics.forth.gr/isl/CRMdig/L54_is_same-as",
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P67_refers_to",
                     "rangenode_id": "3ea3a5aa-f0d8-11ee-b0a7-493e03c8740a"
                 },
                 {
@@ -2231,7 +2231,7 @@
                     "edgeid": "6cad5e1a-4b21-43e2-8f68-6137b71d2447",
                     "graph_id": "15bb7d39-f1f1-44f5-bcf5-37029ff5f53e",
                     "name": null,
-                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P92_brought_into_existence",
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P4_has_time-span",
                     "rangenode_id": "84792eeb-57fb-11f0-b43b-00505683efec",
                     "source_identifier_id": null
                 },
@@ -2241,7 +2241,7 @@
                     "edgeid": "1807d42e-9143-402b-890c-b9914b7b842a",
                     "graph_id": "15bb7d39-f1f1-44f5-bcf5-37029ff5f53e",
                     "name": null,
-                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P1_is_identified_by",
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P14_carried_out_by",
                     "rangenode_id": "092e2512-e885-4b7c-9392-7e60e5d7fc61",
                     "source_identifier_id": null
                 },
@@ -2251,7 +2251,7 @@
                     "edgeid": "0c97698b-5615-4fde-a703-fb36be48d6f5",
                     "graph_id": "15bb7d39-f1f1-44f5-bcf5-37029ff5f53e",
                     "name": null,
-                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P92_brought_into_existence",
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P4_has_time-span",
                     "rangenode_id": "6989a2dd-02cd-4ad8-b4b3-ed59f1b90857",
                     "source_identifier_id": null
                 },
@@ -2290,6 +2290,15 @@
                     "name": null,
                     "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
                     "rangenode_id": "90152817-bda7-45f5-b0b3-1e75afebf491"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "3471c0cc-f0c8-11ee-b0a7-493e03c8740a",
+                    "edgeid": "30a9f8dc-8e65-4e97-976d-419a26d53731",
+                    "graph_id": "15bb7d39-f1f1-44f5-bcf5-37029ff5f53e",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P1_is_identified_by",
+                    "rangenode_id": "5bfec7a4-c0aa-44e1-a1c8-b098663516dd"
                 }
             ],
             "functions_x_graphs": [
@@ -2522,8 +2531,8 @@
                     "name": "Survey date",
                     "nodegroup_id": "a75e0c2c-f0db-11ee-b0a7-493e03c8740a",
                     "nodeid": "0b65af94-f0dd-11ee-b0a7-493e03c8740a",
-                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E50_Date",
-                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P12_occurred_in_the_presence_of",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E52_Time-Span",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P4_has_time-span",
                     "sortorder": 0,
                     "sourcebranchpublication_id": null
                 },
@@ -2608,8 +2617,8 @@
                     "name": "Assessment date",
                     "nodegroup_id": "28b3556c-f0e0-11ee-b0a7-493e03c8740a",
                     "nodeid": "1b010d4e-f0e3-11ee-b0a7-493e03c8740a",
-                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E50_Date",
-                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P12_occurred_in_the_presence_of",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E52_Time-Span",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P4_has_time-span",
                     "sortorder": 0,
                     "sourcebranchpublication_id": null
                 },
@@ -2655,7 +2664,7 @@
                     "nodegroup_id": "28b3556c-f0e0-11ee-b0a7-493e03c8740a",
                     "nodeid": "28b3556c-f0e0-11ee-b0a7-493e03c8740a",
                     "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E17_Type_Assignment",
-                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P15i_influenced",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P140i_was_attributed_by",
                     "sortorder": 0,
                     "sourcebranchpublication_id": null
                 },
@@ -2693,13 +2702,13 @@
                     "fieldname": "MAEASaMID",
                     "graph_id": "15bb7d39-f1f1-44f5-bcf5-37029ff5f53e",
                     "hascustomalias": false,
-                    "is_collector": true,
+                    "is_collector": false,
                     "isrequired": true,
                     "issearchable": true,
                     "istopnode": false,
                     "name": "MAEASaM ID",
                     "nodegroup_id": "3471c0cc-f0c8-11ee-b0a7-493e03c8740a",
-                    "nodeid": "3471c0cc-f0c8-11ee-b0a7-493e03c8740a",
+                    "nodeid": "5bfec7a4-c0aa-44e1-a1c8-b098663516dd",
                     "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E42_Identifier",
                     "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P1_is_identified_by",
                     "sortorder": 0,
@@ -2770,7 +2779,7 @@
                     "nodegroup_id": "3ea3a5aa-f0d8-11ee-b0a7-493e03c8740a",
                     "nodeid": "3ea3a5aa-f0d8-11ee-b0a7-493e03c8740a",
                     "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E53_Place",
-                    "parentproperty": "http://www.ics.forth.gr/isl/CRMdig/L54_is_same-as",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P67_refers_to",
                     "sortorder": 0,
                     "sourcebranchpublication_id": null
                 },
@@ -2839,7 +2848,7 @@
                     "nodegroup_id": "4c2a2130-f0e8-11ee-b0a7-493e03c8740a",
                     "nodeid": "4c2a2130-f0e8-11ee-b0a7-493e03c8740a",
                     "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E16_Measurement",
-                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P15i_influenced",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P39i_was_measured_by",
                     "sortorder": 0,
                     "sourcebranchpublication_id": null
                 },
@@ -2861,7 +2870,7 @@
                     "name": "Recording details",
                     "nodegroup_id": "4e9868de-57fb-11f0-ab53-00505683efec",
                     "nodeid": "4e9868de-57fb-11f0-ab53-00505683efec",
-                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E66_Formation",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E65_Creation",
                     "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P92i_was_brought_into_existence_by",
                     "sortorder": 0,
                     "sourcebranchpublication_id": null
@@ -2884,8 +2893,8 @@
                     "name": "Administrative information",
                     "nodegroup_id": "507db354-f0da-11ee-b0a7-493e03c8740a",
                     "nodeid": "507db354-f0da-11ee-b0a7-493e03c8740a",
-                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E41_Appellation",
-                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P1_is_identified_by",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E53_Place",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P67_refers_to",
                     "sortorder": 0,
                     "sourcebranchpublication_id": null
                 },
@@ -2907,8 +2916,8 @@
                     "name": "Created at",
                     "nodegroup_id": "4e9868de-57fb-11f0-ab53-00505683efec",
                     "nodeid": "60c4dbb5-57fb-11f0-9462-00505683efec",
-                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E50_Date",
-                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P92_brought_into_existence",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E52_Time-Span",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P4_has_time-span",
                     "sortorder": 0,
                     "sourcebranchpublication_id": null
                 },
@@ -3034,8 +3043,8 @@
                     "name": "Administrative area name",
                     "nodegroup_id": "507db354-f0da-11ee-b0a7-493e03c8740a",
                     "nodeid": "74dffc20-f0da-11ee-b0a7-493e03c8740a",
-                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E41_Appellation",
-                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P1i_identifies",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E53_Place",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P89_falls_within",
                     "sortorder": 0,
                     "sourcebranchpublication_id": null
                 },
@@ -3057,8 +3066,8 @@
                     "name": "Ground truthing",
                     "nodegroup_id": "7f773bcc-f0ca-11ee-b0a7-493e03c8740a",
                     "nodeid": "7d79910c-f0d0-11ee-b0a7-493e03c8740a",
-                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E7_Activity",
-                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P15i_influenced",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
                     "sortorder": 0,
                     "sourcebranchpublication_id": null
                 },
@@ -3081,7 +3090,7 @@
                     "nodegroup_id": "7f773bcc-f0ca-11ee-b0a7-493e03c8740a",
                     "nodeid": "7f773bcc-f0ca-11ee-b0a7-493e03c8740a",
                     "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E53_Place",
-                    "parentproperty": "http://www.ics.forth.gr/isl/CRMdig/L54_is_same-as",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P67_refers_to",
                     "sortorder": 0,
                     "sourcebranchpublication_id": null
                 },
@@ -3103,8 +3112,8 @@
                     "name": "Basis of threat assessment",
                     "nodegroup_id": "d1b4fe8a-f0e6-11ee-b0a7-493e03c8740a",
                     "nodeid": "82beb2fa-57eb-11f0-a27b-00505683efec",
-                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E17_Type_Assignment",
-                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P9_consists_of",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
                     "sortorder": 0,
                     "sourcebranchpublication_id": null
                 },
@@ -3126,8 +3135,8 @@
                     "name": "Severity of impact",
                     "nodegroup_id": "28b3556c-f0e0-11ee-b0a7-493e03c8740a",
                     "nodeid": "831dd86a-f0e5-11ee-b0a7-493e03c8740a",
-                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E17_Type_Assignment",
-                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P141_assigned",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
                     "sortorder": 0,
                     "sourcebranchpublication_id": null
                 },
@@ -3183,8 +3192,8 @@
                     "name": "Last modified at",
                     "nodegroup_id": "d2bee825-99f2-49cb-bd01-645bd3355ecf",
                     "nodeid": "84792eeb-57fb-11f0-b43b-00505683efec",
-                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E50_Date",
-                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P92_brought_into_existence",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E52_Time-Span",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P4_has_time-span",
                     "sortorder": 0,
                     "sourcebranchpublication_id": null
                 },
@@ -3304,7 +3313,7 @@
                     "nodegroup_id": "4e9868de-57fb-11f0-ab53-00505683efec",
                     "nodeid": "97da8c7e-57fb-11f0-a350-00505683efec",
                     "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E39_Actor",
-                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P11_had_participant",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P14_carried_out_by",
                     "sortorder": 0,
                     "sourcebranchpublication_id": null
                 },
@@ -3326,8 +3335,8 @@
                     "name": "Evidence",
                     "nodegroup_id": "7f773bcc-f0ca-11ee-b0a7-493e03c8740a",
                     "nodeid": "99f2b682-f0cc-11ee-b0a7-493e03c8740a",
-                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E26_Physical_Feature",
-                    "parentproperty": "http://www.ics.forth.gr/isl/CRMdig/L54_is_same-as",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
                     "sortorder": 0,
                     "sourcebranchpublication_id": null
                 },
@@ -3373,7 +3382,7 @@
                     "nodegroup_id": "a75e0c2c-f0db-11ee-b0a7-493e03c8740a",
                     "nodeid": "a75e0c2c-f0db-11ee-b0a7-493e03c8740a",
                     "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E7_Activity",
-                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P15i_influenced",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P16i_was_used_for",
                     "sortorder": 0,
                     "sourcebranchpublication_id": null
                 },
@@ -3418,8 +3427,8 @@
                     "name": "Threat severity",
                     "nodegroup_id": "d1b4fe8a-f0e6-11ee-b0a7-493e03c8740a",
                     "nodeid": "a8bd4fa5-57eb-11f0-8457-00505683efec",
-                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E17_Type_Assignment",
-                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P9_consists_of",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
                     "sortorder": 0,
                     "sourcebranchpublication_id": null
                 },
@@ -3441,8 +3450,8 @@
                     "name": "Activity type",
                     "nodegroup_id": "91ac9940-2c1e-11f0-8bb2-00505683efec",
                     "nodeid": "a9561003-2c1e-11f0-a2cd-00505683efec",
-                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E7_Activity",
-                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P9_consists_of",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
                     "sortorder": 0,
                     "sourcebranchpublication_id": null
                 },
@@ -3534,7 +3543,7 @@
                     "nodegroup_id": "c51c734a-f0d9-11ee-b0a7-493e03c8740a",
                     "nodeid": "c51c734a-f0d9-11ee-b0a7-493e03c8740a",
                     "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E53_Place",
-                    "parentproperty": "http://www.ics.forth.gr/isl/CRMdig/L54_is_same-as",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P67_refers_to",
                     "sortorder": 0,
                     "sourcebranchpublication_id": null
                 },
@@ -3556,8 +3565,8 @@
                     "name": "Extent of impact",
                     "nodegroup_id": "28b3556c-f0e0-11ee-b0a7-493e03c8740a",
                     "nodeid": "c55d52c4-57ea-11f0-b3e7-00505683efec",
-                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E17_Type_Assignment",
-                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P9_consists_of",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
                     "sortorder": 0,
                     "sourcebranchpublication_id": null
                 },
@@ -3629,8 +3638,8 @@
                     "name": "Threat assessment date",
                     "nodegroup_id": "d1b4fe8a-f0e6-11ee-b0a7-493e03c8740a",
                     "nodeid": "cc214254-6908-11ef-ba90-4b5560e246ab",
-                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E50_Date",
-                    "parentproperty": "http://www.ics.forth.gr/isl/CRMdig/L54_is_same-as",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E52_Time-Span",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P4_has_time-span",
                     "sortorder": 0,
                     "sourcebranchpublication_id": null
                 },
@@ -3697,7 +3706,7 @@
                     "nodegroup_id": "d1b4fe8a-f0e6-11ee-b0a7-493e03c8740a",
                     "nodeid": "d1b4fe8a-f0e6-11ee-b0a7-493e03c8740a",
                     "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E17_Type_Assignment",
-                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P15i_influenced",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P140i_was_attributed_by",
                     "sortorder": 0,
                     "sourcebranchpublication_id": null
                 },
@@ -3725,8 +3734,8 @@
                     "name": "Activity date",
                     "nodegroup_id": "91ac9940-2c1e-11f0-8bb2-00505683efec",
                     "nodeid": "d33995f8-2c1e-11f0-b476-00505683efec",
-                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E50_Date",
-                    "parentproperty": "http://www.ics.forth.gr/isl/CRMdig/L54_is_same-as",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E52_Time-Span",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P4_has_time-span",
                     "sortorder": 0,
                     "sourcebranchpublication_id": null
                 },
@@ -3782,8 +3791,8 @@
                     "name": "Chronology",
                     "nodegroup_id": "dc4bd846-57e9-11f0-a22c-00505683efec",
                     "nodeid": "dc4bd846-57e9-11f0-a22c-00505683efec",
-                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E4_Period",
-                    "parentproperty": "http://www.ics.forth.gr/isl/CRMdig/L54_is_same-as",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E50_Date",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P67_refers_to",
                     "sortorder": 0,
                     "sourcebranchpublication_id": null
                 },
@@ -3805,8 +3814,8 @@
                     "name": "Probability of threat affecting site",
                     "nodegroup_id": "d1b4fe8a-f0e6-11ee-b0a7-493e03c8740a",
                     "nodeid": "e0e08284-f0e7-11ee-b0a7-493e03c8740a",
-                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E17_Type_Assignment",
-                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P141_assigned",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
                     "sortorder": 0,
                     "sourcebranchpublication_id": null
                 },
@@ -3874,8 +3883,8 @@
                     "name": "Administrative area type",
                     "nodegroup_id": "507db354-f0da-11ee-b0a7-493e03c8740a",
                     "nodeid": "ef8ecdde-f0da-11ee-b0a7-493e03c8740a",
-                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E41_Appellation",
-                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P1i_identifies",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
                     "sortorder": 0,
                     "sourcebranchpublication_id": null
                 },
@@ -3961,7 +3970,7 @@
                     "nodegroup_id": "d1b4fe8a-f0e6-11ee-b0a7-493e03c8740a",
                     "nodeid": "f4425d1c-f0e6-11ee-b0a7-493e03c8740a",
                     "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E39_Actor",
-                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P141_assigned",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P14_carried_out_by",
                     "sortorder": 0,
                     "sourcebranchpublication_id": null
                 },
@@ -4005,8 +4014,8 @@
                     "name": "Geometry (WKT)",
                     "nodegroup_id": "3ea3a5aa-f0d8-11ee-b0a7-493e03c8740a",
                     "nodeid": "f82bd9ac-f0d8-11ee-b0a7-493e03c8740a",
-                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E53_Place",
-                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P121_overlaps_with",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E94_Space_Primitive",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P168_place_is_defined_by",
                     "sortorder": 0,
                     "sourcebranchpublication_id": null
                 },
@@ -4062,8 +4071,8 @@
                     "name": "Interpretation",
                     "nodegroup_id": "7f773bcc-f0ca-11ee-b0a7-493e03c8740a",
                     "nodeid": "fdc9b024-f0cd-11ee-b0a7-493e03c8740a",
-                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E17_Type_Assignment",
-                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P15i_influenced",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
                     "sortorder": 0,
                     "sourcebranchpublication_id": null
                 },
@@ -4176,7 +4185,7 @@
                     "name": "Uploading details",
                     "nodegroup_id": "d2bee825-99f2-49cb-bd01-645bd3355ecf",
                     "nodeid": "d2bee825-99f2-49cb-bd01-645bd3355ecf",
-                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E66_Formation",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E65_Creation",
                     "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P92i_was_brought_into_existence_by",
                     "sortorder": 0,
                     "source_identifier_id": null,
@@ -4212,8 +4221,8 @@
                     "name": "Uploader",
                     "nodegroup_id": "d2bee825-99f2-49cb-bd01-645bd3355ecf",
                     "nodeid": "092e2512-e885-4b7c-9392-7e60e5d7fc61",
-                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E82_Actor_Appellation",
-                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P1_is_identified_by",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E39_Actor",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P14_carried_out_by",
                     "sortorder": 0,
                     "source_identifier_id": null,
                     "sourcebranchpublication_id": null
@@ -4237,8 +4246,8 @@
                     "name": "Uploaded at",
                     "nodegroup_id": "d2bee825-99f2-49cb-bd01-645bd3355ecf",
                     "nodeid": "6989a2dd-02cd-4ad8-b4b3-ed59f1b90857",
-                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E50_Date",
-                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P92_brought_into_existence",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E52_Time-Span",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P4_has_time-span",
                     "sortorder": 0,
                     "source_identifier_id": null,
                     "sourcebranchpublication_id": null
@@ -4350,6 +4359,29 @@
                     "nodeid": "90152817-bda7-45f5-b0b3-1e75afebf491",
                     "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E58_Measurement_Unit",
                     "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "sortorder": 0,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "identifier",
+                    "config": {
+                        "en": ""
+                    },
+                    "datatype": "semantic",
+                    "description": "",
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "15bb7d39-f1f1-44f5-bcf5-37029ff5f53e",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Identifiers",
+                    "nodegroup_id": "3471c0cc-f0c8-11ee-b0a7-493e03c8740a",
+                    "nodeid": "3471c0cc-f0c8-11ee-b0a7-493e03c8740a",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E42_Identifier",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P1_is_identified_by",
                     "sortorder": 0,
                     "sourcebranchpublication_id": null
                 }
