@@ -189,7 +189,7 @@
                         "en": "Copyright/Access"
                     },
                     "nodegroup_id": "f13b4094-6558-11f0-9e87-00505683efec",
-                    "sortorder": 14,
+                    "sortorder": 15,
                     "visible": true
                 },
                 {
@@ -297,7 +297,7 @@
                         "en": "Recording details"
                     },
                     "nodegroup_id": "4e9868de-57fb-11f0-ab53-00505683efec",
-                    "sortorder": 15,
+                    "sortorder": 16,
                     "visible": true
                 },
                 {
@@ -405,7 +405,7 @@
                         "en": "Uploading details"
                     },
                     "nodegroup_id": "d2bee825-99f2-49cb-bd01-645bd3355ecf",
-                    "sortorder": 16,
+                    "sortorder": 17,
                     "visible": true
                 },
                 {
@@ -460,6 +460,33 @@
                     },
                     "nodegroup_id": "f4d44edf-4d1d-4d93-bb77-40da8203c514",
                     "sortorder": 13,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "f7cccf5a-4103-4b04-b24d-703361f75157",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "15bb7d39-f1f1-44f5-bcf5-37029ff5f53e",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": false,
+                    "name": {
+                        "en": "Related media"
+                    },
+                    "nodegroup_id": "ce995ba2-1b6c-4bba-8811-0668c92c2224",
+                    "sortorder": 14,
                     "visible": true
                 }
             ],
@@ -1577,6 +1604,28 @@
                     "sortorder": 16,
                     "visible": true,
                     "widget_id": "10000000-0000-0000-0000-000000000012"
+                },
+                {
+                    "card_id": "f7cccf5a-4103-4b04-b24d-703361f75157",
+                    "config": {
+                        "defaultResourceInstance": [],
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Related media",
+                        "placeholder": {
+                            "en": ""
+                        }
+                    },
+                    "id": "5a83eb80-aef9-4439-a696-e75c5924151f",
+                    "label": {
+                        "en": "Related media"
+                    },
+                    "node_id": "ce995ba2-1b6c-4bba-8811-0668c92c2224",
+                    "sortorder": 0,
+                    "source_identifier_id": null,
+                    "visible": true,
+                    "widget_id": "ff3c400a-76ec-11e7-a793-784f435179ea"
                 }
             ],
             "color": "rgba(25,160,141,1)",
@@ -2299,6 +2348,15 @@
                     "name": null,
                     "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P1_is_identified_by",
                     "rangenode_id": "5bfec7a4-c0aa-44e1-a1c8-b098663516dd"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "3be83f4c-f0c4-11ee-b0a7-493e03c8740a",
+                    "edgeid": "42acb600-4ad7-4b17-aa94-00c2d8b41752",
+                    "graph_id": "15bb7d39-f1f1-44f5-bcf5-37029ff5f53e",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P67_refers_to",
+                    "rangenode_id": "ce995ba2-1b6c-4bba-8811-0668c92c2224"
                 }
             ],
             "functions_x_graphs": [
@@ -2435,6 +2493,13 @@
                     "legacygroupid": null,
                     "nodegroupid": "f4d44edf-4d1d-4d93-bb77-40da8203c514",
                     "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "n",
+                    "legacygroupid": null,
+                    "nodegroupid": "ce995ba2-1b6c-4bba-8811-0668c92c2224",
+                    "parentnodegroup_id": null,
+                    "grouping_node_id": "ce995ba2-1b6c-4bba-8811-0668c92c2224"
                 }
             ],
             "nodes": [
@@ -4283,6 +4348,40 @@
                     "nodeid": "f4d44edf-4d1d-4d93-bb77-40da8203c514",
                     "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E31_Document",
                     "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P70i_is_documented_in",
+                    "sortorder": 0,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "related_media",
+                    "config": {
+                        "graphs": [
+                            {
+                                "graphid": "b132471a-9d7a-49bb-91cf-e1a00ebdfbb8",
+                                "inverseRelationshipConcept": "ac41d9be-79db-4256-b368-2f4559cfbe55",
+                                "name": "Media",
+                                "relationshipCollection": "00000000-0000-0000-0000-000000000005",
+                                "relationshipConcept": "ac41d9be-79db-4256-b368-2f4559cfbe55",
+                                "useOntologyRelationship": false
+                            }
+                        ],
+                        "searchDsl": "",
+                        "searchString": ""
+                    },
+                    "datatype": "resource-instance-list",
+                    "description": "The media resources associated with the remote sensing record, used as visual documentation and supporting evidence.",
+                    "exportable": true,
+                    "fieldname": null,
+                    "graph_id": "15bb7d39-f1f1-44f5-bcf5-37029ff5f53e",
+                    "hascustomalias": false,
+                    "is_collector": false,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Related media",
+                    "nodegroup_id": "ce995ba2-1b6c-4bba-8811-0668c92c2224",
+                    "nodeid": "ce995ba2-1b6c-4bba-8811-0668c92c2224",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E73_Information_Object",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P67_refers_to",
                     "sortorder": 0,
                     "sourcebranchpublication_id": null
                 },

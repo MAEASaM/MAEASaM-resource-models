@@ -16,7 +16,8 @@
     "Derived": "This field is automatically derived from the linked resource record(s). Leave this field blank.",
     "GeoJSON-feature-collection": "Please provide the geometry as coordinates in Well-Known Text (WKT) format.",
     "Number": "Please enter a numeric value only (no units or additional text).",
-    "URL": "Please enter a complete, valid web address (URL), including the http:// or https:// prefix."
+    "URL": "Please enter a complete, valid web address (URL), including the http:// or https:// prefix.",
+    "File-list": "Please upload one digital file."
   },
 
   "input_instructions_csv": {
