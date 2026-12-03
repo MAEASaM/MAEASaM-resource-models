@@ -8,14 +8,13 @@ How media files (photos, drawings, plans, documents, video) get into Arches as *
 - **One file per Media record.** MAEASaM ID format `MED-[3-letter country code]-5-digit number`, e.g. `MED-SEN-00001`; numbering runs per country, so each country has its own unique series.
 - **The file is named after its MAEASaM ID**: `MED-SEN-00001.jpg`, `MED-KEN-00002.pdf` (decided 2026-12-01). One identifier for record and file; the `File` column can be generated from the ID.
 - Links go **from the other model to Media** (Remote Sensing 'Related media', Site 'Related media' after the Site rebuild). Media has no back-link fields (see Task_List #133).
-- In reports, the linked images are shown under the 'Related media' card by a custom card component (Media Gallery Card, kept in a separate Arches customisations repo).
 
 ## Steps
 
 ### 1. Prepare the files
 
 - Put the files of one batch in one folder and **rename each file to its MAEASaM ID** (`MED-SEN-00001.jpg`); Arches matches the CSV to the files **by file name only**, the folder path is ignored (from code), so names must be unique - the ID scheme guarantees that. Keep the original file names in a list if they are needed later (e.g. in `Comment`).
-- Images (`image/*`) are shown as previews in the Media report and in the gallery card; other types (e.g. PDF) show as a file icon (tested).
+- Images (`image/*`) are shown as previews in the Media report; other types (e.g. PDF) show as a file icon (tested).
 
 ### 2. Prepare the Media CSV
 

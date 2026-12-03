@@ -649,7 +649,7 @@
                     "hascustomalias": false,
                     "is_collector": false,
                     "is_immutable": false,
-                    "isrequired": false,
+                    "isrequired": true,
                     "issearchable": true,
                     "istopnode": false,
                     "name": "MAEASaM ID",
@@ -1083,7 +1083,7 @@
                 {
                     "alias": "media_type",
                     "config": {
-                        "rdmCollection": null
+                        "rdmCollection": "ddd10d65-baa2-4802-b54b-de0348607be6"
                     },
                     "datatype": "concept-list",
                     "description": "The type of media resource, following the DCMI Type Vocabulary, e.g. Still Image, Moving Image, Sound, Text, Dataset.",

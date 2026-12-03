@@ -59,4 +59,4 @@ CV ID,Vocab name,Arches collection name,Arches collection id,xlsx sheet (before 
 58,Resource To Resource Relationship Types,Resource To Resource Relationship Types,00000000-0000-0000-0000-000000000005,,,,,
 59,Survey type,Survey type,e97b79d4-c349-417a-8054-46fbe3e7b7d5,Survey type,59_Survey type,,,
 60,Vegetation (including crops),Vegetation (including crops),1f8d0363-6421-4eb1-911d-e32210e2ae02,Vegetation (including crops),60_Vegetation (including crops),,,
-61,Media type,Media type,,,,61_Media type.csv,Media: Media type,"New 2026-12-01 (CV-31): DCMI Type Vocabulary subset (Still Image, Moving Image, Sound, Text, Dataset). Not in the xlsx master or Arches yet; collection id to be filled after upload."
+61,Media type,Media type,ddd10d65-baa2-4802-b54b-de0348607be6,,,61_Media type.csv,Media: Media type,"New 2026-12-01 (CV-31): DCMI Type Vocabulary subset (Still Image, Moving Image, Sound, Text, Dataset). Added to the xml 2026-12-02 (ids generated in this repo, kept by the full re-import); not in the xlsx master yet."
