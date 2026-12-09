@@ -37229,6 +37229,7 @@
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/58492a68-33e5-4b74-9a5c-0611b70104da">
+    <skos:narrower rdf:resource="http://localhost:8000/49a7d905-31df-4815-bb87-f425e6b0a33c"/>
     <skos:narrower rdf:resource="http://localhost:8000/49d1f9af-cfb3-494f-8ef8-5355b7c40186"/>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
     <dcterms:identifier xml:lang="en">{"id": "2e1da80c-8b13-4be6-9f0c-ac4a97ff0883", "value": "http://localhost:8000/58492a68-33e5-4b74-9a5c-0611b70104da"}</dcterms:identifier>
@@ -42274,7 +42275,7 @@
     <skos:altLabel xml:lang="en">{"id": "41cfb69b-45e6-4481-bd35-3ba9a77af9f5", "value": "IND phase I- II"}</skos:altLabel>
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/6c3d47a5-8a80-42d8-ad3f-cc9089ea6053">
-    <skos:prefLabel xml:lang="en">{"id": "fa5ea387-2d05-4a4a-b715-51d6f1ac4317", "value": "Recordingverification method"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">{"id": "fa5ea387-2d05-4a4a-b715-51d6f1ac4317", "value": "Recording and verification methods"}</skos:prefLabel>
     <skos:narrower rdf:resource="http://localhost:8000/58492a68-33e5-4b74-9a5c-0611b70104da"/>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
     <dcterms:identifier xml:lang="en">{"id": "19dea521-2a22-4353-aa56-69e130eb7fe0", "value": "http://localhost:8000/6c3d47a5-8a80-42d8-ad3f-cc9089ea6053"}</dcterms:identifier>
@@ -43205,5 +43206,40 @@
     <skos:scopeNote xml:lang="fr">{"id": "dd2d99b2-3901-450b-afef-dbf6bd94ffda", "value": "Un puits ou un trou creus\u00e9 dans la terre pour atteindre une r\u00e9serve d'eau."}</skos:scopeNote>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
     <dcterms:identifier xml:lang="en">{"id": "691e4a1a-6596-4f88-a3af-6d55c6820954", "value": "http://localhost:8000/b3d826e5-8110-4c31-aeb1-9c630f59cb04"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/49a7d905-31df-4815-bb87-f425e6b0a33c">
+    <skos:prefLabel xml:lang="en">{"id": "cd71107a-3a5e-430f-a458-4844ba62b485", "value": "Remote sensing"}</skos:prefLabel>
+    <skos:narrower rdf:resource="http://localhost:8000/42b12c1d-5db3-4a41-b3a6-347c46e7e9a4"/>
+    <skos:narrower rdf:resource="http://localhost:8000/cb917a49-2a46-4412-bb32-c7796cf64557"/>
+    <skos:narrower rdf:resource="http://localhost:8000/a921522e-d639-454c-b423-74387e4a9d0f"/>
+    <skos:narrower rdf:resource="http://localhost:8000/782f1060-179a-41e9-b196-ce011140155c"/>
+    <skos:narrower rdf:resource="http://localhost:8000/0841f0d3-a1c3-45d9-b753-8ecac7f63270"/>
+    <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+    <dcterms:identifier xml:lang="en">{"id": "02cd13f1-a1a4-4962-816c-fc341332cbd2", "value": "http://localhost:8000/49a7d905-31df-4815-bb87-f425e6b0a33c"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/42b12c1d-5db3-4a41-b3a6-347c46e7e9a4">
+    <skos:prefLabel xml:lang="en">{"id": "93411bc1-3c18-45bc-9d6b-20fdac998dea", "value": "Bing imagery inspection"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+    <dcterms:identifier xml:lang="en">{"id": "fc6e7b10-4eb7-4ec7-b435-8ce12163fc6e", "value": "http://localhost:8000/42b12c1d-5db3-4a41-b3a6-347c46e7e9a4"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/cb917a49-2a46-4412-bb32-c7796cf64557">
+    <skos:prefLabel xml:lang="en">{"id": "16f58e36-03ad-4f63-88a1-59ddcd089a89", "value": "Google Earth imagery inspection"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+    <dcterms:identifier xml:lang="en">{"id": "5fb0f554-6faf-4bcb-9b92-164bda6e421b", "value": "http://localhost:8000/cb917a49-2a46-4412-bb32-c7796cf64557"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/a921522e-d639-454c-b423-74387e4a9d0f">
+    <skos:prefLabel xml:lang="en">{"id": "64e6197f-e110-4fd1-bee5-d7218fbc1e97", "value": "Aerial photography inspection"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+    <dcterms:identifier xml:lang="en">{"id": "e71bec55-d989-4d96-9462-0568fa14be01", "value": "http://localhost:8000/a921522e-d639-454c-b423-74387e4a9d0f"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/782f1060-179a-41e9-b196-ce011140155c">
+    <skos:prefLabel xml:lang="en">{"id": "a4b8c292-a5db-470f-891f-8c89bfeaea32", "value": "Other remotely sensed imagery inspection"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+    <dcterms:identifier xml:lang="en">{"id": "df61eaa6-2b8c-4b9e-bdcd-23401f2e81b9", "value": "http://localhost:8000/782f1060-179a-41e9-b196-ce011140155c"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/0841f0d3-a1c3-45d9-b753-8ecac7f63270">
+    <skos:prefLabel xml:lang="en">{"id": "8c853ae0-67c2-4e0c-ac85-6ecc093f5ff4", "value": "OSL dataset"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+    <dcterms:identifier xml:lang="en">{"id": "f6d677d7-42c9-4be7-835e-dcc3de20b8d7", "value": "http://localhost:8000/0841f0d3-a1c3-45d9-b753-8ecac7f63270"}</dcterms:identifier>
   </skos:Concept>
 </rdf:RDF>
