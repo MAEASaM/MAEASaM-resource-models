@@ -40634,12 +40634,17 @@
       </skos:Concept>
     </skos:narrower>
     <skos:prefLabel xml:lang="en">{"id": "97850f01-bff0-49c7-b4d3-ef75991b143e", "value": "Disturbance frequency"}</skos:prefLabel>
+    <skos:narrower rdf:resource="http://localhost:8000/9e2aa5b6-4144-4f5b-8bca-217f4b19efdf"/>
+    <skos:narrower rdf:resource="http://localhost:8000/e44e2d31-4b8d-4ac3-a36f-69795ab73055"/>
+    <skos:narrower rdf:resource="http://localhost:8000/817964d3-c7d4-4085-8e66-c8ce4573f679"/>
+    <skos:narrower rdf:resource="http://localhost:8000/25f947fd-264c-4327-87f2-752a2723d8b1"/>
+    <skos:narrower rdf:resource="http://localhost:8000/f3fafc7d-ffaa-470e-8db9-990a108edf43"/>
     <skos:narrower rdf:resource="http://localhost:8000/ff9c6c57-3fea-497e-8621-23676eca7f23"/>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
     <skos:narrower rdf:resource="http://localhost:8000/b99c1297-827c-4a4e-b4c0-ce18354cea8a"/>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/c8afb862-c555-4173-a637-1386dd1d3186">
-        <skos:prefLabel xml:lang="en">{"id": "995d8df9-4694-499d-80a2-5735093ad65f", "value": "Seasonly"}</skos:prefLabel>
+        <skos:prefLabel xml:lang="en">{"id": "995d8df9-4694-499d-80a2-5735093ad65f", "value": "Seasonally"}</skos:prefLabel>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <skos:prefLabel xml:lang="ar">{"id": "ed8d1fd8-b190-41fa-9732-0b340ff94649", "value": "\u0645\u0648\u0633\u0645\u064a\u064b\u0627"}</skos:prefLabel>
         <dcterms:identifier xml:lang="en">{"id": "1bdc2796-b9d7-4549-bd9d-fbe9576f1e97", "value": "http://localhost:8000/c8afb862-c555-4173-a637-1386dd1d3186"}</dcterms:identifier>
@@ -43309,5 +43314,36 @@
     <skos:scopeNote xml:lang="en">{"id": "51de0441-ca1a-4cc8-b2c3-39cbbab2cc30", "value": "The actual value is not known or has not been recorded."}</skos:scopeNote>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
     <dcterms:identifier xml:lang="en">{"id": "8184e5c1-8ab9-4e88-a4d1-ce0473b048b0", "value": "http://localhost:8000/28207f40-8a38-492f-93fe-66bc2d000b66"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/9e2aa5b6-4144-4f5b-8bca-217f4b19efdf">
+    <skos:prefLabel xml:lang="en">{"id": "c6423097-0e1d-414e-92bb-690c6ac2dd1d", "value": "Unclear"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="ar">{"id": "5c8f724f-8f10-4be6-a5ed-b3ed9daefa62", "value": "\u063a\u064a\u0631 \u0648\u0627\u0636\u062d"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+    <dcterms:identifier xml:lang="en">{"id": "59e40d6b-7903-434c-b09c-faee740549f0", "value": "http://localhost:8000/9e2aa5b6-4144-4f5b-8bca-217f4b19efdf"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/e44e2d31-4b8d-4ac3-a36f-69795ab73055">
+    <skos:prefLabel xml:lang="en">{"id": "c4d237a2-b04f-464d-bf9d-3548c10f7bc5", "value": "Unknown"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="ar">{"id": "d767ff96-50c6-409f-b070-bb2a5b91a380", "value": "\u063a\u064a\u0631 \u0645\u0639\u0631\u0648\u0641"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "8d7e134e-5e40-4947-9479-55bb133ed548", "value": "The actual value is not known or has not been recorded."}</skos:scopeNote>
+    <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+    <dcterms:identifier xml:lang="en">{"id": "7a802e16-0e51-4f16-9acf-409193515ef5", "value": "http://localhost:8000/e44e2d31-4b8d-4ac3-a36f-69795ab73055"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/817964d3-c7d4-4085-8e66-c8ce4573f679">
+    <skos:prefLabel xml:lang="en">{"id": "eba7e5fa-b1d5-4aa4-934b-8fbf354f39e3", "value": "Not assessed"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="ar">{"id": "09877d45-c2bb-454e-8b70-f0b7bef82d68", "value": "\u063a\u064a\u0631 \u0645\u064f\u0642\u064a\u064e\u0651\u0645"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+    <dcterms:identifier xml:lang="en">{"id": "6c9e22e9-4a73-4615-8bbf-217e83312572", "value": "http://localhost:8000/817964d3-c7d4-4085-8e66-c8ce4573f679"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/25f947fd-264c-4327-87f2-752a2723d8b1">
+    <skos:prefLabel xml:lang="en">{"id": "93415703-f662-42a0-90d4-6cc61758b761", "value": "Uncertain"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="ar">{"id": "a3218f0c-d5af-43c0-ac0a-d1d79e653bc3", "value": "\u063a\u064a\u0631 \u0645\u0624\u0643\u062f"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+    <dcterms:identifier xml:lang="en">{"id": "8df87f27-2f04-4c48-9051-054d84c77cfb", "value": "http://localhost:8000/25f947fd-264c-4327-87f2-752a2723d8b1"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/f3fafc7d-ffaa-470e-8db9-990a108edf43">
+    <skos:prefLabel xml:lang="en">{"id": "578b60c0-9a57-4cbb-885c-052bbd30e839", "value": "Not visible"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="ar">{"id": "09ba3332-3f62-460b-a0a1-794d3d49ebfd", "value": "\u063a\u064a\u0631 \u0645\u0631\u0626\u064a"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+    <dcterms:identifier xml:lang="en">{"id": "6debee53-1fde-48ce-b04a-acbe844e766a", "value": "http://localhost:8000/f3fafc7d-ffaa-470e-8db9-990a108edf43"}</dcterms:identifier>
   </skos:Concept>
 </rdf:RDF>
