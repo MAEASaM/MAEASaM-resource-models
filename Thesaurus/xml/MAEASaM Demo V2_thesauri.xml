@@ -30762,7 +30762,8 @@
         <skos:prefLabel xml:lang="fr">{"id": "c2685654-b3cf-48ab-b800-09b24a294cfe", "value": "Bordure ext\u00e9rieure"}</skos:prefLabel>
       </skos:Concept>
     </skos:narrower>
-    <skos:prefLabel xml:lang="en">{"id": "66fe23a1-fdda-4c6d-b931-6eceb6b63f9b", "value": "Geometry qualifier"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">{"id": "66fe23a1-fdda-4c6d-b931-6eceb6b63f9b", "value": "Geometry qualifiers"}</skos:prefLabel>
+    <skos:narrower rdf:resource="http://localhost:8000/da23dc35-a517-41e7-acfe-dc6dcbb857f0"/>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/4970669b-a0ce-4d17-8a6c-1a0b3e755439">
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
@@ -42755,5 +42756,12 @@
     <skos:prefLabel xml:lang="en">{"id": "250ed27a-4da0-4baa-9e4f-aa5304feaade", "value": "FLANN-based matcher"}</skos:prefLabel>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
     <dcterms:identifier xml:lang="en">{"id": "bb61ddb7-27b7-494e-8ae7-994cc33972fc", "value": "http://localhost:8000/cb6d8fd4-08cf-46e2-b964-4bd2d3eae89c"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/da23dc35-a517-41e7-acfe-dc6dcbb857f0">
+    <skos:prefLabel xml:lang="en">{"id": "15490770-de7a-484e-9282-694c71c19847", "value": "Uncertain"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">{"id": "0ff49a51-847a-4a93-adb0-eabf64882fd9", "value": "Incertaine"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="ar">{"id": "50eaaa64-2d02-49b3-9300-dcd1f50efde0", "value": "\u063a\u064a\u0631 \u0645\u0624\u0643\u062f"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+    <dcterms:identifier xml:lang="en">{"id": "58924a76-c70a-478b-a976-99851b2c084b", "value": "http://localhost:8000/da23dc35-a517-41e7-acfe-dc6dcbb857f0"}</dcterms:identifier>
   </skos:Concept>
 </rdf:RDF>

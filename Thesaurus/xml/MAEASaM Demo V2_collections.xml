@@ -9984,7 +9984,10 @@
     <skos:member>
       <skos:Concept rdf:about="http://localhost:8000/e95890ff-0313-4761-a268-a31d13dd3e25"/>
     </skos:member>
-    <skos:prefLabel xml:lang="en">{"id": "e5277896-b099-4a2b-82f5-e67facddddb5", "value": "Geometry qualifier"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">{"id": "e5277896-b099-4a2b-82f5-e67facddddb5", "value": "Geometry qualifiers"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/da23dc35-a517-41e7-acfe-dc6dcbb857f0"/>
+    </skos:member>
     <skos:member>
       <skos:Concept rdf:about="http://localhost:8000/518fe2b3-5697-4451-ac2d-c21671ba8715"/>
     </skos:member>
