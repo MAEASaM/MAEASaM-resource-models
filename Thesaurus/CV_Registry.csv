@@ -20,7 +20,7 @@ CV ID,Vocab name,Arches collection name,Arches collection id,xlsx sheet (before 
 19,Chronology type,Chronology type,a7c91f5b-db98-4147-b6c3-04815f69ec2d,Chronology type,19_Chronology type,19_Chronology type.csv,Chronology: Chronology type,
 20,Descriptive start and end date,Descriptive start and end date,877a3910-57b3-4f3d-8cb6-61aa1e28026c,Descriptive start and end date,20_Descriptive start-end date,20_Descriptive start and end date.csv,Chronology: Descriptive start date type; Chronology: Descriptive end date type,tab shortened (31-char Excel limit)
 21,Relationship type,Relationship type,af661167-6587-4616-9bfe-e0447cd02373,Relationship type,21_Relationship type,21_Relationship type.csv,Chronology: Relationship type; Site: Relationship type,
-22,Activity/event types,Activityevent type,1d46837f-66bf-4c1a-9c55-8b09d1fd88e6,Activityevent types,22_Activityevent types,,RS: Activity type; Site: Material collection activity/event; Site: Type of activity/event,
+22,Activity types,Activity types,1d46837f-66bf-4c1a-9c55-8b09d1fd88e6,Activityevent types,22_Activity types,22_Activity types.csv,RS: Activity type; Site: Material collection activity/event; Site: Type of activity/event,"Renamed from 'Activity/event types' (Arches 'Activityevent type', tab '22_Activityevent types') 2026-12-09; the 'Activity' collection's tree (CV 56) merged in."
 23,Geometry qualifiers,Geometry qualifier,b4d703be-98ab-449f-8842-9df2bd1aa993,Geometry qualifiers,23_Geometry qualifiers,,RS: Geometry qualifier; Site: Geometry qualifier,
 24,Evidence,Evidence,126da400-09eb-4515-93d0-3dd8a205526e,Evidence,24_Evidence,,RS: Evidence,
 25,Site shape,Site shape,4ac616fd-728c-4d6c-b5e8-c1c07e5c7cd3,Site shape,25_Site shape,,RS: Evidence shape; Site: Summary site shape; Site: Site shape,
@@ -54,7 +54,7 @@ CV ID,Vocab name,Arches collection name,Arches collection id,xlsx sheet (before 
 53,Geomorphology,Geomorphology,ed590f7d-ac61-46ac-b348-7424c6a9f4cc,Geomorphology,53_Geomorphology,,Site: Geomorphology,
 54,Geology,Geology,cecb849b-3b4e-491b-a709-f7b4e9758a48,30. Geology,54_Geology,,Site: Geology,
 55,Soil type,Soil type,fcf1e11f-1700-46a4-80ab-d5b3fe677f55,Soil type,55_Soil type,,Site: Soil type,
-56,Activity,Activity,a56f8fa1-d0e9-4bfb-ba97-de7ea259d5b5,,,,,
+56,Activity,Activity,a56f8fa1-d0e9-4bfb-ba97-de7ea259d5b5,,,,,2026-12-09: its whole tree (Intrusive / Non-intrusive event) now sits under 22 Activity types > Site related activity/event; this collection is unused and kept until a removal decision.
 57,Resource format and material,Resource format and material,32f0a3ea-ddc2-430f-ae29-2e852c6c6600,Resource format and material,57_Resource format and material,,,
 58,Resource To Resource Relationship Types,Resource To Resource Relationship Types,00000000-0000-0000-0000-000000000005,,,,,
 59,Survey type,Survey type,e97b79d4-c349-417a-8054-46fbe3e7b7d5,Survey type,59_Survey type,,,
