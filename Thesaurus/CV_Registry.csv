@@ -2,7 +2,7 @@ CV ID,Vocab name,Arches collection name,Arches collection id,xlsx sheet (before 
 01,Name type,Name type,d0adb1d5-d63f-4fff-b16f-1ec8723122dd,Name type,01_Name type,01_Name type.csv,Actor: Name type; Admin: Name type; Chronology: Chronology name type; Site: Name type,
 02,Actor type,Actor type,757240ad-21d0-4edd-85e0-ae943ef19215,Actor type,02_Actor type,02_Actor type.csv,Actor: Actor type,
 03,Nature of association,Nature of association,5f27407e-ed76-42c1-982f-b80fd08715a0,Nature of association,03_Nature of association,03_Nature of association.csv,Actor: Nature of association,
-04,Administrative area level,Administrative area level,80e86c5a-5f73-4935-a7ab-3ee9cad58086,Administrative area level,04_Administrative area level,04_Administrative area level.csv,Admin: Administrative level; RS: Administrative area level,
+04,Administrative area level,Administrative area level,80e86c5a-5f73-4935-a7ab-3ee9cad58086,Administrative area level,04_Administrative area level,04_Administrative area level.csv,Admin: Administrative level,
 05,Licences,Licence,51cf655a-5cc0-4cac-aab6-3df46b6a644b,Licences,05_Licences,05_Licences.csv,Admin: Licence; Grid: Licence; Map: Licence; Chronology: Licence; RS: Licence; Site: Licence,
 06,Access levels,Access levels,da2fcae9-4e3c-4cc1-96e5-fff65cb66a1d,,,06_Access levels.csv,Admin: Access level; Grid: Access level; Map: Access level; Chronology: Access level; RS: Access level; Site: Access level,
 07,Resource type,Resource type,57c662b1-9343-40da-a3a8-1a4fd9306716,Resource type,07_Resource type,07_Resource type.csv,Info: Resource type; Site: Site information source type,
@@ -30,7 +30,7 @@ CV ID,Vocab name,Arches collection name,Arches collection id,xlsx sheet (before 
 29,LULC,LULC,3c3348a4-ab42-4493-8f33-1a1ae3e48c8d,LULC,29_LULC,,RS: Land use land cover; Site: Land use land cover,
 30,Climate zone,Climate zone,516bc6cc-0707-4c83-9bfa-51b8d45b4e9e,Climate zone,30_Climate zone,,RS: Climatic zone,
 31,Measurement types,Measurement type,4661d130-3f2a-4415-b1de-46a2f86a4256,Measurement types,31_Measurement types,,RS: Measurement type; Site: Measurement type,
-32,Administrative area type,Administrative area type,7db48fe8-c6c4-492f-8da1-6976d1ba8611,Administrative area type,32_Administrative area type,,RS: Administrative area type,
+32,Administrative area type,Administrative area type,7db48fe8-c6c4-492f-8da1-6976d1ba8611,Administrative area type,32_Administrative area type,,(none since 2026-12-03 - RS field removed),
 33,Collection/sampling/survey method,Collectionsamplingsurvey method,1970d1e2-274e-4099-9da9-7962a91c47e0,Collectionsamplingsurvey method,33_Collection sampling method,,RS: Survey type; Site: Material collection method,tab shortened (31-char Excel limit)
 34,Imagery dataset type,Imagery dataset type,c6c15df6-efe3-40f0-ab38-1573b4167e56,Imagery dataset type,34_Imagery dataset type,,RS: Image type,
 35,Overall site conditions,Overall site condition,9a190db0-73f9-4980-b954-aaa6c607eac4,Overall site conditions,35_Overall site conditions,,RS: Overall condition; Site: Overall condition,

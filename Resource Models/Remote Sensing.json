@@ -492,28 +492,6 @@
             ],
             "cards_x_nodes_x_widgets": [
                 {
-                    "card_id": "9ac37994-2433-4195-92a7-d4dc3e7d9247",
-                    "config": {
-                        "defaultValue": "",
-                        "i18n_properties": [
-                            "placeholder"
-                        ],
-                        "label": "Administrative area type",
-                        "options": [],
-                        "placeholder": {
-                            "en": "Select an option"
-                        }
-                    },
-                    "id": "00d4e40a-bd09-4576-b8e2-649349b810ee",
-                    "label": {
-                        "en": "Administrative area type"
-                    },
-                    "node_id": "ef8ecdde-f0da-11ee-b0a7-493e03c8740a",
-                    "sortorder": 21,
-                    "visible": true,
-                    "widget_id": "10000000-0000-0000-0000-000000000012"
-                },
-                {
                     "card_id": "d0e7c4c6-f0e5-489e-a8cb-8ad313d1c6de",
                     "config": {
                         "defaultValue": "",
@@ -1541,28 +1519,6 @@
                     "widget_id": "10000000-0000-0000-0000-000000000012"
                 },
                 {
-                    "card_id": "9ac37994-2433-4195-92a7-d4dc3e7d9247",
-                    "config": {
-                        "defaultValue": "",
-                        "i18n_properties": [
-                            "placeholder"
-                        ],
-                        "label": "Administrative area level",
-                        "options": [],
-                        "placeholder": {
-                            "en": "Select an option"
-                        }
-                    },
-                    "id": "fb3b0139-c1f7-4775-81c5-51a164ee096e",
-                    "label": {
-                        "en": "Administrative area level"
-                    },
-                    "node_id": "6c421688-f0db-11ee-b0a7-493e03c8740a",
-                    "sortorder": 22,
-                    "visible": true,
-                    "widget_id": "10000000-0000-0000-0000-000000000012"
-                },
-                {
                     "card_id": "1e6e22ee-1ade-4ee2-89aa-a916fd45467d",
                     "config": {
                         "defaultResourceInstance": [],
@@ -1734,15 +1690,6 @@
                 },
                 {
                     "description": null,
-                    "domainnode_id": "507db354-f0da-11ee-b0a7-493e03c8740a",
-                    "edgeid": "1c432742-94d6-4ba4-8f67-cfc444448b95",
-                    "graph_id": "15bb7d39-f1f1-44f5-bcf5-37029ff5f53e",
-                    "name": null,
-                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
-                    "rangenode_id": "ef8ecdde-f0da-11ee-b0a7-493e03c8740a"
-                },
-                {
-                    "description": null,
                     "domainnode_id": "a75e0c2c-f0db-11ee-b0a7-493e03c8740a",
                     "edgeid": "1cc61f51-ead9-449d-bdf1-3cfca8611e6c",
                     "graph_id": "15bb7d39-f1f1-44f5-bcf5-37029ff5f53e",
@@ -1911,15 +1858,6 @@
                     "name": null,
                     "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P3_has_note",
                     "rangenode_id": "ff431385-6558-11f0-88c1-00505683efec"
-                },
-                {
-                    "description": null,
-                    "domainnode_id": "507db354-f0da-11ee-b0a7-493e03c8740a",
-                    "edgeid": "66d95c54-703e-4314-96aa-9ee3955bb7c7",
-                    "graph_id": "15bb7d39-f1f1-44f5-bcf5-37029ff5f53e",
-                    "name": null,
-                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
-                    "rangenode_id": "6c421688-f0db-11ee-b0a7-493e03c8740a"
                 },
                 {
                     "description": null,
@@ -3033,29 +2971,6 @@
                     "sourcebranchpublication_id": null
                 },
                 {
-                    "alias": "administrative_area_level",
-                    "config": {
-                        "rdmCollection": "80e86c5a-5f73-4935-a7ab-3ee9cad58086"
-                    },
-                    "datatype": "concept-list",
-                    "description": "The hierarchical level of the administrative unit in which the site is located.",
-                    "exportable": true,
-                    "fieldname": "AdmLvl",
-                    "graph_id": "15bb7d39-f1f1-44f5-bcf5-37029ff5f53e",
-                    "hascustomalias": false,
-                    "is_collector": false,
-                    "isrequired": false,
-                    "issearchable": true,
-                    "istopnode": false,
-                    "name": "Administrative area level",
-                    "nodegroup_id": "507db354-f0da-11ee-b0a7-493e03c8740a",
-                    "nodeid": "6c421688-f0db-11ee-b0a7-493e03c8740a",
-                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
-                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
-                    "sortorder": 0,
-                    "sourcebranchpublication_id": null
-                },
-                {
                     "alias": "overall_condition",
                     "config": {
                         "rdmCollection": "9a190db0-73f9-4980-b954-aaa6c607eac4"
@@ -3925,29 +3840,6 @@
                     "name": "Disturbance effect",
                     "nodegroup_id": "28b3556c-f0e0-11ee-b0a7-493e03c8740a",
                     "nodeid": "ed38be14-f0e4-11ee-b0a7-493e03c8740a",
-                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
-                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
-                    "sortorder": 0,
-                    "sourcebranchpublication_id": null
-                },
-                {
-                    "alias": "administrative_area_type",
-                    "config": {
-                        "rdmCollection": "7db48fe8-c6c4-492f-8da1-6976d1ba8611"
-                    },
-                    "datatype": "concept-list",
-                    "description": "The official type of the administrative unit in which the site is located (e.g. department, province).",
-                    "exportable": true,
-                    "fieldname": "Division",
-                    "graph_id": "15bb7d39-f1f1-44f5-bcf5-37029ff5f53e",
-                    "hascustomalias": false,
-                    "is_collector": false,
-                    "isrequired": false,
-                    "issearchable": true,
-                    "istopnode": false,
-                    "name": "Administrative area type",
-                    "nodegroup_id": "507db354-f0da-11ee-b0a7-493e03c8740a",
-                    "nodeid": "ef8ecdde-f0da-11ee-b0a7-493e03c8740a",
                     "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
                     "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
                     "sortorder": 0,
