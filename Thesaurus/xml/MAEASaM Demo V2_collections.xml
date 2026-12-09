@@ -12222,7 +12222,7 @@
     <skos:member>
       <skos:Concept rdf:about="http://localhost:8000/6c96193e-c6f1-4f7b-ac27-f3fc9b1afc73"/>
     </skos:member>
-    <skos:prefLabel xml:lang="en">{"id": "227c2bbf-3277-455b-b14a-03ce70e0b0e2", "value": "Collectionsamplingsurvey method"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">{"id": "227c2bbf-3277-455b-b14a-03ce70e0b0e2", "value": "Collection, sampling and survey methods"}</skos:prefLabel>
   </skos:Collection>
   <skos:Collection rdf:about="http://localhost:8000/e580b702-d165-4e3e-9892-a1cfe8dde9b2">
     <skos:member>

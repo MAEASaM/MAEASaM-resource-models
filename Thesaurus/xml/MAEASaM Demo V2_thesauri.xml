@@ -32902,7 +32902,7 @@
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/63204959-0293-452c-a653-f608d79b5968">
     <dcterms:identifier xml:lang="en">{"id": "cf97df4d-8542-442c-8275-9f6751f523e8", "value": "http://localhost:8000/63204959-0293-452c-a653-f608d79b5968"}</dcterms:identifier>
-    <skos:prefLabel xml:lang="en">{"id": "4e65aaeb-100b-4a3b-b755-06ad324c05e0", "value": "Snow ball sampling"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">{"id": "4e65aaeb-100b-4a3b-b755-06ad324c05e0", "value": "Snowball sampling"}</skos:prefLabel>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/c27ab5ff-b895-427e-a20f-47a504709f79">
@@ -33039,7 +33039,7 @@
     <dcterms:identifier xml:lang="en">{"id": "5f8c4591-33f7-455b-a2e4-81ba5c722af8", "value": "http://localhost:8000/782d964e-1741-471a-8103-7ffc1417697b"}</dcterms:identifier>
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/281cc227-2e10-471c-a0c0-476df2462719">
-    <skos:scopeNote xml:lang="en">{"id": "f964ada5-fc26-4572-a054-2dcd02606eae", "value": "This is applicable in conditions where detectabiltiy is constant using a conventional design, estimates of totals are scaled up by dividing by the detection probability."}</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">{"id": "f964ada5-fc26-4572-a054-2dcd02606eae", "value": "This is applicable in conditions where detectability is constant using a conventional design, estimates of totals are scaled up by dividing by the detection probability."}</skos:scopeNote>
     <skos:scopeNote xml:lang="fr">{"id": "73078b7e-2f99-4204-a542-85b4702a4556", "value": "Ceci est applicable dans des conditions o\u00f9 la d\u00e9tectabilit\u00e9 est constante en utilisant une conception conventionnelle, les estimations des totaux sont mises \u00e0 l'\u00e9chelle en divisant par la probabilit\u00e9 de d\u00e9tection."}</skos:scopeNote>
     <skos:prefLabel xml:lang="fr">{"id": "7df7b3b0-ff7d-47a7-9155-2af904b4bc50", "value": "Ajustement pour une d\u00e9tectabilit\u00e9 imparfaite"}</skos:prefLabel>
     <skos:prefLabel xml:lang="en">{"id": "930cf0d4-d113-4a69-b02a-b49b7c6fc791", "value": "Adjusting for imperfect detectability"}</skos:prefLabel>
@@ -39972,7 +39972,7 @@
     <skos:prefLabel xml:lang="en">{"id": "efda4e0a-89c3-4b3d-a179-034c1ba77729", "value": "Documentary research"}</skos:prefLabel>
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/31d59b09-24ee-4ccb-9230-8ad98280bb94">
-    <skos:prefLabel xml:lang="fr">{"id": "2a353ae9-b77a-43a1-8a3d-734842d13880", "value": "\u00c9chantillonage stratifi\u00e9"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">{"id": "2a353ae9-b77a-43a1-8a3d-734842d13880", "value": "\u00c9chantillonnage stratifi\u00e9"}</skos:prefLabel>
     <skos:scopeNote xml:lang="en">{"id": "f8acc87a-e9b0-4d32-a3f6-96fbfce9c6f7", "value": "It is the process of dividing the units of a population into subgroups, called strata."}</skos:scopeNote>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
     <skos:prefLabel xml:lang="en">{"id": "ad045bbc-81c6-4844-992b-845ca347b672", "value": "Stratified systematic sampling"}</skos:prefLabel>
@@ -42190,7 +42190,7 @@
   <skos:Concept rdf:about="http://localhost:8000/50d383c8-e308-4fc0-ad4c-b1a35bee0ea9">
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
     <skos:narrower rdf:resource="http://localhost:8000/cccc8faf-3cff-46e3-b49b-a1beda958343"/>
-    <skos:prefLabel xml:lang="en">{"id": "b591bade-e6e5-48d7-82b4-4bc19b92e034", "value": "Collectionsamplingsurvey method"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">{"id": "b591bade-e6e5-48d7-82b4-4bc19b92e034", "value": "Collection, sampling and survey methods"}</skos:prefLabel>
     <dcterms:identifier xml:lang="en">{"id": "d634014d-ff77-4775-8179-b9f93dce8c84", "value": "http://localhost:8000/50d383c8-e308-4fc0-ad4c-b1a35bee0ea9"}</dcterms:identifier>
     <skos:narrower rdf:resource="http://localhost:8000/5b37b267-d4da-4ca2-9205-4a5e37d1ee6b"/>
     <skos:narrower rdf:resource="http://localhost:8000/6c96193e-c6f1-4f7b-ac27-f3fc9b1afc73"/>
