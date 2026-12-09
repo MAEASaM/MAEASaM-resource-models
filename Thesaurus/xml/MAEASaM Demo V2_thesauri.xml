@@ -30396,11 +30396,11 @@
     <dcterms:identifier xml:lang="en">{"id": "d5624a62-d13d-4c4b-84e2-3386a27d2f8d", "value": "http://localhost:8000/491e11ae-cbc1-46f1-b30d-7ca39fea7b43"}</dcterms:identifier>
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/30601558-002b-4637-9c12-fe511a4c384d">
-    <skos:scopeNote xml:lang="en">{"id": "d39ca21f-75c6-48a0-8c74-c52582c2cdce", "value": "The site/Feature has been identified on map in legacy document and/or historic map. It is also identifiable on imagery, although there may be some concern over its 'shifting location' in different imagery sets. This may be due to poor imagery, rectification issues and/or limited data. Location coordinates in Degrees, Minutes, Seconds or Decimal Degrees. | The site/feature appears to have a fairly clear boundary and it is similar on multiple images. References to the site extent within published data may roughly correspond to what is identifiable via imagery."}</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">{"id": "d39ca21f-75c6-48a0-8c74-c52582c2cdce", "value": "Geometry location: The site/Feature has been identified on map in legacy document and/or historic map. It is also identifiable on imagery, although there may be some concern over its 'shifting location' in different imagery sets. This may be due to poor imagery, rectification issues and/or limited data. Location coordinates in Degrees, Minutes, Seconds or Decimal Degrees. Geometry extent: The site/feature appears to have a fairly clear boundary and it is similar on multiple images. References to the site extent within published data may roughly correspond to what is identifiable via imagery."}</skos:scopeNote>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
     <dcterms:identifier xml:lang="en">{"id": "78ef6995-c709-4127-9517-88f54ade0114", "value": "http://localhost:8000/30601558-002b-4637-9c12-fe511a4c384d"}</dcterms:identifier>
-    <skos:altLabel xml:lang="en">{"id": "25e56be1-3579-446d-a12d-fa727206546b", "value": "The site/feature appears to have a fairly clear boundary and it is similar on multiple images. References to the site extent within published data may roughly correspond to what is identifiable via imagery."}</skos:altLabel>
     <skos:prefLabel xml:lang="en">{"id": "99183649-d9bb-4d29-8ede-14f680aa66d9", "value": "Medium"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">{"id": "8c2dfdc2-cbe7-46b1-bbcc-6b75cebdbd42", "value": "Moyenne"}</skos:prefLabel>
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/78b3c04d-087e-4fb4-b2f6-2e2bb79788cd">
     <skos:altLabel xml:lang="en">{"id": "60603ea6-49a1-4ce0-aae6-91a03a995c3f", "value": "Gelasian Age"}</skos:altLabel>
@@ -33617,9 +33617,8 @@
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/17f6a950-5546-42aa-b49a-720aa2f6fe88">
-        <skos:altLabel xml:lang="en">{"id": "36fa5f88-489f-472d-873b-9c8357c1d989", "value": "The extent of site/feature has been mapped in the field (either primary or secondary sources)"}</skos:altLabel>
         <skos:prefLabel xml:lang="en">{"id": "21eda96c-6d5d-4981-b2e1-64cbc8339822", "value": "Definite"}</skos:prefLabel>
-        <skos:scopeNote xml:lang="en">{"id": "63664620-2eaf-448b-b734-98369a789bf6", "value": "The site/feature has been identified in the field, either through primary fieldwork and/or recorded in published data and can be clearly seen and identified on the imagery OR exact co-ordinates have been provided/published (and you have no reason to doubt their accuracy), even if the site cannot be seen on the imagery. Location in Decimal Degrees (or converted to such from Degrees, Minutes, Seconds) | The extent of site/feature has been mapped in the field (either primary or secondary sources)"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "63664620-2eaf-448b-b734-98369a789bf6", "value": "Geometry location: The site/feature has been identified in the field, either through primary fieldwork and/or recorded in published data and can be clearly seen and identified on the imagery OR exact co-ordinates have been provided/published (and you have no reason to doubt their accuracy), even if the site cannot be seen on the imagery. Location in Decimal Degrees (or converted to such from Degrees, Minutes, Seconds). Geometry extent: The extent of site/feature has been mapped in the field (either primary or secondary sources)"}</skos:scopeNote>
         <dcterms:identifier xml:lang="en">{"id": "c37cc533-4545-4f29-8036-f952e80885ed", "value": "http://localhost:8000/17f6a950-5546-42aa-b49a-720aa2f6fe88"}</dcterms:identifier>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
       </skos:Concept>
@@ -33641,9 +33640,9 @@
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/ff96179f-fa56-4846-aeef-b20969dccda7">
         <skos:prefLabel xml:lang="en">{"id": "b6a4d74a-cdc0-48bc-907f-90ea4eb4f721", "value": "Unverified"}</skos:prefLabel>
-        <skos:scopeNote xml:lang="en">{"id": "30df95cc-ce96-4382-b909-e99ac5e2607f", "value": "Site/Feature is recorded in publication and/or identified from historic maps but have not checked/confirmed by remote sensing or ground verification | The site's extent has not been verified by the operator entering the data and/or any other source of information"}</skos:scopeNote>
+        <skos:prefLabel xml:lang="fr">{"id": "cfe80b7b-13de-4802-888f-ba072c5309c3", "value": "Non v\u00e9rifi\u00e9"}</skos:prefLabel>
+        <skos:scopeNote xml:lang="en">{"id": "30df95cc-ce96-4382-b909-e99ac5e2607f", "value": "Geometry location: Site/Feature is recorded in publication and/or identified from historic maps but have not checked/confirmed by remote sensing or ground verification. Geometry extent: The site's extent has not been verified by the operator entering the data and/or any other source of information"}</skos:scopeNote>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
-        <skos:altLabel xml:lang="en">{"id": "d74ae5c2-cff8-4f87-a60b-35dd88b32075", "value": "The site's extent has not been verified by the operator entering the data and/or any other source of information"}</skos:altLabel>
         <dcterms:identifier xml:lang="en">{"id": "60d5c63f-f3a7-4a2e-a560-c0740b5c31d8", "value": "http://localhost:8000/ff96179f-fa56-4846-aeef-b20969dccda7"}</dcterms:identifier>
       </skos:Concept>
     </skos:narrower>
@@ -33652,23 +33651,20 @@
       <skos:Concept rdf:about="http://localhost:8000/dfa56e55-2cce-4743-8722-fddd4f1954e3">
         <dcterms:identifier xml:lang="en">{"id": "a3a69324-e510-468f-8c75-5079b389e2be", "value": "http://localhost:8000/dfa56e55-2cce-4743-8722-fddd4f1954e3"}</dcterms:identifier>
         <skos:prefLabel xml:lang="en">{"id": "8ec52c31-a8e8-4793-ad47-41508142c3a0", "value": "High"}</skos:prefLabel>
-        <skos:altLabel xml:lang="en">{"id": "9c3207dc-7b8b-40ef-b240-d3e8b45f9841", "value": "The extent of site/feature has been mapped in the field however there may be some concern over the correspondence between the field and imagery extents OR The site/feature has a very clear boundary and is very similar on multiple images. The site, however, may not have been mapped in the field"}</skos:altLabel>
+        <skos:prefLabel xml:lang="fr">{"id": "332eabfb-2878-4a92-9ffe-14bf91fb665b", "value": "\u00c9lev\u00e9e"}</skos:prefLabel>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
-        <skos:scopeNote xml:lang="en">{"id": "ef68a4d5-7ff8-486f-87f2-48ecb85e9ee0", "value": "The site/feature has been identified in legacy data in Decimal Degrees (or converted to such from Degrees, Minutes, Seconds) and/or can be clearly confirmed from imagery (preferably multiple images and no issues with 'shifting location'). Its location may confirmed by historic map data. | The extent of site/feature has been mapped in the field however there may be some concern over the correspondence between the field and imagery extents OR The site/feature has a very clear boundary and is very similar on multiple images. The site, however, may not have been mapped in the field"}</skos:scopeNote>
-        <skos:scopeNote xml:lang="en">{"id": "3e30add8-7861-4799-9d19-dddf80061a25", "value": "Greater than 80%"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "ef68a4d5-7ff8-486f-87f2-48ecb85e9ee0", "value": "Geometry location: The site/feature has been identified in legacy data in Decimal Degrees (or converted to such from Degrees, Minutes, Seconds) and/or can be clearly confirmed from imagery (preferably multiple images and no issues with 'shifting location'). Its location may confirmed by historic map data. Geometry extent: The extent of site/feature has been mapped in the field however there may be some concern over the correspondence between the field and imagery extents OR The site/feature has a very clear boundary and is very similar on multiple images. The site, however, may not have been mapped in the field"}</skos:scopeNote>
       </skos:Concept>
     </skos:narrower>
     <skos:narrower rdf:resource="http://localhost:8000/30601558-002b-4637-9c12-fe511a4c384d"/>
     <dcterms:identifier xml:lang="en">{"id": "a73eefd6-9b00-4e3d-85dc-f9241a967c82", "value": "http://localhost:8000/60634b96-8859-46af-be8c-1db27ee3512a"}</dcterms:identifier>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/9fd2b5ad-7bc6-4004-8628-c4545ab50c69">
-        <skos:scopeNote xml:lang="fr">{"id": "06957079-576c-455d-8855-504388025722", "value": "/"}</skos:scopeNote>
-        <skos:scopeNote xml:lang="en">{"id": "d3ae7216-4303-4098-ac0b-5ab2d21c6f62", "value": "/"}</skos:scopeNote>
-        <skos:scopeNote xml:lang="en">{"id": "fde43f10-1d89-4fbb-992e-896980a38247", "value": "Unknown"}</skos:scopeNote>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <dcterms:identifier xml:lang="en">{"id": "5a8dc0eb-0d25-44a6-96a0-85a2a3c3cd87", "value": "http://localhost:8000/e70d7f70-e220-4183-92ad-5fab416f5506"}</dcterms:identifier>
-        <skos:scopeNote xml:lang="ar">{"id": "ce2e321b-27b0-460b-ae75-1135e8fc82c3", "value": "\u063a\u064a\u0631 \u0645\u0639\u0644\u0648\u0645"}</skos:scopeNote>
+        <skos:prefLabel xml:lang="ar">{"id": "ce2e321b-27b0-460b-ae75-1135e8fc82c3", "value": "\u063a\u064a\u0631 \u0645\u0639\u0644\u0648\u0645"}</skos:prefLabel>
         <skos:prefLabel xml:lang="en">{"id": "91d0be5c-c2ba-4f4b-9839-72ce9d46dd00", "value": "Unknown"}</skos:prefLabel>
+        <skos:scopeNote xml:lang="en">{"id": "4cd337d3-14fd-4de9-b9ad-de91c2986094", "value": "The actual value is not known or has not been recorded."}</skos:scopeNote>
       </skos:Concept>
     </skos:narrower>
     <skos:narrower>
@@ -33676,27 +33672,25 @@
         <skos:scopeNote xml:lang="en">{"id": "1d52400c-accc-45d5-ba43-5502ec8173e2", "value": "The investigator has entered 'No Visable/Known' or 'unknown' and certainty does not apply"}</skos:scopeNote>
         <dcterms:identifier xml:lang="en">{"id": "5e11c736-b0dc-4893-a154-8e40618f766f", "value": "http://localhost:8000/b0104884-5c43-439d-8030-1914ae7922bf"}</dcterms:identifier>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
-        <skos:scopeNote xml:lang="ar">{"id": "c0b04852-98db-45a3-b856-e8ab7b58500e", "value": "{\"id\": \"8dfd2a33-7a8d-4684-927e-f83ca8a41939\", \"value\": \"\u0623\u062f\u062e\u0644 \u0627\u0644\u0645\u062d\u0642\u0642 \"\u063a\u064a\u0631 \u0645\u0631\u0626\u064a/ \u0645\u0639\u0631\u0648\u0641\"\u060c \u0623\u0648 \"\u063a\u064a\u0631 \u0645\u0639\u0631\u0648\u0641\" \u0648\"\u0645\u062f\u0649 \u0627\u0644\u062a\u0623\u0643\u062f \u063a\u064a\u0631 \u0642\u0627\u0628\u0644 \u0644\u0644\u062a\u0637\u0628\u064a\u0642\"\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="ar">{"id": "c0b04852-98db-45a3-b856-e8ab7b58500e", "value": "\u0623\u062f\u062e\u0644 \u0627\u0644\u0645\u062d\u0642\u0642 \"\u063a\u064a\u0631 \u0645\u0631\u0626\u064a/ \u0645\u0639\u0631\u0648\u0641\"\u060c \u0623\u0648 \"\u063a\u064a\u0631 \u0645\u0639\u0631\u0648\u0641\" \u0648\"\u0645\u062f\u0649 \u0627\u0644\u062a\u0623\u0643\u062f \u063a\u064a\u0631 \u0642\u0627\u0628\u0644 \u0644\u0644\u062a\u0637\u0628\u064a\u0642\""}</skos:scopeNote>
         <skos:prefLabel xml:lang="en">{"id": "7679a1a9-75f7-4a37-a0b9-49a73a302e6d", "value": "Not applicable"}</skos:prefLabel>
       </skos:Concept>
     </skos:narrower>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/c94173f5-5b54-46ad-8d49-b7505f8b0e60">
-        <skos:scopeNote xml:lang="en">{"id": "51069eee-2a6c-4930-a3a0-4b612d5f70c0", "value": "The site is only represented by a point and no reference to its precise or approximate size is made in legacy data or indicated in any illustrations or maps or is visible on satellite imagery"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "51069eee-2a6c-4930-a3a0-4b612d5f70c0", "value": "Geometry extent: The site is only represented by a point and no reference to its precise or approximate size is made in legacy data or indicated in any illustrations or maps or is visible on satellite imagery"}</skos:scopeNote>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <skos:prefLabel xml:lang="en">{"id": "8f4daed4-d464-4f65-85e4-e8d3212e5239", "value": "Unclear/uncertain"}</skos:prefLabel>
-        <skos:altLabel xml:lang="en">{"id": "52a131b0-aafa-4735-a3dd-e90fd0ddf0fc", "value": "The site is only represented by a point and no reference to its precise or approximate size is made in legacy data or indicated in any illustrations or maps or is visible on satellite imagery"}</skos:altLabel>
         <dcterms:identifier xml:lang="en">{"id": "b77018c8-4e3e-4465-b455-f01c22d5808f", "value": "http://localhost:8000/c94173f5-5b54-46ad-8d49-b7505f8b0e60"}</dcterms:identifier>
       </skos:Concept>
     </skos:narrower>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/28ea0d42-b83a-4d8b-bc32-519abb15c377">
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
-        <skos:altLabel xml:lang="en">{"id": "f6d2379b-217d-4d0c-afd4-347eccd49a59", "value": "The site/feature has a diffuse boundary (i.e. it is hard to identify from imagery where the site starts and ends). It appears to have a different extent on different images. Alternatively, if the extent of site is listed by published sources it is only referred to using very broad size categories e.g. 0-5ha."}</skos:altLabel>
         <skos:prefLabel xml:lang="en">{"id": "26fb5cf7-4e26-4198-b091-5d4009e9c31f", "value": "Low"}</skos:prefLabel>
-        <skos:scopeNote xml:lang="en">{"id": "43b46f0c-dce7-41bf-8218-e6dff3ac2bb8", "value": "The site/feature is possibly identifiable on imagery or historic maps or you have an approximate location (e.g. to within less than a kilometer) from sketch maps or descriptions, however, there is concern over the precision of the location due to poor imagery, rectification issues and/or limited data. Also use this category If coordinates are recorded in legacy data but given in only Degrees and Minutes with no seconds. | The site/feature has a diffuse boundary (i.e. it is hard to identify from imagery where the site starts and ends). It appears to have a different extent on different images. Alternatively, if the extent of site is listed by published sources it is only referred to using very broad size categories e.g. 0-5ha."}</skos:scopeNote>
+        <skos:prefLabel xml:lang="fr">{"id": "28a6fd1a-bb8d-4c3a-90e3-f33a09605700", "value": "Basse"}</skos:prefLabel>
+        <skos:scopeNote xml:lang="en">{"id": "43b46f0c-dce7-41bf-8218-e6dff3ac2bb8", "value": "Geometry location: The site/feature is possibly identifiable on imagery or historic maps or you have an approximate location (e.g. to within less than a kilometer) from sketch maps or descriptions, however, there is concern over the precision of the location due to poor imagery, rectification issues and/or limited data. Also use this category If coordinates are recorded in legacy data but given in only Degrees and Minutes with no seconds. Geometry extent: The site/feature has a diffuse boundary (i.e. it is hard to identify from imagery where the site starts and ends). It appears to have a different extent on different images. Alternatively, if the extent of site is listed by published sources it is only referred to using very broad size categories e.g. 0-5ha."}</skos:scopeNote>
         <dcterms:identifier xml:lang="en">{"id": "49302f63-ecf1-4459-bfd4-2ea9fb74314b", "value": "http://localhost:8000/5fcd6642-8b95-49c2-a1cc-c1e6fb775f15"}</dcterms:identifier>
-        <skos:scopeNote xml:lang="en">{"id": "e18235c1-62f2-4b54-bb75-756165252b43", "value": "The overall condition of the attributes is stable, although there are reasons for caution."}</skos:scopeNote>
       </skos:Concept>
     </skos:narrower>
   </skos:Concept>
