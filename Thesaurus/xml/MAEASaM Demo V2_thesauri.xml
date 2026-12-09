@@ -35935,6 +35935,11 @@
       </skos:Concept>
     </skos:narrower>
     <skos:prefLabel xml:lang="en">{"id": "fed67720-b3f3-4a6e-bce0-b9b12c5417a2", "value": "Site shape"}</skos:prefLabel>
+    <skos:narrower rdf:resource="http://localhost:8000/f2b488f5-fa42-4564-8340-36587a463188"/>
+    <skos:narrower rdf:resource="http://localhost:8000/9ab55aa5-42dc-4e14-bffa-3754f610ca5c"/>
+    <skos:narrower rdf:resource="http://localhost:8000/e9f1511d-ada6-489d-a974-a8111e8c6842"/>
+    <skos:narrower rdf:resource="http://localhost:8000/8186e2e7-54c5-4743-af2f-56988a061c04"/>
+    <skos:narrower rdf:resource="http://localhost:8000/38bc604b-1df4-4c41-8175-6b404ee33d33"/>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/351675e3-23de-46ab-9684-b216cee26644">
         <skos:scopeNote xml:lang="ar">{"id": "893762a5-8476-4e0e-80a0-f5a48eaf85c2", "value": "\u0645\u0644\u0645\u062d \u0639\u0644\u0649 \u0634\u0643\u0644 \u0645\u0633\u062a\u0637\u064a\u0644 \u0645\u063a\u0644\u0642 \u0628\u0635\u0648\u0631\u0629 \u0639\u0627\u0645\u0629\u060c \u0648\u0644\u0643\u0646 \u0623\u0631\u0643\u0627\u0646\u0647 \u0623\u0648 \u0628\u0639\u0636 \u062c\u0648\u0627\u0646\u0628\u0647 \u0628\u0647\u0627 \u0627\u0646\u062d\u0646\u0627\u0621\u0627\u062a"}</skos:scopeNote>
@@ -35948,7 +35953,7 @@
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/fd3ecd32-fa8b-4df2-bfe6-428ba44dc0e0">
-        <skos:scopeNote xml:lang="ar">{"id": "6e2d2210-fab2-4316-8a93-1d418e4794da", "value": "{\"id\": \"d9911676-9ef3-43c2-92fb-50bac3d0a3d1\", \"value\": \"\u0623\u064a \u0634\u0643\u0644 \u064a\u062a\u0645 \u0631\u0633\u0645\u0647 \u0644\u062a\u062d\u062f\u064a\u062f \u062d\u062f\u0648\u062f \u0645\u0646\u0637\u0642\u0629 \u064a\u062a\u0645 \u0627\u0644\u062a\u0639\u0627\u0645\u0644 \u0645\u0639\u0647 \u0643\"\u0645\u0648\u0642\u0639\" \u0628\u0648\u0627\u0633\u0637\u0629 \u0627\u0644\u0628\u0627\u062d\u062b \u0644\u064a\u0633 \u0644\u0623\u064a \u0633\u0628\u0628 \u0633\u0648\u0649 \u0627\u0644\u062a\u0642\u0627\u0631\u0628 \u0627\u0644\u062c\u064a\u0648\u0644\u0648\u062c\u064a \u0628\u064a\u0646 \u0627\u0644\u0645\u0648\u0627\u0631\u062f \u0627\u0644\u062a\u0631\u0627\u062b\u064a\u0629 \u0627\u0644\u0645\u0631\u0626\u064a\u0629 \u0639\u0644\u0649 \u0627\u0644\u0635\u0648\u0631 (\u0645\u062b\u0644: \u0645\u0646\u0637\u0642\u0629 \u0643\u0628\u064a\u0631\u0629 \u062a\u0634\u0645\u0644 \u0622\u0644\u0627\u0641 \u0623\u0643\u0648\u0627\u0645 \u0627\u0644\u062d\u062c\u0627\u0631\u0629\u060c \u0623\u0648 \u0627\u0644\u0642\u0644\u0627\u0626\u062f\u060c \u0623\u0648 \u0627\u0644\u0623\u0634\u0643\u0627\u0644 \u0627\u0644\u0645\u063a\u0644\u0642\u0629 \u0627\u0644\u0635\u063a\u064a\u0631\u0629\u060c \u0639\u0646\u062f\u0645\u0627 \u0644\u0627 \u064a\u0643\u0648\u0646 \u0647\u0646\u0627\u0643 \u0633\u0628\u0628 \u0644\u0644\u0627\u0639\u062a\u0642\u0627\u062f \u0628\u0623\u0646 \u0627\u0644\u0645\u0648\u0627\u0631\u062f \u0627\u0644\u0645\u0646\u0641\u0631\u062f\u0629 \u0645\u0631\u062a\u0628\u0637\u0629 \u0628\u0634\u0643\u0644 \u0648\u0638\u064a\u0641\u064a \u0623\u0648 \u062a\u0627\u0631\u064a\u062e\u064a (\u0643\u0631\u0648\u0646\u0648\u0644\u0648\u062c\u064a)\u060c \u0648\u0644\u0643\u0646\u0646\u0627 \u0644\u0627 \u0646\u0631\u064a\u062f\u060c \u0623\u0648 \u0644\u0627 \u0646\u0633\u062a\u0637\u064a\u0639 \u0625\u062f\u062e\u0627\u0644 \u062a\u0633\u062c\u064a\u0644\u0627\u062a \u0645\u0633\u062a\u0642\u0644\u0629\u060c \u0628\u0633\u0628\u0628 \u0636\u064a\u0642 \u0627\u0644\u0648\u0642\u062a. \u0641\u0625\u0646 \u0627\u0633\u062a\u062e\u062f\u0645\u062a \u0647\u0630\u0627 \u0627\u0644\u062a\u0635\u0646\u064a\u0641 \u0641\u064a\u062c\u0628 \u0623\u0646 \u062a\u0643\u0648\u0646 \"\u0645\u062f\u0649 \u0627\u0644\u062a\u0623\u0643\u062f\" \u0644\u0643\u0644 \u0645\u0646 \u062d\u062c\u0645 \u0648\u0645\u062f\u0649 \u0627\u0644\u0645\u0648\u0642\u0639 \"\u062a\u0627\u0641\u0647\"\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="ar">{"id": "6e2d2210-fab2-4316-8a93-1d418e4794da", "value": "\u0623\u064a \u0634\u0643\u0644 \u064a\u062a\u0645 \u0631\u0633\u0645\u0647 \u0644\u062a\u062d\u062f\u064a\u062f \u062d\u062f\u0648\u062f \u0645\u0646\u0637\u0642\u0629 \u064a\u062a\u0645 \u0627\u0644\u062a\u0639\u0627\u0645\u0644 \u0645\u0639\u0647 \u0643\"\u0645\u0648\u0642\u0639\" \u0628\u0648\u0627\u0633\u0637\u0629 \u0627\u0644\u0628\u0627\u062d\u062b \u0644\u064a\u0633 \u0644\u0623\u064a \u0633\u0628\u0628 \u0633\u0648\u0649 \u0627\u0644\u062a\u0642\u0627\u0631\u0628 \u0627\u0644\u062c\u064a\u0648\u0644\u0648\u062c\u064a \u0628\u064a\u0646 \u0627\u0644\u0645\u0648\u0627\u0631\u062f \u0627\u0644\u062a\u0631\u0627\u062b\u064a\u0629 \u0627\u0644\u0645\u0631\u0626\u064a\u0629 \u0639\u0644\u0649 \u0627\u0644\u0635\u0648\u0631 (\u0645\u062b\u0644: \u0645\u0646\u0637\u0642\u0629 \u0643\u0628\u064a\u0631\u0629 \u062a\u0634\u0645\u0644 \u0622\u0644\u0627\u0641 \u0623\u0643\u0648\u0627\u0645 \u0627\u0644\u062d\u062c\u0627\u0631\u0629\u060c \u0623\u0648 \u0627\u0644\u0642\u0644\u0627\u0626\u062f\u060c \u0623\u0648 \u0627\u0644\u0623\u0634\u0643\u0627\u0644 \u0627\u0644\u0645\u063a\u0644\u0642\u0629 \u0627\u0644\u0635\u063a\u064a\u0631\u0629\u060c \u0639\u0646\u062f\u0645\u0627 \u0644\u0627 \u064a\u0643\u0648\u0646 \u0647\u0646\u0627\u0643 \u0633\u0628\u0628 \u0644\u0644\u0627\u0639\u062a\u0642\u0627\u062f \u0628\u0623\u0646 \u0627\u0644\u0645\u0648\u0627\u0631\u062f \u0627\u0644\u0645\u0646\u0641\u0631\u062f\u0629 \u0645\u0631\u062a\u0628\u0637\u0629 \u0628\u0634\u0643\u0644 \u0648\u0638\u064a\u0641\u064a \u0623\u0648 \u062a\u0627\u0631\u064a\u062e\u064a (\u0643\u0631\u0648\u0646\u0648\u0644\u0648\u062c\u064a)\u060c \u0648\u0644\u0643\u0646\u0646\u0627 \u0644\u0627 \u0646\u0631\u064a\u062f\u060c \u0623\u0648 \u0644\u0627 \u0646\u0633\u062a\u0637\u064a\u0639 \u0625\u062f\u062e\u0627\u0644 \u062a\u0633\u062c\u064a\u0644\u0627\u062a \u0645\u0633\u062a\u0642\u0644\u0629\u060c \u0628\u0633\u0628\u0628 \u0636\u064a\u0642 \u0627\u0644\u0648\u0642\u062a. \u0641\u0625\u0646 \u0627\u0633\u062a\u062e\u062f\u0645\u062a \u0647\u0630\u0627 \u0627\u0644\u062a\u0635\u0646\u064a\u0641 \u0641\u064a\u062c\u0628 \u0623\u0646 \u062a\u0643\u0648\u0646 \"\u0645\u062f\u0649 \u0627\u0644\u062a\u0623\u0643\u062f\" \u0644\u0643\u0644 \u0645\u0646 \u062d\u062c\u0645 \u0648\u0645\u062f\u0649 \u0627\u0644\u0645\u0648\u0642\u0639 \"\u062a\u0627\u0641\u0647\""}</skos:scopeNote>
         <skos:prefLabel xml:lang="ar">{"id": "081e8c66-3621-4bad-8efb-47880c741001", "value": "\u0645\u062d\u062f\u062f \u0628\u0645\u0639\u0631\u0641\u0629 \u0627\u0644\u0645\u0633\u062a\u062e\u062f\u0645"}</skos:prefLabel>
         <skos:prefLabel xml:lang="en">{"id": "f9248a24-3880-4f7a-b988-ec6b5811e19f", "value": "User defined"}</skos:prefLabel>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
@@ -42788,5 +42793,34 @@
     <skos:prefLabel xml:lang="en">{"id": "b5ba7935-a979-4d53-8f30-ff35c965543c", "value": "Not visible"}</skos:prefLabel>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
     <dcterms:identifier xml:lang="en">{"id": "5f3df898-224e-44af-bd70-65a2900b570e", "value": "http://localhost:8000/f421ac39-32ba-4f3a-996e-25a4b0d571ac"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/f2b488f5-fa42-4564-8340-36587a463188">
+    <skos:prefLabel xml:lang="en">{"id": "45f3aedc-4ace-440c-9d14-f37d4d7cfe87", "value": "Point"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="ar">{"id": "3682e23e-1c54-42f7-943b-84826f2e46cf", "value": "\u0646\u0642\u0637\u0629"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "2b386ce5-f5ad-4018-9783-790803d41715", "value": "For use only on sites which consist of a single very small findspot which is too small to be recognised on satellite imagery under normal circumstances. e.g. an isolated stone tool with no other objects or features around"}</skos:scopeNote>
+    <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+    <dcterms:identifier xml:lang="en">{"id": "956e83fc-acd6-4473-ae51-27bb87b150dc", "value": "http://localhost:8000/f2b488f5-fa42-4564-8340-36587a463188"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/9ab55aa5-42dc-4e14-bffa-3754f610ca5c">
+    <skos:prefLabel xml:lang="en">{"id": "ebc9f72b-20a4-4583-bc15-28bd14539cb5", "value": "Unknown"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="ar">{"id": "79b76949-eb09-4338-9e25-39ca05ea37ab", "value": "\u063a\u064a\u0631 \u0645\u062d\u062f\u062f"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "e347b634-7007-498c-bc4c-44bba4c3188d", "value": "The actual value is not known or has not been recorded."}</skos:scopeNote>
+    <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+    <dcterms:identifier xml:lang="en">{"id": "eac8e80d-3924-4d74-ba84-baae7f7c9a49", "value": "http://localhost:8000/9ab55aa5-42dc-4e14-bffa-3754f610ca5c"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/e9f1511d-ada6-489d-a974-a8111e8c6842">
+    <skos:prefLabel xml:lang="en">{"id": "eb4824de-cbec-407f-8b2b-67419e4ac7d3", "value": "Not assessed"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+    <dcterms:identifier xml:lang="en">{"id": "4af6b041-db2c-4ba5-b239-ecd5ee636f06", "value": "http://localhost:8000/e9f1511d-ada6-489d-a974-a8111e8c6842"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/8186e2e7-54c5-4743-af2f-56988a061c04">
+    <skos:prefLabel xml:lang="en">{"id": "87f4c7d7-ccde-4f6d-a5ac-be25736db1ea", "value": "Uncertain"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+    <dcterms:identifier xml:lang="en">{"id": "8cdd099a-2a2c-486f-8e17-89a8a7a3b392", "value": "http://localhost:8000/8186e2e7-54c5-4743-af2f-56988a061c04"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/38bc604b-1df4-4c41-8175-6b404ee33d33">
+    <skos:prefLabel xml:lang="en">{"id": "cb1a5462-7eac-4266-805e-cd32d988334d", "value": "Not visible"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+    <dcterms:identifier xml:lang="en">{"id": "deb90561-c502-4871-9337-784013cfab5e", "value": "http://localhost:8000/38bc604b-1df4-4c41-8175-6b404ee33d33"}</dcterms:identifier>
   </skos:Concept>
 </rdf:RDF>
