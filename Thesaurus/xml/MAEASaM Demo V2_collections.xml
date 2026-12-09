@@ -11446,7 +11446,10 @@
     <skos:member>
       <skos:Concept rdf:about="http://localhost:8000/70aae516-d64c-4be9-8777-341de8a23ffd"/>
     </skos:member>
-    <skos:prefLabel xml:lang="en">{"id": "5b7cf512-bb24-4b02-a0df-f330ceb4ac52", "value": "Probability of threat affecting"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">{"id": "5b7cf512-bb24-4b02-a0df-f330ceb4ac52", "value": "Threat probabilities"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/bea40ef2-f3de-4320-bd29-72988913fd58"/>
+    </skos:member>
   </skos:Collection>
   <skos:Collection rdf:about="http://localhost:8000/d6c657a6-42d2-43bd-84d2-8c3933212298">
     <skos:member>

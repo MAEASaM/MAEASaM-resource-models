@@ -32907,6 +32907,7 @@
     <skos:prefLabel xml:lang="ar">{"id": "988ba88c-cc5e-42d0-9ebe-8ca6dcb3c18c", "value": "\u0641\u062f\u0627\u0646"}</skos:prefLabel>
     <dcterms:identifier xml:lang="en">{"id": "f262f240-3da2-4418-b389-d09faddcfe92", "value": "http://localhost:8000/c27ab5ff-b895-427e-a20f-47a504709f79"}</dcterms:identifier>
     <skos:prefLabel xml:lang="en">{"id": "6a5c550f-1a8a-46b9-a7a1-03264bf09737", "value": "Acre (ac)"}</skos:prefLabel>
+    <skos:altLabel xml:lang="en">{"id": "8922e315-bbbe-47eb-81f8-8b2d55c550a4", "value": "ac"}</skos:altLabel>
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/de25e1af-f8bb-4c02-8e62-6b6aae11802d">
     <skos:narrower>
@@ -33003,7 +33004,7 @@
   <skos:Concept rdf:about="http://localhost:8000/9cf6d7c0-8cfd-469d-af90-767cc5b88ab9">
     <skos:prefLabel xml:lang="ar">{"id": "add5888e-ff73-4e37-b259-a99c811be8f1", "value": "\u0643\u064a\u0644\u0648\u062c\u0631\u0627\u0645"}</skos:prefLabel>
     <dcterms:identifier xml:lang="en">{"id": "031ce1ee-97a7-4bb3-a318-681496d47f97", "value": "http://localhost:8000/9cf6d7c0-8cfd-469d-af90-767cc5b88ab9"}</dcterms:identifier>
-    <skos:prefLabel xml:lang="en">{"id": "acc80a56-84e8-4325-85ff-e7580fba1069", "value": "Kilogram"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">{"id": "acc80a56-84e8-4325-85ff-e7580fba1069", "value": "Kilogram (kg)"}</skos:prefLabel>
     <skos:altLabel xml:lang="en">{"id": "d18d163f-b54b-462d-a78f-9d85d43c92a5", "value": "kg"}</skos:altLabel>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
   </skos:Concept>
@@ -33377,7 +33378,7 @@
     <skos:prefLabel xml:lang="en">{"id": "b8345414-c951-4ce2-ae63-f9f571978b4a", "value": "Small loss"}</skos:prefLabel>
     <skos:scopeNote xml:lang="en">{"id": "60b6ceac-3706-4210-b8b6-06a463eda214", "value": "Small loss of value in each affected feature"}</skos:scopeNote>
     <dcterms:identifier xml:lang="en">{"id": "4b72f585-03d9-4e7e-bb23-39b20939801e", "value": "http://localhost:8000/c5b55ce1-23e3-4566-8c6a-1a83f1a6f3bc"}</dcterms:identifier>
-    <skos:prefLabel xml:lang="ar">{"id": "756131fb-a5e0-4967-9bf6-88f4c892db8b", "value": ",\u0641\u0642\u062f\u0627\u0646 \u0635\u063a\u064a\u0631"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="ar">{"id": "756131fb-a5e0-4967-9bf6-88f4c892db8b", "value": "\u0641\u0642\u062f\u0627\u0646 \u0635\u063a\u064a\u0631"}</skos:prefLabel>
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/a10297ce-2c01-460c-8513-70c06fdee17c">
     <dcterms:identifier xml:lang="en">{"id": "367de5ec-ca59-4d1c-afb6-5c9cb79d4e5b", "value": "http://localhost:8000/a10297ce-2c01-460c-8513-70c06fdee17c"}</dcterms:identifier>
@@ -36688,6 +36689,7 @@
         <dcterms:identifier xml:lang="en">{"id": "666c6d55-1a62-47e7-ae4d-6cdfc1ee828a", "value": "http://localhost:8000/c9b77c96-5775-42d9-ac5b-9aa4dfc23b61"}</dcterms:identifier>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <skos:prefLabel xml:lang="en">{"id": "8f05d09a-4434-4c92-be8f-637f3a04c7b1", "value": "Unknown"}</skos:prefLabel>
+        <skos:scopeNote xml:lang="en">{"id": "bc551e64-9b86-4f4d-b34f-6c0018cc5b0f", "value": "The actual value is not known or has not been recorded."}</skos:scopeNote>
       </skos:Concept>
     </skos:narrower>
     <skos:narrower rdf:resource="http://localhost:8000/338ac856-df53-431b-a0e9-91a4c00fe27f"/>
@@ -38826,6 +38828,7 @@
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/d8f1eca7-6589-43ae-91f2-11c76b727d74">
         <skos:prefLabel xml:lang="en">{"id": "818d1eff-621b-476c-b1c9-e6247240709f", "value": "Unknown"}</skos:prefLabel>
+        <skos:scopeNote xml:lang="en">{"id": "74d4e9cd-954c-4624-9253-5b56b8386421", "value": "The actual value is not known or has not been recorded."}</skos:scopeNote>
         <skos:prefLabel xml:lang="ar">{"id": "c0bd2bf1-3b2a-4794-b9e0-b54bddbea8ae", "value": "\u063a\u064a\u0631 \u0645\u0639\u0631\u0648\u0641"}</skos:prefLabel>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <dcterms:identifier xml:lang="en">{"id": "1f50b482-1d60-406c-a8f9-32a3ad78fdee", "value": "http://localhost:8000/d8f1eca7-6589-43ae-91f2-11c76b727d74"}</dcterms:identifier>
@@ -39007,7 +39010,7 @@
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/54735d1b-026a-41f4-8afc-c6ee6beb23cc">
     <dcterms:identifier xml:lang="en">{"id": "21b3d8d1-b0b4-48e7-a957-8d89bc8c42d7", "value": "http://localhost:8000/54735d1b-026a-41f4-8afc-c6ee6beb23cc"}</dcterms:identifier>
-    <skos:prefLabel xml:lang="en">{"id": "be1b8705-309e-42f0-aa28-2d8b91b13e10", "value": "Nanogram"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">{"id": "be1b8705-309e-42f0-aa28-2d8b91b13e10", "value": "Nanogram (ng)"}</skos:prefLabel>
     <skos:altLabel xml:lang="en">{"id": "c3321510-7cc6-4067-b9a8-3cc74d252cb0", "value": "ng"}</skos:altLabel>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
     <skos:prefLabel xml:lang="ar">{"id": "3c763e76-5607-4dd0-9379-c85435a79f7b", "value": "\u0646\u0627\u0646\u0648\u063a\u0631\u0627\u0645"}</skos:prefLabel>
@@ -39218,7 +39221,7 @@
     <skos:prefLabel xml:lang="ar">{"id": "d1b1f5cd-e5a0-4fe8-ae38-9f48ec06a109", "value": "\u0645\u0644\u064a\u063a\u0631\u0627\u0645"}</skos:prefLabel>
     <dcterms:identifier xml:lang="en">{"id": "a0337980-307b-44de-bd89-fc50dce0b39a", "value": "http://localhost:8000/18eb8510-4893-4193-8c4d-90e70d670a7f"}</dcterms:identifier>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
-    <skos:prefLabel xml:lang="en">{"id": "07f427c1-e06c-4dc5-b919-ce43f176e9f4", "value": "Milligram"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">{"id": "07f427c1-e06c-4dc5-b919-ce43f176e9f4", "value": "Milligram (mg)"}</skos:prefLabel>
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/42b2a66c-9d92-464c-8514-69390ec4cc50">
     <skos:prefLabel xml:lang="en">{"id": "b4542643-cc3f-4fda-9639-14fa8afd0770", "value": "Lithic technocomplex"}</skos:prefLabel>
@@ -39618,7 +39621,7 @@
     <dcterms:identifier xml:lang="en">{"id": "7f9dfd4c-3a2d-41e2-9e11-96570cef0fcd", "value": "http://localhost:8000/247f9b82-ffc0-454f-a520-87fe12a5cac9"}</dcterms:identifier>
     <skos:altLabel xml:lang="en">{"id": "bad378c6-56f8-4247-a722-e31965d21d46", "value": "in"}</skos:altLabel>
     <skos:prefLabel xml:lang="ar">{"id": "b345655d-b51a-4fc9-bff5-e5dfbf30179a", "value": "\u0628\u0648\u0635\u0629"}</skos:prefLabel>
-    <skos:prefLabel xml:lang="en">{"id": "4c046ce3-a0d7-4c7c-8dcf-072050269d73", "value": "Inches (in)"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">{"id": "4c046ce3-a0d7-4c7c-8dcf-072050269d73", "value": "Inch (in)"}</skos:prefLabel>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/7b3d8021-7332-43a1-abdd-522726e07276">
@@ -39642,6 +39645,7 @@
   <skos:Concept rdf:about="http://localhost:8000/376162ec-9b23-4c5e-adee-a01f85504ad2">
     <dcterms:identifier xml:lang="en">{"id": "57dbcdb6-2ade-42c5-979c-2b4d400006e9", "value": "http://localhost:8000/376162ec-9b23-4c5e-adee-a01f85504ad2"}</dcterms:identifier>
     <skos:prefLabel xml:lang="en">{"id": "6a533557-3407-4e89-9700-5aa558884cb0", "value": "Square kilometre (km2)"}</skos:prefLabel>
+    <skos:altLabel xml:lang="en">{"id": "bf108d5a-de86-4f69-9279-c980386161f7", "value": "km2"}</skos:altLabel>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
     <skos:prefLabel xml:lang="ar">{"id": "5f631c45-09a8-40c6-ac74-1d74e42697f5", "value": "\u0643\u064a\u0644\u0648 \u0645\u062a\u0631 \u0645\u0631\u0628\u0639 (\u0643\u06452)"}</skos:prefLabel>
   </skos:Concept>
@@ -39929,7 +39933,7 @@
     <skos:prefLabel xml:lang="en">{"id": "3213a069-5fff-4ed6-a1d8-9127bfa30d1a", "value": "Mesolithic (Central Sudan)"}</skos:prefLabel>
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/0240b2c2-e2d5-4524-ab0e-1f8d2a2d2a6a">
-    <skos:prefLabel xml:lang="en">{"id": "a91a1af5-7e0d-4208-a9c5-c03b909e5860", "value": "Feet (ft)"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">{"id": "a91a1af5-7e0d-4208-a9c5-c03b909e5860", "value": "Foot (ft)"}</skos:prefLabel>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
     <skos:prefLabel xml:lang="ar">{"id": "ccd12ef0-9028-4481-86d3-ff60ea5e0df1", "value": "\u0642\u062f\u0645"}</skos:prefLabel>
     <dcterms:identifier xml:lang="en">{"id": "61b67b6a-9afa-498f-a20c-9383e09ec7d2", "value": "http://localhost:8000/0240b2c2-e2d5-4524-ab0e-1f8d2a2d2a6a"}</dcterms:identifier>
@@ -40257,6 +40261,7 @@
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
     <dcterms:identifier xml:lang="en">{"id": "fbe9f5f7-620c-4b0f-8818-35be38cd5bce", "value": "http://localhost:8000/aae8673c-d74e-45d1-a891-d422e04a800c"}</dcterms:identifier>
     <skos:prefLabel xml:lang="en">{"id": "59c0190e-86b1-4143-a0dc-e12cdc07a857", "value": "Square feet (ft2)"}</skos:prefLabel>
+    <skos:altLabel xml:lang="en">{"id": "2eb684cb-7410-4c72-bdf9-9bcc7526683d", "value": "ft2"}</skos:altLabel>
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/05e61c5d-9f7d-4825-ae9e-6b4bc4e7eac5">
     <dcterms:identifier xml:lang="en">{"id": "915ba4f0-9040-48d6-a746-9dff7bbffc65", "value": "http://localhost:8000/05e61c5d-9f7d-4825-ae9e-6b4bc4e7eac5"}</dcterms:identifier>
@@ -41301,7 +41306,7 @@
         <skos:altLabel xml:lang="en">{"id": "9f3541be-b253-41b0-89bb-1f06f8222e64", "value": "\u00b5g"}</skos:altLabel>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <dcterms:identifier xml:lang="en">{"id": "ef9291ae-2ebc-42a0-a6a3-ae50750c07b6", "value": "http://localhost:8000/b583a77c-1813-465a-b10f-fd897ff1fac2"}</dcterms:identifier>
-        <skos:prefLabel xml:lang="en">{"id": "14800d9a-2e65-4eda-839a-fee97e2fb33a", "value": "Microgram"}</skos:prefLabel>
+        <skos:prefLabel xml:lang="en">{"id": "14800d9a-2e65-4eda-839a-fee97e2fb33a", "value": "Microgram (\u00b5g)"}</skos:prefLabel>
         <skos:prefLabel xml:lang="ar">{"id": "66118d0e-b03a-465f-b4ff-c765761ca8c1", "value": "\u0645\u064a\u0643\u0631\u0648\u063a\u0631\u0627\u0645"}</skos:prefLabel>
       </skos:Concept>
     </skos:narrower>
@@ -41310,7 +41315,7 @@
       <skos:Concept rdf:about="http://localhost:8000/06368eff-eadc-4924-923a-42a783099304">
         <skos:prefLabel xml:lang="ar">{"id": "e3e1f193-46bc-4c1c-9433-612cb9c854f2", "value": "\u063a\u0631\u0627\u0645"}</skos:prefLabel>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
-        <skos:prefLabel xml:lang="en">{"id": "6cbc2bad-10bd-4fbb-ae25-7a22def33167", "value": "Gram"}</skos:prefLabel>
+        <skos:prefLabel xml:lang="en">{"id": "6cbc2bad-10bd-4fbb-ae25-7a22def33167", "value": "Gram (g)"}</skos:prefLabel>
         <dcterms:identifier xml:lang="en">{"id": "2029fb90-b1d3-4aea-943e-480fb2b935f7", "value": "http://localhost:8000/06368eff-eadc-4924-923a-42a783099304"}</dcterms:identifier>
         <skos:altLabel xml:lang="en">{"id": "59fcdcbe-6925-474e-8d17-f858589eafb9", "value": "g"}</skos:altLabel>
       </skos:Concept>
@@ -41335,6 +41340,7 @@
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/f9ac5de8-0474-4b8d-827b-5416a8cd8c7c">
         <skos:prefLabel xml:lang="en">{"id": "059795e6-6595-4ddf-87d0-a051a731959a", "value": "Square metre (m2)"}</skos:prefLabel>
+        <skos:altLabel xml:lang="en">{"id": "112d7800-35e1-459a-9683-53286f236bbb", "value": "m2"}</skos:altLabel>
         <skos:prefLabel xml:lang="ar">{"id": "9ad40614-1953-4341-a51d-2ad748c14bdc", "value": "\u0645\u062a\u0631 \u0645\u0631\u0628\u0639 (\u06452)"}</skos:prefLabel>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <dcterms:identifier xml:lang="en">{"id": "2f62fa0f-bc60-4802-b6c9-45e01c0492ef", "value": "http://localhost:8000/f9ac5de8-0474-4b8d-827b-5416a8cd8c7c"}</dcterms:identifier>
@@ -41350,6 +41356,7 @@
         <dcterms:identifier xml:lang="en">{"id": "07ac40fc-fea4-4e1c-9c4a-a5e41c6bb0d9", "value": "http://localhost:8000/86c691a0-8796-4829-a680-c94f34b7b935"}</dcterms:identifier>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <skos:prefLabel xml:lang="en">{"id": "e75f591e-a9a2-4cd7-9394-b69d6efbc31a", "value": "Square mile (mi2)"}</skos:prefLabel>
+        <skos:altLabel xml:lang="en">{"id": "99a3f069-24ed-4075-979f-cede66fda404", "value": "mi2"}</skos:altLabel>
       </skos:Concept>
     </skos:narrower>
     <skos:narrower rdf:resource="http://localhost:8000/92bb490c-3ed1-4dd9-8caf-12ef6e9e3e95"/>
@@ -41519,7 +41526,8 @@
     <skos:narrower rdf:resource="http://localhost:8000/f4453a48-e1b9-4e44-9a53-32ae26332402"/>
     <skos:narrower rdf:resource="http://localhost:8000/70aae516-d64c-4be9-8777-341de8a23ffd"/>
     <skos:narrower rdf:resource="http://localhost:8000/8e5b0c9c-7f15-4388-ab06-a0defabd17fd"/>
-    <skos:prefLabel xml:lang="en">{"id": "0d38b704-877f-4f42-926c-bad8ab484de7", "value": "Probability of threat affecting"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">{"id": "0d38b704-877f-4f42-926c-bad8ab484de7", "value": "Threat probabilities"}</skos:prefLabel>
+    <skos:narrower rdf:resource="http://localhost:8000/bea40ef2-f3de-4320-bd29-72988913fd58"/>
     <skos:narrower rdf:resource="http://localhost:8000/7afc2377-6d77-4a06-8095-9f4af1bc2958"/>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
     <dcterms:identifier xml:lang="en">{"id": "98f8ffc3-a9c2-4883-bd40-42a3fee7e326", "value": "http://localhost:8000/5b161b0f-e7c1-4cd4-9d3f-7f81c642e083"}</dcterms:identifier>
@@ -43382,5 +43390,12 @@
     <skos:prefLabel xml:lang="ar">{"id": "da4439a4-f494-48d2-b0c8-1a792cca492f", "value": "\u063a\u064a\u0631 \u0642\u0627\u0628\u0644 \u0644\u0644\u062a\u0637\u0628\u064a\u0642"}</skos:prefLabel>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
     <dcterms:identifier xml:lang="en">{"id": "7e2b535e-02d1-4d2c-b46f-b7d293e0368d", "value": "http://localhost:8000/e143c430-e9fe-470a-9525-4dc41597255b"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/bea40ef2-f3de-4320-bd29-72988913fd58">
+    <skos:prefLabel xml:lang="en">{"id": "1a36d9fa-39af-475c-916e-af582cf16a44", "value": "Not applicable"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "ac4c0489-b116-481e-b9aa-7a733486a40e", "value": "The investigator has entered 'Not visible/Known' or 'Unknown' and probability does not apply."}</skos:scopeNote>
+    <skos:scopeNote xml:lang="ar">{"id": "4871ba5c-b1e5-4b05-9542-779c596d1112", "value": "\u0623\u062f\u062e\u0644 \u0627\u0644\u0645\u062d\u0642\u0642 \"\u063a\u064a\u0631 \u0645\u0631\u0626\u064a/ \u0645\u0639\u0631\u0648\u0641\"\u060c \u0623\u0648 \"\u063a\u064a\u0631 \u0645\u0639\u0631\u0648\u0641\" \u0648\"\u0645\u062f\u0649 \u0627\u0644\u062a\u0623\u0643\u062f \u063a\u064a\u0631 \u0642\u0627\u0628\u0644 \u0644\u0644\u062a\u0637\u0628\u064a\u0642\""}</skos:scopeNote>
+    <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+    <dcterms:identifier xml:lang="en">{"id": "74e7157d-75a5-48c2-8776-3a730f973d0e", "value": "http://localhost:8000/bea40ef2-f3de-4320-bd29-72988913fd58"}</dcterms:identifier>
   </skos:Concept>
 </rdf:RDF>

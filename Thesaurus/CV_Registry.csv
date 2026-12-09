@@ -13,7 +13,7 @@ CV ID,Vocab name,Arches collection name,Arches collection id,xlsx sheet (before 
 12,Map types,Map types,a58366db-1f9a-46a4-bef2-31234f68ded9,,,12_Map types.csv,Map: Map type,
 13,Document conditions,Document conditions,0d9e9144-03ca-4b9d-a260-7229fa7ede06,,,13_Document conditions.csv,Map: Map condition,
 14,Ellipsoid,Ellipsoid,67e8a414-3713-4a03-a17d-dcec9f2a9607,Ellipsoid,14_Ellipsoid,14_Ellipsoid.csv,Map: Ellipsoid; Site: Ellipsoid,
-15,Measurement units,Measurement unit,937b5666-258d-49f5-9273-4575d0493435,Measurement units,15_Measurement units,15_Measurement units.csv,Map: Unit of measure; RS: Measurement unit; Site: Measurement unit,
+15,Measurement units,Measurement unit,937b5666-258d-49f5-9273-4575d0493435,Measurement units,15_Measurement units,15_Measurement units.csv,Map: Unit of measure; RS: Measurement unit; Site: Measurement unit,"Labels harmonised in the xml 2026-12-09 (mass units with abbreviations, Inch/Foot singular, area alt labels); xlsx not updated."
 16,Datum,Datum,d6c657a6-42d2-43bd-84d2-8c3933212298,Datum,16_Datum,16_Datum.csv,Map: Datum; Site: Datum,
 17,Digitisation methods,Digitisation methods,e3f65886-8590-4188-becc-a7ff4d118300,,,17_Digitisation methods.csv,Map: Digitisation method,
 18,Chronology name value,Chronology name value,e580b702-d165-4e3e-9892-a1cfe8dde9b2,Chronology name value,18_Chronology name value,18_Chronology name value.csv,Chronology: Chronology name value; Site: Summary chronology,
@@ -37,9 +37,9 @@ CV ID,Vocab name,Arches collection name,Arches collection id,xlsx sheet (before 
 36,Disturbance cause,Disturbance cause,626801d7-d8e9-45e5-b9c5-66f5865a0c50,Disturbance cause,36_Disturbance cause,36_Disturbance cause.csv,RS: Disturbance cause; RS: Threat type; Site: Disturbance cause; Site: Threat type,
 37,Disturbance frequency,Disturbance frequency,5ba1312b-11fa-4e14-9129-98ab7b62b2b5,Disturbance frequency,37_Disturbance frequency,37_Disturbance frequency.csv,RS: Disturbance frequency; Site: Disturbance frequency,
 38,Disturbance effect,Disturbance effect,9c4de831-8831-49c3-8445-a4c09e2693fd,Disturbance effect,38_Disturbance effect,38_Disturbance effect.csv,RS: Disturbance effect; Site: Disturbance effect,
-39,Extent of impact,Extent of impact,7c3b4ecf-9386-4de3-8f04-ade5afded70e,Extent of impact,39_Extent of impact,,RS: Extent of impact; Site: Extent of impact,
-40,Severity of impact,Severity of impact,021ac262-9116-4567-a0ea-b60f08abb04c,Severity of impact,40_Severity of impact,,RS: Severity of impact; RS: Threat severity; Site: Severity of impact; Site: Threat severity,
-41,Threat probabilities,Probability of threat affecting,7d7227a1-5550-4c9d-b64b-a34ca977d2a0,Threat probabilities,41_Threat probabilities,,RS: Probability of threat affecting site; Site: Probability of threat affecting site,
+39,Extent of impact,Extent of impact,7c3b4ecf-9386-4de3-8f04-ade5afded70e,Extent of impact,39_Extent of impact,39_Extent of impact.csv,RS: Extent of impact; Site: Extent of impact,
+40,Severity of impact,Severity of impact,021ac262-9116-4567-a0ea-b60f08abb04c,Severity of impact,40_Severity of impact,40_Severity of impact.csv,RS: Severity of impact; RS: Threat severity; Site: Severity of impact; Site: Threat severity,
+41,Threat probabilities,Threat probabilities,7d7227a1-5550-4c9d-b64b-a34ca977d2a0,Threat probabilities,41_Threat probabilities,41_Threat probabilities.csv,RS: Probability of threat affecting site; Site: Probability of threat affecting site,Arches collection renamed 'Probability of threat affecting' -> 'Threat probabilities' in the xml 2026-12-09.
 42,Name currencies,Name currency,b80465a7-13a7-4a57-a066-0f8484bd5009,Name currencies,42_Name currencies,,Site: Name currency,
 43,Associated ID type,Associated ID type,93f379fd-0142-46bf-a414-b5738fde4938,Associated ID type,43_Associated ID type,,Site: Associated ID type,
 44,Designation,Designation,265eba0e-f430-4c6e-9d88-3c3351c8944e,Designation,44_Designation,,Site: Designation,
