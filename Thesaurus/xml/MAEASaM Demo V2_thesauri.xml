@@ -113,7 +113,7 @@
         <skos:prefLabel xml:lang="en">{"id": "a3a741c4-ba2d-4191-8cdd-cd6cb11a1b8b", "value": "Flood"}</skos:prefLabel>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <skos:scopeNote xml:lang="fr">{"id": "63d0f4b8-95b9-4eeb-89fc-ba4db028f296", "value": "crues"}</skos:scopeNote>
-        <skos:scopeNote xml:lang="en">{"id": "7b27ff7d-0e3d-4d90-82b8-0bafa548e5fc", "value": "{\"id\": \"345c2e51-2d24-4b24-882b-3defc12e31ce\", \"value\": \"\"a large amount of water covering an area that is usually dry\"\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "7b27ff7d-0e3d-4d90-82b8-0bafa548e5fc", "value": "\"a large amount of water covering an area that is usually dry\""}</skos:scopeNote>
         <skos:prefLabel xml:lang="ar">{"id": "db7ec789-df92-40a3-bd72-126431d814a3", "value": "\u0641\u064a\u0636\u0627\u0646"}</skos:prefLabel>
         <dcterms:identifier xml:lang="en">{"id": "80a8f319-2b50-470a-adb8-8c9ec79fcd80", "value": "http://localhost:8000/bcf401be-d7cb-4953-8a28-3f350f17999b"}</dcterms:identifier>
       </skos:Concept>
@@ -215,7 +215,7 @@
     </skos:narrower>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/bf8a85f6-1814-4c19-91c5-547ccde8289c">
-        <skos:scopeNote xml:lang="en">{"id": "4725fb95-4edf-44a6-8798-0e64cb290253", "value": "{\"id\": \"ff81dbb4-9f2e-4f3e-9820-a6fac66eefd1\", \"value\": \"Significant and long-lasting change in the Earth\u2019s climate and weather patterns; such change associated\n with global warming.\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "4725fb95-4edf-44a6-8798-0e64cb290253", "value": "Significant and long-lasting change in the Earth\u2019s climate and weather patterns; such change associated\n with global warming."}</skos:scopeNote>
         <skos:scopeNote xml:lang="fr">{"id": "450f7724-f037-482c-a148-08094c9b1b1a", "value": "changements climatiques"}</skos:scopeNote>
         <skos:prefLabel xml:lang="en">{"id": "5619aa3e-6d3f-4562-a358-9967cb98d7e2", "value": "Climate change"}</skos:prefLabel>
         <skos:prefLabel xml:lang="ar">{"id": "943d9dd1-059e-4331-8076-d6d3ecc9e70e", "value": "\u062a\u063a\u064a\u0631 \u0627\u0644\u0645\u0646\u0627\u062e"}</skos:prefLabel>
@@ -284,7 +284,6 @@
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/ca948239-8519-4447-b191-8c318e946127">
         <skos:scopeNote xml:lang="en">{"id": "ff710ecc-fb96-4df0-a8f0-703dc565eb0a", "value": "A considerable amount of heritage has been damaged and destroyed by fighting simply because the armed forces were not aware of it, or of its importance."}</skos:scopeNote>
-        <skos:scopeNote xml:lang="en">{"id": "25d5b166-ed4b-491a-bcb4-617c8ba0ebd6", "value": "A considerable amount of heritage has been damaged and destroyed by fighting simply because the armed forces were not aware of it, or of its importance."}</skos:scopeNote>
         <skos:prefLabel xml:lang="ar">{"id": "5bc16dd5-ea18-43cb-9c0a-d5388f42886b", "value": "\u0646\u0642\u0635 \u0627\u0644\u0648\u0639\u064a \u0627\u0644\u0639\u0633\u0643\u0631\u064a"}</skos:prefLabel>
         <dcterms:identifier xml:lang="en">{"id": "bcf2320b-4d52-427b-83db-3ed464b402e3", "value": "http://localhost:8000/ca948239-8519-4447-b191-8c318e946127"}</dcterms:identifier>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
@@ -297,8 +296,6 @@
         <skos:prefLabel xml:lang="en">{"id": "f2188b1a-d585-48d1-a3f5-7f806f76fdc5", "value": "Burial"}</skos:prefLabel>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <dcterms:identifier xml:lang="en">{"id": "b25a1c6f-a678-47e4-8f38-5a744ac403a3", "value": "http://localhost:8000/5c49d699-800a-47d2-a6c1-6dcd87bb231b"}</dcterms:identifier>
-        <skos:scopeNote xml:lang="fr">{"id": "e950d483-ad32-4cbb-a4b9-b869ec60d7bf", "value": "{\"id\": \"c9cb04c4-0ea0-4302-bdaf-1e44e9d33b4a\", \"value\": \"Cat\u00e9gorie : D\u00e9finition Caract\u00e9ristique : Un monticule rond ou allong\u00e9 de terre ou de pierres utilis\u00e9 dans les temps anciens pour recouvrir une ou plusieurs s\u00e9pultures. \"grave mound\" = tumulus.\n S\u00e9pulture\n Cat\u00e9gorie : Terme\n D\u00e9finition : Inhumation ou cr\u00e9mation - la d\u00e9position d'un corps\n dans le sol, dans une chambre naturelle ou artificielle, ou dans une urne\n apr\u00e8s avoir \u00e9t\u00e9 br\u00fbl\u00e9. Dans le cas d'une s\u00e9pulture collective, une seule chambre est utilis\u00e9e pour\n plus d'un cadavre. Une s\u00e9pulture primaire est une s\u00e9pulture pour laquelle un\n monument fun\u00e9raire tel qu'un tumulus a \u00e9t\u00e9 \u00e9rig\u00e9. Le terme de s\u00e9pulture secondaire est utilis\u00e9 pour la pratique consistant \u00e0 collecter les os d'un squelette apr\u00e8s la d\u00e9composition de la chair, et les placer\n dans une sorte d'ossuaire. Dans l'inhumation fractionn\u00e9e, seuls certains\n des os sont collect\u00e9s et enterr\u00e9s. Les arch\u00e9ologues peuvent\n apprendre beaucoup de choses sur les soci\u00e9t\u00e9s pr\u00e9historiques en \u00e9tudiant\n les squelettes et la fa\u00e7on dont ils ont \u00e9t\u00e9 enterr\u00e9s. Dans certaines cultures,\n les corps \u00e9taient enterr\u00e9s \u00e9tendus ; dans d'autres ils \u00e9taient plac\u00e9s dans\n le sol en position f\u0153tale, ou fl\u00e9chie. Dans d'autres soci\u00e9t\u00e9s encore,\n les morts \u00e9taient expos\u00e9s sur des plateformes ou dans des charniers, puis\n lorsque la chair \u00e9tait d\u00e9compos\u00e9e ou avait \u00e9t\u00e9 r\u00e9cup\u00e9r\u00e9e, les os d\u00e9sarticul\u00e9s \u00e9taient rassembl\u00e9s en un paquet et enterr\u00e9s. Parfois, les corps \u00e9taient incin\u00e9r\u00e9s et les restes enterr\u00e9s.\n Les biens qui accompagnent une s\u00e9pulture donnent de nombreux indices sur la position sociale de la personne, sa culture et sa religion et l'\u00e9tude des os peut r\u00e9v\u00e9ler le sexe, l'\u00e2ge et des informations sur l'alimentation et les maladies. Le plus ancien enterrement d\u00e9lib\u00e9r\u00e9 de leurs morts \u00e9tait celui\n de l'homme de Neandertal de l'\u00e9poque pal\u00e9olithique, il y a 100 000 ans.\n Ils \u00e9taient enterr\u00e9s dans la grotte dans laquelle la famille continuait \u00e0\n vivre. De la nourriture et des outils \u00e9taient enterr\u00e9s avec eux, preuve de la croyance\n \u00e0 une vie apr\u00e8s la mort. L'homme n\u00e9olithique enterrait ses morts dans des \"long barrow\" (long tumulus), une tombe commune. L'inhumation a \u00e9t\u00e9 suivie par la cr\u00e9mation \u00e0 la fin de l'\u00e2ge du bronze.\n \n site fun\u00e9raire [Ge].\n Un lieu o\u00f9 les communaut\u00e9s humaines ont d\u00e9lib\u00e9r\u00e9ment enterr\u00e9 leurs morts,\n sous forme d'inhumation ou de cr\u00e9mation. Ces sites peuvent ou non \u00eatre\n \u00e9labor\u00e9s avec des marqueurs ou d'autres types de constructions monumentales. De nombreux\n diff\u00e9rents types de rites fun\u00e9raires ont \u00e9t\u00e9 identifi\u00e9s \u00e0 partir de preuves arch\u00e9ologiques, mais quatre formes d'inhumation sont particuli\u00e8rement r\u00e9currentes \u00e0 travers de nombreuses p\u00e9riodes et sur de vastes territoires : l'inhumation prolong\u00e9e, o\u00f9 le corps est \u00e9tendu, les bras sur les c\u00f4t\u00e9s ; l'inhumation fl\u00e9chie o\u00f9 le corps est l\u00e9g\u00e8rement couch\u00e9 sur le c\u00f4t\u00e9, les genoux l\u00e9g\u00e8rement pli\u00e9s ; l'inhumation accroupie, o\u00f9 le corps est couch\u00e9 sur le c\u00f4t\u00e9, les jambes ramen\u00e9es sous le corps, les genoux pli\u00e9s, comme s'il \u00e9tait endormi ; l'enterrement contract\u00e9, o\u00f9 le corps est allong\u00e9 sur le c\u00f4t\u00e9, les jambes et les bras contre la poitrine, enroul\u00e9 en position f\u0153tale. Voir \u00e9galement \"l'enterrement sur le ventre\" et \"l'enterrement sur le dos\" (See also \"prone burial\" and \"supine burial\")\"}"}</skos:scopeNote>
-        <skos:scopeNote xml:lang="en">{"id": "2e266305-60e5-4508-9e87-de2e353d293f", "value": "{\"id\": \"0fef3fd9-70e0-468d-94e9-67ca4eb0a7b5\", \"value\": \"Category: Feature Definition: A round or elongated mound of earth or stones\n used in early times to cover one or more burials; a grave\n mound.\n Burial\n Category: Term\n Definition: Inhumation or cremation \u2013 the laying of a body\n in the ground, in a natural or artificial chamber, or in an urn\n after burning. In collective burial, a single chamber is used for\n more than one corpse. A primary burial is one for which a\n burial monument such as a barrow was erected. The term\n secondary burial is used for the practice of collecting the\n bones of a skeleton after the flesh has decayed, and placing\n them in some form of ossuary. In fractional burial, only some\n of the bones are so collected and interred. Archaeologists can\n learn a great deal about prehistoric societies by studying\n skeletons and the way they were buried. In some cultures,\n bodies were buried stretched out; in others they were placed in\n the ground in a fetal, or flexed position. In still other societies,\n the dead were exposed on platforms or in charnel houses, then\n when the flesh had decayed or been scavenged, the\n disarticulated bones were made into a bundle and buried. Sometimes bodies were cremated and the remains buried.\n Goods interred with a burial give many clues to the social\n position of the person and their culture and the study of bones\n can reveal sex, age, and information about nutrition and\n disease. The earliest deliberate burial of their dead was that\n of Neanderthal man of Paleolithic times 100,000 years ago.\n They were buried in the cave in which the family continued to\n live. Food and tools were buried with them, proof of the belief\n in an afterlife. Neolithic man buried his dead in the long\n barrow, a communal tomb. Inhumation was followed by\n cremation in the Late Bronze Age.\n KIPFER B.A., Encyclopedic Dictionary of Archaeology, 2000, p. 206-207\n burial site [Ge].\n A place where human communities deliberately interred their dead,\n either as inhumations or cremations. Such sites may or may not be\n elaborated with markers or other kinds of monumental construction. Many\n different kinds of burial rites have been identified from archaeological\n evidence, but four forms of inhumation are especially recurrent through\n many periods over wide areas: extended burial where the corpse is stretched\n out, arms to the sides; flexed burial where the corpse is lying slightly to one\n side with knees slightly bent; crouched burial where the corpse is lying on\n its side with the legs brought up underneath, knees bent, as if asleep; and\n contracted burial where the corpse is lying on its side with the legs and\n arms against the chest coiled up into the foetal position. See also \"prone burial\" and \"supine burial\".\n DARVILL T., Concise Dictionary of Archaeology, 2003, p. 140/1096\"}"}</skos:scopeNote>
       </skos:Concept>
     </skos:narrower>
     <skos:narrower>
@@ -335,7 +332,7 @@
     </skos:narrower>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/6613fdc4-2226-46ab-b18d-a2fb0375a10b">
-        <skos:scopeNote xml:lang="en">{"id": "482be7e7-e6bd-46d3-b621-23df59d89801", "value": "{\"id\": \"cb90bcbd-dc21-452e-a175-e89ff6a70da9\", \"value\": \"The raising of plants by man for his use; deliberate\n propagation of a species primarily for its fruit, seed, leaf, or fiber / a group of animals that includes cows, buffalo, and bison, that are often kept for their milk or meat.\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "482be7e7-e6bd-46d3-b621-23df59d89801", "value": "The raising of plants by man for his use; deliberate\n propagation of a species primarily for its fruit, seed, leaf, or fiber / a group of animals that includes cows, buffalo, and bison, that are often kept for their milk or meat."}</skos:scopeNote>
         <dcterms:identifier xml:lang="en">{"id": "42a33a0a-ae6a-412f-a4a7-220d66d221ea", "value": "http://localhost:8000/6613fdc4-2226-46ab-b18d-a2fb0375a10b"}</dcterms:identifier>
         <skos:prefLabel xml:lang="en">{"id": "833d457d-4860-495e-9239-74a624b9ff8a", "value": "Cultivation"}</skos:prefLabel>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
@@ -601,6 +598,9 @@
       </skos:Concept>
     </skos:narrower>
     <skos:prefLabel xml:lang="en">{"id": "218f6ede-1600-41a4-9cdf-6c68dc3dea76", "value": "Disturbance cause"}</skos:prefLabel>
+    <skos:narrower rdf:resource="http://localhost:8000/7d1feae6-e4bd-4495-81ea-973673c7f07a"/>
+    <skos:narrower rdf:resource="http://localhost:8000/32ad4cc4-e423-49e4-a5b0-679170481d8a"/>
+    <skos:narrower rdf:resource="http://localhost:8000/28207f40-8a38-492f-93fe-66bc2d000b66"/>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/d6afc47d-f536-476f-a250-4ad5a4f0f59a">
         <skos:scopeNote xml:lang="en">{"id": "df5664ff-91e0-48a8-aad5-ec71516e6b99", "value": "nother threat, which is often forgotten, is the consequences of neglect. During conflict and following environmental disaster, staff may not be able to access archives, historic buildings, libraries, museums, or sites, disrupting essential routine maintenance. Historic documents, books, objects, buildings, and sites need constant maintenance and without such care can rapidly deteriorate."}</skos:scopeNote>
@@ -682,10 +682,10 @@
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/081899cb-515a-4e8d-b4ae-9adff904114f">
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
-        <skos:scopeNote xml:lang="en">{"id": "78dec6b1-667e-4dc5-be65-ddabfd38935e", "value": "{\"id\": \"6da22ba6-eaa6-4a7f-9433-be8cffb2002f\", \"value\": \"Category: Term\n Definition: The cultivation of domesticated crops. The\n invention of agriculture occurred in the Near East during the\n Neolithic period (8500\u20134300 BCE).\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "78dec6b1-667e-4dc5-be65-ddabfd38935e", "value": "Category: Term\n Definition: The cultivation of domesticated crops. The\n invention of agriculture occurred in the Near East during the\n Neolithic period (8500\u20134300 BCE)."}</skos:scopeNote>
         <skos:prefLabel xml:lang="ar">{"id": "27438d07-af80-47ef-8e28-e8bc7940e861", "value": "\u0627\u0644\u0632\u0631\u0627\u0639\u0629"}</skos:prefLabel>
         <dcterms:identifier xml:lang="en">{"id": "b56d14a1-e008-45ca-bff7-21f8ad24106d", "value": "http://localhost:8000/2abd117b-eeea-4b14-a944-ec754510679d"}</dcterms:identifier>
-        <skos:scopeNote xml:lang="fr">{"id": "6a34f15f-9b42-40dd-8ad1-4b652d54abd7", "value": "{\"id\": \"b05a7074-4691-4993-8228-333005f8e5ee\", \"value\": \"Cat\u00e9gorie : Terme\n D\u00e9finition : La culture de plantes domestiqu\u00e9es. L'invention de l'agriculture s'est produite au Proche-Orient au cours de la p\u00e9riode n\u00e9olithique (8500-4300 avant J.-C.).\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="fr">{"id": "6a34f15f-9b42-40dd-8ad1-4b652d54abd7", "value": "Cat\u00e9gorie : Terme\n D\u00e9finition : La culture de plantes domestiqu\u00e9es. L'invention de l'agriculture s'est produite au Proche-Orient au cours de la p\u00e9riode n\u00e9olithique (8500-4300 avant J.-C.)."}</skos:scopeNote>
         <skos:prefLabel xml:lang="en">{"id": "3e7f60a1-d006-428e-946e-ed093d2310ad", "value": "Agriculture"}</skos:prefLabel>
       </skos:Concept>
     </skos:narrower>
@@ -699,12 +699,11 @@
     </skos:narrower>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/e0b75a46-00d8-4858-a71e-98bb954c1f64">
-        <skos:scopeNote xml:lang="fr">{"id": "4e7fb5e3-e40f-41ab-9763-8916f9a92740", "value": "d\u00e9sertification"}</skos:scopeNote>
+        <skos:prefLabel xml:lang="fr">{"id": "4e7fb5e3-e40f-41ab-9763-8916f9a92740", "value": "d\u00e9sertification"}</skos:prefLabel>
         <skos:prefLabel xml:lang="ar">{"id": "6a39188e-d851-48f8-8836-292d89665c53", "value": "\u0627\u0644\u062a\u0635\u062d\u0631"}</skos:prefLabel>
         <dcterms:identifier xml:lang="en">{"id": "aa3df653-5b3d-4f63-b063-76ccaccdbcef", "value": "http://localhost:8000/557ec1c8-bb5a-458a-a6f2-6dcdb0e1ee01"}</dcterms:identifier>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
-        <skos:scopeNote xml:lang="en">{"id": "2c7b8bd5-453c-41a3-9910-84393f2c0e18", "value": "If cultural property protection is not identified as an issue either before an armed conflict, or when prioritising activity following an environmental disaster, no resources will be allocated to it. No preparations will be made for its protection (such as practicing emergency evacuation in museums), and no military unit will be allocated any responsibility for it. This may well lead to a situation where cultural property is ignored, damaged, destroyed, and/or looted."}</skos:scopeNote>
-        <skos:scopeNote xml:lang="en">{"id": "2a8efc5d-f0ee-4a2f-8696-312a18490717", "value": "{\"id\": \"3ec37062-c162-4350-bc21-5c16ebb83a3d\", \"value\": \"\"the process by which land changes into desert, for example because there has been too much farming activity on it or because a lot of trees have been cut down\"\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "2a8efc5d-f0ee-4a2f-8696-312a18490717", "value": "\"the process by which land changes into desert, for example because there has been too much farming activity on it or because a lot of trees have been cut down\""}</skos:scopeNote>
         <skos:prefLabel xml:lang="en">{"id": "34819b81-fcfe-4fba-b0d7-4a3c22f62529", "value": "Desertification"}</skos:prefLabel>
       </skos:Concept>
     </skos:narrower>
@@ -738,7 +737,7 @@
         <skos:scopeNote xml:lang="fr">{"id": "18c0519c-8ad9-48ea-9890-20120a079471", "value": "labour"}</skos:scopeNote>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <skos:prefLabel xml:lang="en">{"id": "5553aceb-a827-4017-98cd-f2cdb73240b8", "value": "Ploughing"}</skos:prefLabel>
-        <skos:scopeNote xml:lang="en">{"id": "68128231-85e8-4fa4-9a9e-b1b7e08b84f1", "value": "{\"id\": \"9196cd21-7e38-48e3-adc6-c6185d4f5371\", \"value\": \"Grooves or scars cut into the subsoil underlying a cultivated soil profile\n by the downward penetration of the blade or shear of an ard or mould-board\n plough. Prehistoric plough marks have been recorded underneath long\n barrows and round barrows; plough marks from modern cultivation can\n often be seen cutting into the top of archaeological deposits\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "68128231-85e8-4fa4-9a9e-b1b7e08b84f1", "value": "Grooves or scars cut into the subsoil underlying a cultivated soil profile\n by the downward penetration of the blade or shear of an ard or mould-board\n plough. Prehistoric plough marks have been recorded underneath long\n barrows and round barrows; plough marks from modern cultivation can\n often be seen cutting into the top of archaeological deposits"}</skos:scopeNote>
         <dcterms:identifier xml:lang="en">{"id": "1ca82270-f1ef-4f39-90ed-accdd61c48a8", "value": "http://localhost:8000/832fae16-225f-40da-8c66-732254ee4055"}</dcterms:identifier>
       </skos:Concept>
     </skos:narrower>
@@ -811,14 +810,6 @@
       </skos:Concept>
     </skos:narrower>
     <skos:narrower>
-      <skos:Concept rdf:about="http://localhost:8000/4112c95c-5c3d-4b5b-9e1c-4372d3b13a26">
-        <skos:prefLabel xml:lang="ar">{"id": "e66bc699-008e-4dbe-a4a8-25f5124b91ba", "value": "\u063a\u0632\u0648 \u0627\u0644\u062d\u0634\u0631\u0627\u062a"}</skos:prefLabel>
-        <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
-        <dcterms:identifier xml:lang="en">{"id": "e069e518-bd2e-4ec6-9ef3-03e80d9d8a85", "value": "http://localhost:8000/4112c95c-5c3d-4b5b-9e1c-4372d3b13a26"}</dcterms:identifier>
-        <skos:prefLabel xml:lang="en">{"id": "60628227-bdf5-4429-a94a-64286dbe5823", "value": "Pest Infestation"}</skos:prefLabel>
-      </skos:Concept>
-    </skos:narrower>
-    <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/ae309675-bb44-4b19-80bc-874305382291">
         <skos:prefLabel xml:lang="en">{"id": "2885bec4-685b-423d-b5be-14969bf06995", "value": "Deterioration"}</skos:prefLabel>
         <skos:prefLabel xml:lang="ar">{"id": "8902df3b-5d93-48c3-86a4-89d3a4e88a78", "value": "\u0627\u0644\u062a\u062f\u0647\u0648\u0631"}</skos:prefLabel>
@@ -854,7 +845,7 @@
       <skos:Concept rdf:about="http://localhost:8000/b7890444-8517-4bac-8e4c-2a6d2d1fe9d4">
         <skos:scopeNote xml:lang="fr">{"id": "55c18269-6ded-461d-aa42-316b89934c55", "value": "D\u00e9forestation"}</skos:scopeNote>
         <skos:prefLabel xml:lang="en">{"id": "3561273c-9461-479a-a3fe-8d99751b428b", "value": "Deforestation"}</skos:prefLabel>
-        <skos:scopeNote xml:lang="en">{"id": "b107a987-c6ed-458d-a9c4-4a2d2d7f755a", "value": "{\"id\": \"9a3ccc06-5614-4aba-82af-a8bbad8d6459\", \"value\": \"The removal of a forest or stand of trees from\n land which is then converted to a nonforest use\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "b107a987-c6ed-458d-a9c4-4a2d2d7f755a", "value": "The removal of a forest or stand of trees from\n land which is then converted to a nonforest use"}</skos:scopeNote>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <dcterms:identifier xml:lang="en">{"id": "1174e558-508d-4b83-9119-89fb7307f92e", "value": "http://localhost:8000/b7890444-8517-4bac-8e4c-2a6d2d1fe9d4"}</dcterms:identifier>
         <skos:prefLabel xml:lang="ar">{"id": "f47c6551-9955-4012-ad53-d8628ac297df", "value": "\u0625\u0632\u0627\u0644\u0629 \u0627\u0644\u063a\u0627\u0628\u0627\u062a"}</skos:prefLabel>
@@ -1182,7 +1173,7 @@
         <skos:scopeNote xml:lang="fr">{"id": "a0cdfbe9-f742-4e16-85c9-2052ced01bcf", "value": "D\u00e9placement de population"}</skos:scopeNote>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <dcterms:identifier xml:lang="en">{"id": "959ecbca-f22c-404e-b86e-d8e15403b7af", "value": "http://localhost:8000/d5b1b3ac-70a1-4819-b3c6-d047095f55a3"}</dcterms:identifier>
-        <skos:scopeNote xml:lang="en">{"id": "85857d34-5d45-4279-9c18-dbb02ea0a5fa", "value": "{\"id\": \"31406538-b77b-4ba6-9417-1d80c50e8afe\", \"value\": \"Displacement: \"when people are forced to leave the place where they normally live\"\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "85857d34-5d45-4279-9c18-dbb02ea0a5fa", "value": "Displacement: \"when people are forced to leave the place where they normally live\""}</skos:scopeNote>
       </skos:Concept>
     </skos:narrower>
     <skos:narrower>
@@ -1414,7 +1405,7 @@
     </skos:narrower>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/9ba32596-39d2-463e-8499-69d5f0140dec">
-        <skos:scopeNote xml:lang="en">{"id": "19503105-1a89-490b-a7de-b72c1ed489c3", "value": "{\"id\": \"1a0166e6-adb0-4c41-9f1d-a5dfeefd17de\", \"value\": \"The process whereby materials are altered\n through time. This can occur at various speeds, depending\n on the composition of the objects, the environment in which\n they are buried, and changes in the environment.\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "19503105-1a89-490b-a7de-b72c1ed489c3", "value": "The process whereby materials are altered\n through time. This can occur at various speeds, depending\n on the composition of the objects, the environment in which\n they are buried, and changes in the environment."}</skos:scopeNote>
         <skos:prefLabel xml:lang="en">{"id": "0a3a4d8a-c5e6-48af-9566-39f2480a4052", "value": "Weathering"}</skos:prefLabel>
         <dcterms:identifier xml:lang="en">{"id": "eb823dfa-92bf-4fe2-91af-47700b875981", "value": "http://localhost:8000/9ba32596-39d2-463e-8499-69d5f0140dec"}</dcterms:identifier>
         <skos:prefLabel xml:lang="ar">{"id": "b8c20552-f208-4aa9-be42-a07f839bc55a", "value": "\u0627\u0644\u062a\u062c\u0648\u064a\u0629"}</skos:prefLabel>
@@ -1440,7 +1431,7 @@
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/bc82b445-2be0-4c03-b95e-bd8e4bebd51f">
         <skos:prefLabel xml:lang="ar">{"id": "7cabc255-e919-497a-b85c-e2004f7467e3", "value": "\u0627\u0644\u0623\u0646\u0641\u0627\u0642"}</skos:prefLabel>
-        <skos:prefLabel xml:lang="en">{"id": "ca03b5ea-17d2-42b6-b8a1-6169ba186b17", "value": "Tunelling"}</skos:prefLabel>
+        <skos:prefLabel xml:lang="en">{"id": "ca03b5ea-17d2-42b6-b8a1-6169ba186b17", "value": "Tunnelling"}</skos:prefLabel>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <dcterms:identifier xml:lang="en">{"id": "61ab8acd-205b-422a-9e62-f210c28d2e16", "value": "http://localhost:8000/bc82b445-2be0-4c03-b95e-bd8e4bebd51f"}</dcterms:identifier>
       </skos:Concept>
@@ -1449,7 +1440,6 @@
       <skos:Concept rdf:about="http://localhost:8000/af25c92c-e9e7-4cca-a137-b25efb3fca08">
         <skos:prefLabel xml:lang="en">{"id": "39a75ee0-9e3f-4d10-aec4-3aa700bd3a33", "value": "Irrigation"}</skos:prefLabel>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
-        <skos:scopeNote xml:lang="en">{"id": "5ecc309a-89fd-4354-8f97-da0a7f5598a2", "value": "{\"id\": \"f1a60355-5e63-4f65-87cc-7c5164cee89a\", \"value\": \"Inundation is the amount of water that occurs above normally dry ground as a result of flooding. Along the coast, there are a few common sources of inundation including abnormally high tides, storm surge, persistent onshore winds and waves. In rivers and tidal estuaries, runoff from excessive rainfall can provide another source of inundation. The combination of all of these potential factors makes up the total water level.\n \n Inundation is most commonly referenced to the average daily highest tide, or Mean Higher High Water (MHHW) tidal datum. Inundation typically begins when water levels reach above this level. In most locations across the U.S., a relationship exists between tidal datums and the land elevation.\"}"}</skos:scopeNote>
         <dcterms:identifier xml:lang="en">{"id": "59efcdef-6f1f-4d3d-8928-8ad7799abd71", "value": "http://localhost:8000/af25c92c-e9e7-4cca-a137-b25efb3fca08"}</dcterms:identifier>
         <skos:prefLabel xml:lang="ar">{"id": "9ca29015-6ae4-48c6-b1e6-bfd0d4d95301", "value": "\u0627\u0644\u0631\u064a"}</skos:prefLabel>
       </skos:Concept>
@@ -1500,6 +1490,8 @@
       <skos:Concept rdf:about="http://localhost:8000/3db33d82-8385-4263-8891-d54e9d6dc2d8">
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <skos:prefLabel xml:lang="en">{"id": "7829f53f-b01e-40b9-af53-96352d598392", "value": "Lack of planning"}</skos:prefLabel>
+        <skos:prefLabel xml:lang="ar">{"id": "3b40362a-e9cc-433f-b421-eb9bc1c4d345", "value": "\u0646\u0642\u0635 \u0627\u0644\u062a\u062e\u0637\u064a\u0637"}</skos:prefLabel>
+        <skos:scopeNote xml:lang="en">{"id": "e6f89fe2-80f7-4213-8468-dd83d6bb4172", "value": "If cultural property protection is not identified as an issue either before an armed conflict, or when prioritising activity following an environmental disaster, no resources will be allocated to it. No preparations will be made for its protection (such as practicing emergency evacuation in museums), and no military unit will be allocated any responsibility for it. This may well lead to a situation where cultural property is ignored, damaged, destroyed, and/or looted."}</skos:scopeNote>
         <dcterms:identifier xml:lang="en">{"id": "a9f34b6f-d342-4fc6-a35a-49816a95af57", "value": "http://localhost:8000/3db33d82-8385-4263-8891-d54e9d6dc2d8"}</dcterms:identifier>
       </skos:Concept>
     </skos:narrower>
@@ -1566,7 +1558,7 @@
         <skos:scopeNote xml:lang="fr">{"id": "84e46c4e-990c-483d-ad3d-448913f38d11", "value": "Griffiti"}</skos:scopeNote>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <skos:prefLabel xml:lang="ar">{"id": "3b242aeb-b029-4c62-b6b5-bb413c6f3161", "value": "\u0627\u0644\u0643\u062a\u0627\u0628\u0629 \u0639\u0644\u064a \u0627\u0644\u062c\u062f\u0631\u0627\u0646"}</skos:prefLabel>
-        <skos:scopeNote xml:lang="en">{"id": "e4a020a0-a415-4bd0-a89b-ce18cfc97dbf", "value": "{\"id\": \"4866f67b-03bd-4077-b659-fe8410da691f\", \"value\": \"Writing placed on walls or other objects; any\n figures or inscriptions scratched into a surface, often indicating the maker or owner. It is any casual writing, rude drawing, or\n marking on the walls of buildings, as distinguished from a\n deliberate writing known as an inscription. Graffiti is found in\n great abundance, as on the monuments of ancient Egypt. Graffiti\n are important to the paleographer as illustrating the forms\n and corruptions of the various alphabets used by the people,\n and may guide the archaeologist to the date of the building.\n Graffiti is important to the linguist because the language of\n graffiti is closer to the spoken language of the period and place\n than usual written language. Graffiti is also invaluable to the\n historian for the light thrown on everyday life of the period and\n on intimate details of customs and institutions.\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "e4a020a0-a415-4bd0-a89b-ce18cfc97dbf", "value": "Writing placed on walls or other objects; any\n figures or inscriptions scratched into a surface, often indicating the maker or owner. It is any casual writing, rude drawing, or\n marking on the walls of buildings, as distinguished from a\n deliberate writing known as an inscription. Graffiti is found in\n great abundance, as on the monuments of ancient Egypt. Graffiti\n are important to the paleographer as illustrating the forms\n and corruptions of the various alphabets used by the people,\n and may guide the archaeologist to the date of the building.\n Graffiti is important to the linguist because the language of\n graffiti is closer to the spoken language of the period and place\n than usual written language. Graffiti is also invaluable to the\n historian for the light thrown on everyday life of the period and\n on intimate details of customs and institutions."}</skos:scopeNote>
       </skos:Concept>
     </skos:narrower>
     <skos:narrower>
@@ -1598,7 +1590,7 @@
         <skos:prefLabel xml:lang="ar">{"id": "c67c5c5a-4f23-4073-906b-a494937d818b", "value": "\u062a\u062d\u0631\u064a\u0643 \u0627\u0644\u0623\u0631\u0636"}</skos:prefLabel>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <dcterms:identifier xml:lang="en">{"id": "8174f64f-0cef-4516-bdd7-fb4b79159b75", "value": "http://localhost:8000/233ab442-a254-4992-9268-ad9f911a611f"}</dcterms:identifier>
-        <skos:prefLabel xml:lang="en">{"id": "3c3bed67-78f6-430f-b8c4-e12505f7a8c8", "value": "Earth dispalacment"}</skos:prefLabel>
+        <skos:prefLabel xml:lang="en">{"id": "3c3bed67-78f6-430f-b8c4-e12505f7a8c8", "value": "Earth displacement"}</skos:prefLabel>
       </skos:Concept>
     </skos:narrower>
     <skos:narrower>
@@ -1613,7 +1605,7 @@
     </skos:narrower>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/31b87022-46a7-4973-a51c-0e3ec6e39b7a">
-        <skos:prefLabel xml:lang="en">{"id": "a68e0557-00b7-4d47-8dfa-cf58bc0fcda5", "value": "Susistence fishing"}</skos:prefLabel>
+        <skos:prefLabel xml:lang="en">{"id": "a68e0557-00b7-4d47-8dfa-cf58bc0fcda5", "value": "Subsistence fishing"}</skos:prefLabel>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <dcterms:identifier xml:lang="en">{"id": "243f542b-664d-4b92-87cd-9e43eb234474", "value": "http://localhost:8000/31b87022-46a7-4973-a51c-0e3ec6e39b7a"}</dcterms:identifier>
       </skos:Concept>
@@ -43298,5 +43290,24 @@
     <skos:prefLabel xml:lang="en">{"id": "52746ce0-4f73-4c90-abc3-bd32b388fd33", "value": "Kite photography"}</skos:prefLabel>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
     <dcterms:identifier xml:lang="en">{"id": "8bf5dd41-ce39-4297-abd3-42c11fbdfa50", "value": "http://localhost:8000/89e1c699-1d3a-436c-99fa-fb2b7d62a898"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/7d1feae6-e4bd-4495-81ea-973673c7f07a">
+    <skos:prefLabel xml:lang="en">{"id": "77fd6ca4-f37d-45cd-9a77-4f1594eadc7e", "value": "Not visible"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="ar">{"id": "c778098e-bdff-4264-89dc-c3ea5acbcd22", "value": "\u063a\u064a\u0631 \u0645\u0631\u0626\u064a"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+    <dcterms:identifier xml:lang="en">{"id": "88f25c51-df2c-43a3-8b46-5c9caba29b5a", "value": "http://localhost:8000/7d1feae6-e4bd-4495-81ea-973673c7f07a"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/32ad4cc4-e423-49e4-a5b0-679170481d8a">
+    <skos:prefLabel xml:lang="en">{"id": "69cde7c9-dadc-4c9e-be88-0dc79aafdfa2", "value": "Other"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="ar">{"id": "658988b6-8785-4031-aa94-0d5c9be88193", "value": "\u063a\u064a\u0631\u0647\u0645"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+    <dcterms:identifier xml:lang="en">{"id": "32098d7d-7175-40e8-a570-4dc3e3a6b6f2", "value": "http://localhost:8000/32ad4cc4-e423-49e4-a5b0-679170481d8a"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/28207f40-8a38-492f-93fe-66bc2d000b66">
+    <skos:prefLabel xml:lang="en">{"id": "c8818439-1a88-47a1-ad3f-5a28d57648cf", "value": "Unknown"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="ar">{"id": "6e961f97-510d-4c29-af7d-c553f46ced6d", "value": "\u063a\u064a\u0631 \u0645\u0639\u0631\u0648\u0641"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "51de0441-ca1a-4cc8-b2c3-39cbbab2cc30", "value": "The actual value is not known or has not been recorded."}</skos:scopeNote>
+    <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+    <dcterms:identifier xml:lang="en">{"id": "8184e5c1-8ab9-4e88-a4d1-ce0473b048b0", "value": "http://localhost:8000/28207f40-8a38-492f-93fe-66bc2d000b66"}</dcterms:identifier>
   </skos:Concept>
 </rdf:RDF>

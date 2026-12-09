@@ -10638,9 +10638,6 @@
       <skos:Concept rdf:about="http://localhost:8000/3907d5b8-0e42-4ba0-b72e-ada4aa2469f2"/>
     </skos:member>
     <skos:member>
-      <skos:Concept rdf:about="http://localhost:8000/4112c95c-5c3d-4b5b-9e1c-4372d3b13a26"/>
-    </skos:member>
-    <skos:member>
       <skos:Concept rdf:about="http://localhost:8000/9287b010-8a5b-4e17-88e2-53d54c7fc3c7"/>
     </skos:member>
     <skos:member>
@@ -11040,6 +11037,15 @@
       <skos:Concept rdf:about="http://localhost:8000/6a562c9e-edb5-4718-9d33-6ad27c9baa85"/>
     </skos:member>
     <skos:prefLabel xml:lang="en">{"id": "481303ae-4c37-4925-b553-d9d1282579d4", "value": "Disturbance cause"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/7d1feae6-e4bd-4495-81ea-973673c7f07a"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/32ad4cc4-e423-49e4-a5b0-679170481d8a"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/28207f40-8a38-492f-93fe-66bc2d000b66"/>
+    </skos:member>
     <skos:member>
       <skos:Concept rdf:about="http://localhost:8000/f712ca00-4927-4ae5-9f37-1114516e5c4c"/>
     </skos:member>
