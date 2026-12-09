@@ -28945,26 +28945,26 @@
   <skos:Concept rdf:about="http://localhost:8000/188cd756-8648-433c-a6b2-6771c2327de3">
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
     <dcterms:identifier xml:lang="en">{"id": "667689c9-5db7-4f95-8045-232b49f1ae1d", "value": "http://localhost:8000/188cd756-8648-433c-a6b2-6771c2327de3"}</dcterms:identifier>
-    <skos:scopeNote xml:lang="en">{"id": "ec0d800b-b5a6-432c-82a4-7eb72df6a370", "value": "Can be differentiated between winter and Summer precipitation. Parcipitation is greater or equal to 5, If 70% of summer precipitation areas the mean annual precipitation is 5 multiplied by the twice the mean annual temperature plus 28. If 70% of winter precipitation areas the mean annual precipitation is 5 multiplied by the twice the mean annual temperature."}</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">{"id": "ec0d800b-b5a6-432c-82a4-7eb72df6a370", "value": "Mean annual precipitation (mm) greater or equal to 5 \u00d7 the precipitation threshold (see Arid)."}</skos:scopeNote>
     <skos:prefLabel xml:lang="en">{"id": "ea2b2f1f-68df-4c49-8b78-b86be2826f86", "value": "Steppe"}</skos:prefLabel>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/f0027e39-f1be-46e4-98c1-0fac3d470768">
-        <skos:scopeNote xml:lang="fr">{"id": "0dfd6b56-11d7-4baf-900b-c4acbcf7dc53", "value": "Temp\u00e9rature annuelle moyenne sup\u00e9rieure ou \u00e9gale \u00e0 18"}</skos:scopeNote>
-        <skos:altLabel xml:lang="en">{"id": "20d07975-c70f-4e0d-b3d2-54f7c48fbc3e", "value": "Bsh"}</skos:altLabel>
+        <skos:scopeNote xml:lang="fr">{"id": "0dfd6b56-11d7-4baf-900b-c4acbcf7dc53", "value": "Temp\u00e9rature annuelle moyenne sup\u00e9rieure ou \u00e9gale \u00e0 18 \u00b0C."}</skos:scopeNote>
+        <skos:altLabel xml:lang="en">{"id": "20d07975-c70f-4e0d-b3d2-54f7c48fbc3e", "value": "BSh"}</skos:altLabel>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <dcterms:identifier xml:lang="en">{"id": "b88c9f17-699f-4a17-8c31-e3d0450fb145", "value": "http://localhost:8000/f0027e39-f1be-46e4-98c1-0fac3d470768"}</dcterms:identifier>
         <skos:prefLabel xml:lang="en">{"id": "c78d6da6-5088-4a1d-9cd4-853ebe4836a7", "value": "Steppe hot"}</skos:prefLabel>
-        <skos:scopeNote xml:lang="en">{"id": "8a809074-b6e8-46e2-9c2b-b16138b83361", "value": "Mean annual temprature greater or equal to 18"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "8a809074-b6e8-46e2-9c2b-b16138b83361", "value": "Mean annual temperature greater or equal to 18 \u00b0C."}</skos:scopeNote>
       </skos:Concept>
     </skos:narrower>
-    <skos:scopeNote xml:lang="fr">{"id": "dc6214f3-3b67-4562-b839-64764e78da69", "value": "On peut diff\u00e9rencier les pr\u00e9cipitations hivernales et estivales. Les pr\u00e9cipitations sont sup\u00e9rieures ou \u00e9gales \u00e0 5. Si 70 % des zones de pr\u00e9cipitations estivales, les pr\u00e9cipitations annuelles moyennes sont de 5 multipli\u00e9es par le double de la temp\u00e9rature annuelle moyenne plus 28. Si 70 % des zones de pr\u00e9cipitations hivernales, les pr\u00e9cipitations annuelles moyennes sont de 5 multipli\u00e9es par le double de la temp\u00e9rature annuelle moyenne."}</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">{"id": "dc6214f3-3b67-4562-b839-64764e78da69", "value": "Pr\u00e9cipitations annuelles moyennes (mm) sup\u00e9rieures ou \u00e9gales \u00e0 5 \u00d7 le seuil de pr\u00e9cipitations (voir Arid)."}</skos:scopeNote>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/7b525072-0c48-423b-a7cc-9c2f2a4b11a4">
         <skos:prefLabel xml:lang="en">{"id": "0b89a02f-d98e-4bfe-8bff-49263a8f0118", "value": "Steppe cold"}</skos:prefLabel>
-        <skos:scopeNote xml:lang="fr">{"id": "601cb047-233f-41d0-8956-baff37339215", "value": "Temp\u00e9rature moyenne annuelle inf\u00e9rieure \u00e0 18"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="fr">{"id": "601cb047-233f-41d0-8956-baff37339215", "value": "Temp\u00e9rature annuelle moyenne inf\u00e9rieure \u00e0 18 \u00b0C."}</skos:scopeNote>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
-        <skos:altLabel xml:lang="en">{"id": "567b49cb-6f55-4acb-b17a-3ba81ed5a47f", "value": "Bsk"}</skos:altLabel>
-        <skos:scopeNote xml:lang="en">{"id": "1162e6b8-2fb0-4470-ab4c-5b0eefc8d856", "value": "Mean annual temprature less than 18"}</skos:scopeNote>
+        <skos:altLabel xml:lang="en">{"id": "567b49cb-6f55-4acb-b17a-3ba81ed5a47f", "value": "BSk"}</skos:altLabel>
+        <skos:scopeNote xml:lang="en">{"id": "1162e6b8-2fb0-4470-ab4c-5b0eefc8d856", "value": "Mean annual temperature less than 18 \u00b0C."}</skos:scopeNote>
         <dcterms:identifier xml:lang="en">{"id": "2c46a8a6-1a27-4b12-b03d-b47d13072536", "value": "http://localhost:8000/7b525072-0c48-423b-a7cc-9c2f2a4b11a4"}</dcterms:identifier>
       </skos:Concept>
     </skos:narrower>
@@ -29802,7 +29802,7 @@
         <skos:altLabel xml:lang="en">{"id": "75adece3-bae0-40fa-8ab0-3ee5597fdaf2", "value": "Csb"}</skos:altLabel>
       </skos:Concept>
     </skos:narrower>
-    <skos:scopeNote xml:lang="fr">{"id": "08ecbc71-8e53-4e48-9c25-e643e4ffc3a5", "value": "Pr\u00e9cipitations du mois le plus sec de l'\u00e9t\u00e9 sup\u00e9rieures \u00e0 40 et sup\u00e9rieures aux pr\u00e9cipitations du mois le plus humide de l'hiver divis\u00e9es par 3."}</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">{"id": "08ecbc71-8e53-4e48-9c25-e643e4ffc3a5", "value": "Pr\u00e9cipitations du mois le plus sec de l'\u00e9t\u00e9 inf\u00e9rieures \u00e0 40 mm et inf\u00e9rieures aux pr\u00e9cipitations du mois le plus humide de l'hiver divis\u00e9es par 3."}</skos:scopeNote>
     <dcterms:identifier xml:lang="en">{"id": "6054b4b7-2134-427e-a3ad-008d82b070db", "value": "http://localhost:8000/8d8b0a75-1054-40a8-afbe-ef9a6f249b74"}</dcterms:identifier>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/69c32df8-41e0-4726-9755-ae9e3f588d8f">
@@ -29812,7 +29812,7 @@
         <skos:altLabel xml:lang="en">{"id": "c39e082f-4ac2-40c0-aa85-e537c114f4ed", "value": "Csa"}</skos:altLabel>
       </skos:Concept>
     </skos:narrower>
-    <skos:scopeNote xml:lang="en">{"id": "3fdd48fd-5487-4f4c-8458-d4a653841300", "value": "Precipitation of the driest month in summer greater than 40 and greater than the precipitation of the wettest month in winter divided by 3."}</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">{"id": "3fdd48fd-5487-4f4c-8458-d4a653841300", "value": "Precipitation of the driest month in summer less than 40 mm and less than the precipitation of the wettest month in winter divided by 3."}</skos:scopeNote>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/ca7f3bfe-7c68-429d-bf5e-ac8eda07abe2">
         <dcterms:identifier xml:lang="en">{"id": "a8d7cc2e-c84c-436f-afcf-45e45020ba03", "value": "http://localhost:8000/ca7f3bfe-7c68-429d-bf5e-ac8eda07abe2"}</dcterms:identifier>
@@ -30193,10 +30193,10 @@
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/e2446360-5296-40d0-8b9c-95b119eee4b1">
     <dcterms:identifier xml:lang="en">{"id": "7ab5f9f2-5168-4e90-83ee-88d4cf087edd", "value": "http://localhost:8000/e2446360-5296-40d0-8b9c-95b119eee4b1"}</dcterms:identifier>
-    <skos:scopeNote xml:lang="fr">{"id": "5528f73b-3637-4bd8-9144-4f560e949b73", "value": "Pr\u00e9cipitations du mois le plus sec inf\u00e9rieures \u00e0 60 mais \u00e9gales ou sup\u00e9rieures \u00e0 100 - (participation annuelle moyenne/25)"}</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">{"id": "5528f73b-3637-4bd8-9144-4f560e949b73", "value": "Pr\u00e9cipitations du mois le plus sec inf\u00e9rieures \u00e0 60 mm mais \u00e9gales ou sup\u00e9rieures \u00e0 100 \u2013 (pr\u00e9cipitations annuelles moyennes/25) mm."}</skos:scopeNote>
     <skos:prefLabel xml:lang="en">{"id": "027c733f-a9ff-4982-862b-a1f18fb68544", "value": "Monsoon"}</skos:prefLabel>
     <skos:altLabel xml:lang="en">{"id": "b7e7e1f9-fe60-4d72-af68-66dbb0ae6864", "value": "Am"}</skos:altLabel>
-    <skos:scopeNote xml:lang="en">{"id": "d8e4be94-dd85-45fe-ae79-148cc9772245", "value": "Precipitation in driest month less than 60 but equal to or greater than 100 \u2013 (mean annual participation/25)"}</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">{"id": "d8e4be94-dd85-45fe-ae79-148cc9772245", "value": "Precipitation in driest month less than 60 mm but equal to or greater than 100 \u2013 (mean annual precipitation/25) mm."}</skos:scopeNote>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/4aafd63f-2b77-42b8-a3f3-332dd40a0296">
@@ -30246,9 +30246,9 @@
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/dba23792-a788-4e3f-b3ea-27531859da3a">
         <skos:altLabel xml:lang="en">{"id": "7de25b41-c382-4449-a82f-5358beb0f8b7", "value": "Af"}</skos:altLabel>
-        <skos:scopeNote xml:lang="en">{"id": "f4982544-a261-4c4a-9263-a4c185baca75", "value": "Precipitation in driest month at least 60"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "f4982544-a261-4c4a-9263-a4c185baca75", "value": "Precipitation in driest month at least 60 mm."}</skos:scopeNote>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
-        <skos:scopeNote xml:lang="fr">{"id": "0ff17208-d93f-4b99-b7da-0a0d88a5ac86", "value": "Pr\u00e9cipitations au cours du mois le plus sec au moins 60"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="fr">{"id": "0ff17208-d93f-4b99-b7da-0a0d88a5ac86", "value": "Pr\u00e9cipitations au cours du mois le plus sec d'au moins 60 mm."}</skos:scopeNote>
         <dcterms:identifier xml:lang="en">{"id": "1658b759-daae-43d2-8645-02c0e5342c77", "value": "http://localhost:8000/dba23792-a788-4e3f-b3ea-27531859da3a"}</dcterms:identifier>
         <skos:prefLabel xml:lang="en">{"id": "663baf26-fc80-4f71-8bc4-440d5d669c08", "value": "Rainforest"}</skos:prefLabel>
       </skos:Concept>
@@ -30259,14 +30259,14 @@
         <dcterms:identifier xml:lang="en">{"id": "fb224fdd-89b7-44cc-b227-bff1b6ff95cd", "value": "http://localhost:8000/238890f5-ec58-48e0-af6e-bc4250f06c09"}</dcterms:identifier>
         <skos:altLabel xml:lang="en">{"id": "7b268726-753e-4fbb-810b-66e6c92be597", "value": "Aw"}</skos:altLabel>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
-        <skos:scopeNote xml:lang="fr">{"id": "56c90925-6234-4d7c-9a5f-71f16e61c449", "value": "Pr\u00e9cipitations du mois le plus sec inf\u00e9rieures \u00e0 60 et inf\u00e9rieures \u00e0 100 - (participation annuelle/25)"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="fr">{"id": "56c90925-6234-4d7c-9a5f-71f16e61c449", "value": "Pr\u00e9cipitations du mois le plus sec inf\u00e9rieures \u00e0 60 mm et inf\u00e9rieures \u00e0 100 \u2013 (pr\u00e9cipitations annuelles moyennes/25) mm."}</skos:scopeNote>
         <skos:prefLabel xml:lang="en">{"id": "21e01afe-f7c8-4ac1-ac82-924ea84022f5", "value": "Savannah"}</skos:prefLabel>
-        <skos:scopeNote xml:lang="en">{"id": "0688822f-30f8-465d-a753-63fb871b4765", "value": "Precipitation in driest month less than 60 and less than 100 \u2013 (annual participation/25)"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "0688822f-30f8-465d-a753-63fb871b4765", "value": "Precipitation in driest month less than 60 mm and less than 100 \u2013 (mean annual precipitation/25) mm."}</skos:scopeNote>
       </skos:Concept>
     </skos:narrower>
-    <skos:scopeNote xml:lang="en">{"id": "8c3b4977-3d50-46a8-9148-1291e47ee8da", "value": "Temperature of coolest month greater or equal to 18"}</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">{"id": "8c3b4977-3d50-46a8-9148-1291e47ee8da", "value": "Temperature of coolest month greater or equal to 18 \u00b0C."}</skos:scopeNote>
     <dcterms:identifier xml:lang="en">{"id": "c3666ae2-21fa-4aa3-bcce-fd208a400718", "value": "http://localhost:8000/089f04f0-a8b2-4379-a9a2-9b9a71efbbff"}</dcterms:identifier>
-    <skos:scopeNote xml:lang="fr">{"id": "6411a321-069c-48ed-a655-446a7894b19e", "value": "Temp\u00e9rature du mois le plus froid sup\u00e9rieure ou \u00e9gale \u00e0 18"}</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">{"id": "6411a321-069c-48ed-a655-446a7894b19e", "value": "Temp\u00e9rature du mois le plus froid sup\u00e9rieure ou \u00e9gale \u00e0 18 \u00b0C."}</skos:scopeNote>
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/86a11c75-5066-44a2-809f-d02fc2f53346">
     <skos:prefLabel xml:lang="en">{"id": "78f41d9d-937f-49d1-8924-757e01ed782d", "value": "Oldowan (Gambia)"}</skos:prefLabel>
@@ -32088,8 +32088,8 @@
   <skos:Concept rdf:about="http://localhost:8000/dc9a3ccc-318f-458c-9c6e-953b022bcd92">
     <skos:prefLabel xml:lang="en">{"id": "07186eb8-1883-4d8f-8e73-e1d36b0f0b28", "value": "Cold without dry season warm summer"}</skos:prefLabel>
     <skos:altLabel xml:lang="en">{"id": "e2a68f45-626e-40a6-b64a-4fcf6343b86a", "value": "Dfb"}</skos:altLabel>
-    <skos:scopeNote xml:lang="fr">{"id": "fff2eb9e-e24a-4147-a97a-c71e92e2aea1", "value": "Pas d'\u00e9t\u00e9 chaud et le nombre de mois o\u00f9 la temp\u00e9rature est sup\u00e9rieure \u00e0 10 est inf\u00e9rieur ou \u00e9gal \u00e0 4."}</skos:scopeNote>
-    <skos:scopeNote xml:lang="en">{"id": "c19a1fa0-1aa3-461a-afdd-690866df55f0", "value": "Not a hot summer and the number of months where the temperature is above 10 is less or equal to 4."}</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">{"id": "fff2eb9e-e24a-4147-a97a-c71e92e2aea1", "value": "Pas d'\u00e9t\u00e9 chaud et le nombre de mois o\u00f9 la temp\u00e9rature est sup\u00e9rieure \u00e0 10 \u00b0C est sup\u00e9rieur ou \u00e9gal \u00e0 4."}</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">{"id": "c19a1fa0-1aa3-461a-afdd-690866df55f0", "value": "Not a hot summer and the number of months where the temperature is above 10 \u00b0C is greater or equal to 4."}</skos:scopeNote>
     <dcterms:identifier xml:lang="en">{"id": "034145f3-47d2-44ef-aad7-ab534f756ace", "value": "http://localhost:8000/dc9a3ccc-318f-458c-9c6e-953b022bcd92"}</dcterms:identifier>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
   </skos:Concept>
@@ -32103,7 +32103,7 @@
       </skos:Concept>
     </skos:narrower>
     <skos:scopeNote xml:lang="en">{"id": "c11b6d07-23b5-4c1e-86b0-8af7838136d3", "value": "Precipitation of the driest month in winter less than precipitation of the wettest month in summer divided by 10."}</skos:scopeNote>
-    <skos:scopeNote xml:lang="fr">{"id": "4bf93783-a145-4714-8640-8cad13710841", "value": "Pr\u00e9cipitations du mois le plus sec de l'hiver moins les pr\u00e9cipitations du mois le plus humide de l'\u00e9t\u00e9 divis\u00e9es par 10."}</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">{"id": "4bf93783-a145-4714-8640-8cad13710841", "value": "Pr\u00e9cipitations du mois le plus sec de l'hiver inf\u00e9rieures aux pr\u00e9cipitations du mois le plus humide de l'\u00e9t\u00e9 divis\u00e9es par 10."}</skos:scopeNote>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/a9a27718-d631-4766-b6f7-b9e167002236">
         <skos:altLabel xml:lang="en">{"id": "b247a8a2-ef04-4eb0-9b38-fbe0aa3ea47d", "value": "Cwc"}</skos:altLabel>
@@ -32126,22 +32126,22 @@
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/bad7a88f-d043-46e5-b07e-6fabb991f942">
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
-    <skos:scopeNote xml:lang="fr">{"id": "51fd4e02-a075-4490-a53a-dfb1b2f96ba9", "value": "On peut diff\u00e9rencier les pr\u00e9cipitations hivernales et estivales. Si 70 % des zones de pr\u00e9cipitations estivales, les pr\u00e9cipitations annuelles moyennes sont 10 multipli\u00e9es par le double de la temp\u00e9rature annuelle moyenne, plus 28. Si 70 % des zones de pr\u00e9cipitations hivernales, les pr\u00e9cipitations annuelles moyennes sont multipli\u00e9es par 10 et par le double de la temp\u00e9rature annuelle moyenne."}</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">{"id": "51fd4e02-a075-4490-a53a-dfb1b2f96ba9", "value": "Pr\u00e9cipitations annuelles moyennes (mm) inf\u00e9rieures \u00e0 10 \u00d7 le seuil de pr\u00e9cipitations (2 \u00d7 la temp\u00e9rature annuelle moyenne en \u00b0C si au moins 70 % des pr\u00e9cipitations annuelles tombent en hiver ; 2 \u00d7 la temp\u00e9rature annuelle moyenne + 28 si au moins 70 % tombent en \u00e9t\u00e9 ; 2 \u00d7 la temp\u00e9rature annuelle moyenne + 14 sinon)."}</skos:scopeNote>
     <skos:narrower rdf:resource="http://localhost:8000/188cd756-8648-433c-a6b2-6771c2327de3"/>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/3d1fee42-5d60-4320-ae48-acfe5153bff8">
         <dcterms:identifier xml:lang="en">{"id": "39743945-2187-4346-9e13-739016e9b4aa", "value": "http://localhost:8000/3d1fee42-5d60-4320-ae48-acfe5153bff8"}</dcterms:identifier>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
-        <skos:scopeNote xml:lang="fr">{"id": "35c3de76-54a9-43c0-9bc0-3e6136eab3a9", "value": "On peut diff\u00e9rencier les pr\u00e9cipitations hivernales et estivales. Les pr\u00e9cipitations sont inf\u00e9rieures \u00e0 5, si 70 % des zones de pr\u00e9cipitations estivales ont des pr\u00e9cipitations annuelles moyennes de 5 multipli\u00e9es par le double de la temp\u00e9rature annuelle moyenne plus 28. Si 70 % des zones de pr\u00e9cipitations hivernales, les pr\u00e9cipitations annuelles moyennes sont de 5 multipli\u00e9es par le double de la temp\u00e9rature annuelle moyenne."}</skos:scopeNote>
+        <skos:scopeNote xml:lang="fr">{"id": "35c3de76-54a9-43c0-9bc0-3e6136eab3a9", "value": "Pr\u00e9cipitations annuelles moyennes (mm) inf\u00e9rieures \u00e0 5 \u00d7 le seuil de pr\u00e9cipitations (voir Arid)."}</skos:scopeNote>
         <skos:narrower rdf:resource="http://localhost:8000/5efc9645-20b8-47e7-811d-36ce83368571"/>
-        <skos:scopeNote xml:lang="en">{"id": "3b42dc88-aac8-4a85-a072-1cf818f350c3", "value": "Can be differentiated between winter and Summer precipitation. Parcipitation is less than 5, If 70% of summer precipitation areas the mean annual precipitation is 5 multiplied by the twice the mean annual temperature plus 28. If 70% of winter precipitation areas the mean annual precipitation is 5 multiplied by the twice the mean annual temperature."}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "3b42dc88-aac8-4a85-a072-1cf818f350c3", "value": "Mean annual precipitation (mm) less than 5 \u00d7 the precipitation threshold (see Arid)."}</skos:scopeNote>
         <skos:narrower rdf:resource="http://localhost:8000/373089b0-3091-45d1-9330-e1d24cb30d86"/>
         <skos:prefLabel xml:lang="en">{"id": "c34035ee-4160-457a-8141-819ba6c4ae16", "value": "Desert"}</skos:prefLabel>
       </skos:Concept>
     </skos:narrower>
     <skos:prefLabel xml:lang="en">{"id": "23dac8ec-275b-4f50-9809-42b26f669f6c", "value": "Arid"}</skos:prefLabel>
     <dcterms:identifier xml:lang="en">{"id": "aef47a80-9d2b-4d80-9888-a967d432b036", "value": "http://localhost:8000/bad7a88f-d043-46e5-b07e-6fabb991f942"}</dcterms:identifier>
-    <skos:scopeNote xml:lang="en">{"id": "ee0514a1-e040-4e35-adf7-cfcddd3bddcb", "value": "Can be differentiated between winter and Summer precipitation. If 70% of summer precipitation areas the mean annual precipitation is 10 multiplied by the twice the mean annual temperature plus 28. If 70% of winter precipitation areas the mean annual precipitation is 10 multiplied by the twice the mean annual temperature."}</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">{"id": "ee0514a1-e040-4e35-adf7-cfcddd3bddcb", "value": "Mean annual precipitation (mm) less than 10 \u00d7 the precipitation threshold (2 \u00d7 mean annual temperature in \u00b0C if at least 70% of the annual precipitation falls in winter; 2 \u00d7 mean annual temperature + 28 if at least 70% falls in summer; 2 \u00d7 mean annual temperature + 14 otherwise)."}</skos:scopeNote>
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/617e2fe9-0093-4e30-bd04-37db172081ba">
     <skos:altLabel xml:lang="en">{"id": "96559ea5-d69d-4eea-8142-d0c051de0252", "value": "Late Third Millennium BCE"}</skos:altLabel>
@@ -34114,8 +34114,8 @@
     <skos:prefLabel xml:lang="en">{"id": "f21b8a5e-62b2-441c-91b5-97275b204c75", "value": "Temperate without dry season warm summer"}</skos:prefLabel>
     <skos:altLabel xml:lang="en">{"id": "51abd9f3-d783-488f-8a66-dad06774ae35", "value": "Cfb"}</skos:altLabel>
     <dcterms:identifier xml:lang="en">{"id": "87b657d8-5d3d-4843-ba27-3626e2edebe4", "value": "http://localhost:8000/45bb95bf-ae45-4adc-b684-2c28af0d89f9"}</dcterms:identifier>
-    <skos:scopeNote xml:lang="fr">{"id": "54b7b494-6e6c-4e8f-8ea1-d9ec40a395b6", "value": "L'\u00e9t\u00e9 n'est pas chaud et le nombre de mois o\u00f9 la temp\u00e9rature est sup\u00e9rieure \u00e0 10 est sup\u00e9rieur ou \u00e9gal \u00e0 4."}</skos:scopeNote>
-    <skos:scopeNote xml:lang="en">{"id": "da94c9e6-8784-477f-92b5-9f1a02fd041d", "value": "Not a hot summer and the number of months where the temperature is above 10 is greater or equal to 4."}</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">{"id": "54b7b494-6e6c-4e8f-8ea1-d9ec40a395b6", "value": "L'\u00e9t\u00e9 n'est pas chaud et le nombre de mois o\u00f9 la temp\u00e9rature est sup\u00e9rieure \u00e0 10 \u00b0C est sup\u00e9rieur ou \u00e9gal \u00e0 4."}</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">{"id": "da94c9e6-8784-477f-92b5-9f1a02fd041d", "value": "Not a hot summer and the number of months where the temperature is above 10 \u00b0C is greater or equal to 4."}</skos:scopeNote>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/72528565-6e54-4f04-9e34-cb0004446cb0">
@@ -34607,9 +34607,9 @@
       </skos:Concept>
     </skos:narrower>
     <skos:narrower rdf:resource="http://localhost:8000/8d8b0a75-1054-40a8-afbe-ef9a6f249b74"/>
-    <skos:scopeNote xml:lang="fr">{"id": "8721157e-a28a-44c1-bfb5-6b9c5b57b765", "value": "La temp\u00e9rature du mois le plus chaud est sup\u00e9rieure \u00e0 10 et la temp\u00e9rature du mois le plus froid est comprise entre 0 et 18."}</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">{"id": "8721157e-a28a-44c1-bfb5-6b9c5b57b765", "value": "La temp\u00e9rature du mois le plus chaud est sup\u00e9rieure \u00e0 10 \u00b0C et la temp\u00e9rature du mois le plus froid est comprise entre 0 et 18 \u00b0C."}</skos:scopeNote>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
-    <skos:scopeNote xml:lang="en">{"id": "017c2d34-90e8-4d10-9f20-fae2bb57d8b7", "value": "Temprature of the hottest month creater than 10 and the temprature of the coldest month is between 0 and 18"}</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">{"id": "017c2d34-90e8-4d10-9f20-fae2bb57d8b7", "value": "Temperature of the hottest month greater than 10 \u00b0C and the temperature of the coldest month between 0 and 18 \u00b0C."}</skos:scopeNote>
     <skos:narrower rdf:resource="http://localhost:8000/0d53a2ea-7428-479b-bb5e-cbede70df090"/>
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/6034fdae-07c5-4a55-8b40-db3a07ef40ba">
@@ -34713,7 +34713,7 @@
   <skos:Concept rdf:about="http://localhost:8000/373089b0-3091-45d1-9330-e1d24cb30d86">
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
     <skos:prefLabel xml:lang="en">{"id": "a85e53b0-df88-41c1-a00e-967660dcd34d", "value": "Desert cold"}</skos:prefLabel>
-    <skos:altLabel xml:lang="en">{"id": "1443239a-0226-4302-9be6-3a5d56ccedae", "value": "Bwk"}</skos:altLabel>
+    <skos:altLabel xml:lang="en">{"id": "1443239a-0226-4302-9be6-3a5d56ccedae", "value": "BWk"}</skos:altLabel>
     <dcterms:identifier xml:lang="en">{"id": "232970b7-d03d-44fa-b6c9-27953711c0e1", "value": "http://localhost:8000/373089b0-3091-45d1-9330-e1d24cb30d86"}</dcterms:identifier>
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/a026c038-feab-4f34-b855-6dea1b540bf3">
@@ -34909,8 +34909,8 @@
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/c9433fe4-7093-4ce4-97a0-9fa1c5602714">
         <skos:altLabel xml:lang="en">{"id": "3bdc1c08-208a-4727-886e-662c5af72f5d", "value": "Dfc"}</skos:altLabel>
-        <skos:scopeNote xml:lang="en">{"id": "cb6f2353-549f-4ca5-b437-a9e6d3a69c75", "value": "Not a hot or warm summer"}</skos:scopeNote>
-        <skos:scopeNote xml:lang="fr">{"id": "aa1f7dba-8123-4257-bdb7-34e36bb9811a", "value": "Pas d'\u00e9t\u00e9 chaud ou ti\u00e8de"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "cb6f2353-549f-4ca5-b437-a9e6d3a69c75", "value": "Not a hot or warm summer and the number of months where the temperature is above 10 \u00b0C is greater or equal to 1 and less than 4."}</skos:scopeNote>
+        <skos:scopeNote xml:lang="fr">{"id": "aa1f7dba-8123-4257-bdb7-34e36bb9811a", "value": "Pas d'\u00e9t\u00e9 chaud ou ti\u00e8de et le nombre de mois o\u00f9 la temp\u00e9rature est sup\u00e9rieure \u00e0 10 \u00b0C est sup\u00e9rieur ou \u00e9gal \u00e0 1 et inf\u00e9rieur \u00e0 4."}</skos:scopeNote>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <dcterms:identifier xml:lang="en">{"id": "5eb097ad-1a4e-4d8f-89f9-5feb487fb825", "value": "http://localhost:8000/c9433fe4-7093-4ce4-97a0-9fa1c5602714"}</dcterms:identifier>
         <skos:prefLabel xml:lang="en">{"id": "99a4fe14-8d25-47df-9330-01f8a98ac02a", "value": "Cold without dry season cold summer"}</skos:prefLabel>
@@ -34920,9 +34920,9 @@
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/ac0804e6-5b54-45e0-b9f6-1e5ea4054b9d">
-        <skos:scopeNote xml:lang="en">{"id": "1be262a8-7c5a-406a-ad00-b26a163f61ab", "value": "Temperature of the hottest month less or equal to 22"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "1be262a8-7c5a-406a-ad00-b26a163f61ab", "value": "Temperature of the hottest month greater or equal to 22 \u00b0C."}</skos:scopeNote>
         <dcterms:identifier xml:lang="en">{"id": "29f9a38f-8f0f-43da-91e3-028d94ec78b0", "value": "http://localhost:8000/ac0804e6-5b54-45e0-b9f6-1e5ea4054b9d"}</dcterms:identifier>
-        <skos:scopeNote xml:lang="fr">{"id": "36515e5c-0e3b-497f-9b85-19245db51895", "value": "Temp\u00e9rature du mois le plus chaud inf\u00e9rieure ou \u00e9gale \u00e0 22"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="fr">{"id": "36515e5c-0e3b-497f-9b85-19245db51895", "value": "Temp\u00e9rature du mois le plus chaud sup\u00e9rieure ou \u00e9gale \u00e0 22 \u00b0C."}</skos:scopeNote>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <skos:altLabel xml:lang="en">{"id": "f39e7fcf-05cc-4d23-90eb-1c185c821b8c", "value": "Dfa"}</skos:altLabel>
         <skos:prefLabel xml:lang="en">{"id": "9b9ffd8e-1a4c-42ec-ae78-0cc518819955", "value": "Cold without dry season hot summer"}</skos:prefLabel>
@@ -34931,8 +34931,8 @@
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/eb33f2d4-a924-456f-975b-c6228544286a">
         <dcterms:identifier xml:lang="en">{"id": "a3eaf8ac-0987-4cb2-a1dd-b004a2efe957", "value": "http://localhost:8000/eb33f2d4-a924-456f-975b-c6228544286a"}</dcterms:identifier>
-        <skos:scopeNote xml:lang="en">{"id": "98995976-c973-46f2-aa22-9477657d631d", "value": "Not a hot or warm summer and the temperature of the coldest month greater than -38."}</skos:scopeNote>
-        <skos:scopeNote xml:lang="fr">{"id": "a6a1756a-2864-482f-9297-95ec36796d12", "value": "Pas d'\u00e9t\u00e9 chaud ou ti\u00e8de et temp\u00e9rature du mois le plus froid sup\u00e9rieure \u00e0 -38."}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "98995976-c973-46f2-aa22-9477657d631d", "value": "Not a hot or warm summer and the temperature of the coldest month less than -38 \u00b0C."}</skos:scopeNote>
+        <skos:scopeNote xml:lang="fr">{"id": "a6a1756a-2864-482f-9297-95ec36796d12", "value": "Pas d'\u00e9t\u00e9 chaud ou ti\u00e8de et temp\u00e9rature du mois le plus froid inf\u00e9rieure \u00e0 -38 \u00b0C."}</skos:scopeNote>
         <skos:altLabel xml:lang="en">{"id": "d559c3bf-a8d6-47f4-a7e3-3141bde2d142", "value": "Dfd"}</skos:altLabel>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <skos:prefLabel xml:lang="en">{"id": "333025f0-a41d-4fcb-8f08-f037583f4db1", "value": "Cold without dry season very cold winter"}</skos:prefLabel>
@@ -37117,28 +37117,28 @@
     <skos:prefLabel xml:lang="en">{"id": "61f07904-93ae-4eba-a0ae-9d2e4e5d311c", "value": "7th Century BCE"}</skos:prefLabel>
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/a0718ea2-d4d5-4a5c-9172-5d3a664ac6e0">
-    <skos:scopeNote xml:lang="fr">{"id": "a834e44e-3eee-4397-b906-56bfc04ad929", "value": "Temp\u00e9rature du mois le plus chaud inf\u00e9rieure \u00e0 10."}</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">{"id": "a834e44e-3eee-4397-b906-56bfc04ad929", "value": "Temp\u00e9rature du mois le plus chaud inf\u00e9rieure \u00e0 10 \u00b0C."}</skos:scopeNote>
     <dcterms:identifier xml:lang="en">{"id": "0eb361cd-fc62-40cf-a204-499b56f08a56", "value": "http://localhost:8000/a0718ea2-d4d5-4a5c-9172-5d3a664ac6e0"}</dcterms:identifier>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/5b3ab2fa-8ec2-4300-88d0-6426a97bc17c">
         <skos:prefLabel xml:lang="en">{"id": "48bee482-6658-40e8-81db-e1ddc09e6e2e", "value": "Frost"}</skos:prefLabel>
         <skos:altLabel xml:lang="en">{"id": "12b934b1-056d-492b-8a39-db6f563ce4ab", "value": "EF"}</skos:altLabel>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
-        <skos:scopeNote xml:lang="fr">{"id": "5f543183-b3a9-43eb-989f-297a55d481d2", "value": "Temp\u00e9rature du mois le plus chaud inf\u00e9rieure ou \u00e9gale \u00e0 0"}</skos:scopeNote>
-        <skos:scopeNote xml:lang="en">{"id": "0bd20300-e8e9-47bc-a497-4c61b5100bb2", "value": "Temperature of the hottest month less or equal to 0"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="fr">{"id": "5f543183-b3a9-43eb-989f-297a55d481d2", "value": "Temp\u00e9rature du mois le plus chaud inf\u00e9rieure ou \u00e9gale \u00e0 0 \u00b0C."}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "0bd20300-e8e9-47bc-a497-4c61b5100bb2", "value": "Temperature of the hottest month less or equal to 0 \u00b0C."}</skos:scopeNote>
         <dcterms:identifier xml:lang="en">{"id": "ab21350d-1f96-4e76-b85d-52fd8f29e20d", "value": "http://localhost:8000/5b3ab2fa-8ec2-4300-88d0-6426a97bc17c"}</dcterms:identifier>
       </skos:Concept>
     </skos:narrower>
-    <skos:scopeNote xml:lang="en">{"id": "0615143f-4eb7-4da3-898b-5a92f09d060d", "value": "Temperature of the hottest month less than 10."}</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">{"id": "0615143f-4eb7-4da3-898b-5a92f09d060d", "value": "Temperature of the hottest month less than 10 \u00b0C."}</skos:scopeNote>
     <skos:prefLabel xml:lang="en">{"id": "4ee7a589-b055-4183-8b67-af703e418f78", "value": "Polar"}</skos:prefLabel>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/06d787e1-faaa-4a23-8c8d-50f0044ea7cc">
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
-        <skos:scopeNote xml:lang="fr">{"id": "ef65300f-e48e-4e07-bf15-336e97c493ba", "value": "Temp\u00e9rature du mois le plus chaud sup\u00e9rieure \u00e0 0"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="fr">{"id": "ef65300f-e48e-4e07-bf15-336e97c493ba", "value": "Temp\u00e9rature du mois le plus chaud sup\u00e9rieure \u00e0 0 \u00b0C."}</skos:scopeNote>
         <dcterms:identifier xml:lang="en">{"id": "28db1778-a41c-4a7f-a0d2-7d017a41cb41", "value": "http://localhost:8000/06d787e1-faaa-4a23-8c8d-50f0044ea7cc"}</dcterms:identifier>
         <skos:prefLabel xml:lang="en">{"id": "87936b71-90fc-4914-8c7b-dc4909b0cb58", "value": "Tundra"}</skos:prefLabel>
-        <skos:scopeNote xml:lang="en">{"id": "f901aa5c-7b66-4470-9ab7-3e6ef7f2024d", "value": "Temperature of the hottest month greater than 0"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "f901aa5c-7b66-4470-9ab7-3e6ef7f2024d", "value": "Temperature of the hottest month greater than 0 \u00b0C."}</skos:scopeNote>
         <skos:altLabel xml:lang="en">{"id": "95c74b44-ed1b-41fb-bfe5-83cc488eca8a", "value": "ET"}</skos:altLabel>
       </skos:Concept>
     </skos:narrower>
@@ -39154,28 +39154,28 @@
     <skos:prefLabel xml:lang="en">{"id": "6582b8b3-a829-4599-9eba-bd12cff35876", "value": "Bronze Age (Northern Ethiopia)"}</skos:prefLabel>
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/784149de-d176-471b-a6d3-a6ed1fc95d20">
-    <skos:scopeNote xml:lang="en">{"id": "d5c4b033-5245-439e-9919-1650058626d3", "value": "Temperature of the hottest month less than 10 and the temperature of the coldest month greater or equal to 0."}</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">{"id": "d5c4b033-5245-439e-9919-1650058626d3", "value": "Temperature of the hottest month greater than 10 \u00b0C and the temperature of the coldest month less than or equal to 0 \u00b0C."}</skos:scopeNote>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/5c76d597-a338-40c8-84c5-91fe8016ada5">
-        <skos:scopeNote xml:lang="en">{"id": "537e07c6-d1a8-4284-adea-eb72c044fd2a", "value": "Precipitation of the driest month less than 40 and precipitation of the driest month in summer less than the precipitation of the wettest month in winter divided by 3"}</skos:scopeNote>
-        <skos:altLabel xml:lang="en">{"id": "366594ff-7d71-40b9-8aa0-c2053cefefef", "value": "Dsa"}</skos:altLabel>
+        <skos:scopeNote xml:lang="en">{"id": "537e07c6-d1a8-4284-adea-eb72c044fd2a", "value": "Precipitation of the driest month in summer less than 40 mm and less than the precipitation of the wettest month in winter divided by 3."}</skos:scopeNote>
+        <skos:altLabel xml:lang="en">{"id": "366594ff-7d71-40b9-8aa0-c2053cefefef", "value": "Ds"}</skos:altLabel>
         <skos:prefLabel xml:lang="en">{"id": "cb494a30-1465-474f-b203-899c3620650a", "value": "Cold dry summer"}</skos:prefLabel>
         <dcterms:identifier xml:lang="en">{"id": "e0bc08d8-3429-425e-9190-e60daa61c915", "value": "http://localhost:8000/5c76d597-a338-40c8-84c5-91fe8016ada5"}</dcterms:identifier>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
-        <skos:scopeNote xml:lang="fr">{"id": "3107288e-ca90-423c-a7b3-f0232c0bda08", "value": "Pr\u00e9cipitations du mois le plus sec inf\u00e9rieures \u00e0 40 et pr\u00e9cipitations du mois le plus sec de l'\u00e9t\u00e9 inf\u00e9rieures aux pr\u00e9cipitations du mois le plus humide de l'hiver, divis\u00e9es par 3."}</skos:scopeNote>
+        <skos:scopeNote xml:lang="fr">{"id": "3107288e-ca90-423c-a7b3-f0232c0bda08", "value": "Pr\u00e9cipitations du mois le plus sec de l'\u00e9t\u00e9 inf\u00e9rieures \u00e0 40 mm et inf\u00e9rieures aux pr\u00e9cipitations du mois le plus humide de l'hiver divis\u00e9es par 3."}</skos:scopeNote>
       </skos:Concept>
     </skos:narrower>
     <skos:prefLabel xml:lang="en">{"id": "646eeb2a-3781-4945-bb8d-fde635383054", "value": "Cold"}</skos:prefLabel>
-    <skos:scopeNote xml:lang="fr">{"id": "897303fd-974b-4089-a35c-8c8ac92e031e", "value": "Temp\u00e9rature du mois le plus chaud inf\u00e9rieure \u00e0 10 et temp\u00e9rature du mois le plus froid sup\u00e9rieure ou \u00e9gale \u00e0 0."}</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">{"id": "897303fd-974b-4089-a35c-8c8ac92e031e", "value": "Temp\u00e9rature du mois le plus chaud sup\u00e9rieure \u00e0 10 \u00b0C et temp\u00e9rature du mois le plus froid inf\u00e9rieure ou \u00e9gale \u00e0 0 \u00b0C."}</skos:scopeNote>
     <dcterms:identifier xml:lang="en">{"id": "c0a90cfd-c4cf-4dc2-bd16-e7575bb3f9fd", "value": "http://localhost:8000/784149de-d176-471b-a6d3-a6ed1fc95d20"}</dcterms:identifier>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/2aa74818-c7f8-43e9-9fe0-9cc67e7b67d8">
-        <skos:scopeNote xml:lang="fr">{"id": "c5367e9b-d593-4b51-855e-aedc9e051b39", "value": "Pr\u00e9cipitations du mois le plus sec de l'hiver moins les pr\u00e9cipitations du mois le plus humide de l'\u00e9t\u00e9 divis\u00e9 par 10."}</skos:scopeNote>
+        <skos:scopeNote xml:lang="fr">{"id": "c5367e9b-d593-4b51-855e-aedc9e051b39", "value": "Pr\u00e9cipitations du mois le plus sec de l'hiver inf\u00e9rieures aux pr\u00e9cipitations du mois le plus humide de l'\u00e9t\u00e9 divis\u00e9es par 10."}</skos:scopeNote>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <skos:prefLabel xml:lang="en">{"id": "c4707ff4-a52e-4410-8548-cd3787561773", "value": "Cold dry winter"}</skos:prefLabel>
         <skos:scopeNote xml:lang="en">{"id": "cab67ebf-f8bf-4120-ab84-8237820c3fee", "value": "Precipitation of the driest month in winter less than the precipitation of the wettest month in summer divided by 10."}</skos:scopeNote>
         <dcterms:identifier xml:lang="en">{"id": "3d9a25c0-7dab-488e-8b64-c1b3f3f6ae19", "value": "http://localhost:8000/2aa74818-c7f8-43e9-9fe0-9cc67e7b67d8"}</dcterms:identifier>
-        <skos:altLabel xml:lang="en">{"id": "8552375f-f8ba-467a-bc20-dcdffc21fbc8", "value": "Dwa"}</skos:altLabel>
+        <skos:altLabel xml:lang="en">{"id": "8552375f-f8ba-467a-bc20-dcdffc21fbc8", "value": "Dw"}</skos:altLabel>
       </skos:Concept>
     </skos:narrower>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
@@ -39626,8 +39626,8 @@
   <skos:Concept rdf:about="http://localhost:8000/a949205d-0d6d-4000-a64e-7adef89ceea4">
     <skos:prefLabel xml:lang="en">{"id": "fcf22803-cdba-4850-9891-c5dba4a9f1a0", "value": "Temperate without dry season hot summer"}</skos:prefLabel>
     <skos:altLabel xml:lang="en">{"id": "c02d125e-bc3d-48d6-87e5-65a58d54f01d", "value": "Cfa"}</skos:altLabel>
-    <skos:scopeNote xml:lang="fr">{"id": "bee0aa82-c56e-455a-801c-34aa26e910aa", "value": "Temp\u00e9rature du mois le plus chaud sup\u00e9rieure ou \u00e9gale \u00e0 22"}</skos:scopeNote>
-    <skos:scopeNote xml:lang="en">{"id": "4e4173ab-a79a-4da7-b238-e7a675ba9b37", "value": "Temperature of the hottest month greater or equal to 22"}</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">{"id": "bee0aa82-c56e-455a-801c-34aa26e910aa", "value": "Temp\u00e9rature du mois le plus chaud sup\u00e9rieure ou \u00e9gale \u00e0 22 \u00b0C."}</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">{"id": "4e4173ab-a79a-4da7-b238-e7a675ba9b37", "value": "Temperature of the hottest month greater or equal to 22 \u00b0C."}</skos:scopeNote>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
     <dcterms:identifier xml:lang="en">{"id": "dd593248-750f-4b45-a4c1-1ca515e658db", "value": "http://localhost:8000/a949205d-0d6d-4000-a64e-7adef89ceea4"}</dcterms:identifier>
   </skos:Concept>
@@ -41681,8 +41681,8 @@
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/0427e288-1476-45d5-b416-714f15aca236">
     <skos:prefLabel xml:lang="en">{"id": "a7977c75-aa74-4466-8503-0569699f52ee", "value": "Temperate without dry season cold summer"}</skos:prefLabel>
-    <skos:scopeNote xml:lang="en">{"id": "3365e95d-c696-4e47-b8f0-ac5acc3ae1db", "value": "Not a hot or warm summer and  number of months where the temperature is above 10 is greater or equal to 1 and less than 4."}</skos:scopeNote>
-    <skos:scopeNote xml:lang="fr">{"id": "5d7cfa25-5ba2-40a8-9a77-bb42f1583755", "value": "Il ne s'agit pas d'un \u00e9t\u00e9 chaud ou ti\u00e8de et le nombre de mois o\u00f9 la temp\u00e9rature est sup\u00e9rieure \u00e0 10 est sup\u00e9rieur ou \u00e9gal \u00e0 1 et inf\u00e9rieur \u00e0 4."}</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">{"id": "3365e95d-c696-4e47-b8f0-ac5acc3ae1db", "value": "Not a hot or warm summer and the number of months where the temperature is above 10 \u00b0C is greater or equal to 1 and less than 4."}</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">{"id": "5d7cfa25-5ba2-40a8-9a77-bb42f1583755", "value": "Il ne s'agit pas d'un \u00e9t\u00e9 chaud ou ti\u00e8de et le nombre de mois o\u00f9 la temp\u00e9rature est sup\u00e9rieure \u00e0 10 \u00b0C est sup\u00e9rieur ou \u00e9gal \u00e0 1 et inf\u00e9rieur \u00e0 4."}</skos:scopeNote>
     <skos:altLabel xml:lang="en">{"id": "cf1499e1-7e3a-419a-a191-bf7d975f0c54", "value": "Cfc"}</skos:altLabel>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
     <dcterms:identifier xml:lang="en">{"id": "f0ce211a-5d22-4175-acb5-cc1a54514d62", "value": "http://localhost:8000/0427e288-1476-45d5-b416-714f15aca236"}</dcterms:identifier>
@@ -42400,7 +42400,7 @@
     <dcterms:identifier xml:lang="en">{"id": "999662f8-f3f0-4343-8e07-cdff0089cde6", "value": "http://localhost:8000/fb631009-4b24-476d-9c84-7f716f2c26c2"}</dcterms:identifier>
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/5efc9645-20b8-47e7-811d-36ce83368571">
-    <skos:altLabel xml:lang="en">{"id": "5f1aa22e-c0e4-434a-bd5d-8278227e66f2", "value": "Bwh"}</skos:altLabel>
+    <skos:altLabel xml:lang="en">{"id": "5f1aa22e-c0e4-434a-bd5d-8278227e66f2", "value": "BWh"}</skos:altLabel>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
     <skos:prefLabel xml:lang="en">{"id": "11a4978c-d5b4-4887-9cac-6664cbbc4776", "value": "Desert hot"}</skos:prefLabel>
     <dcterms:identifier xml:lang="en">{"id": "bd67ceb7-9138-46f1-a084-15da13434193", "value": "http://localhost:8000/5efc9645-20b8-47e7-811d-36ce83368571"}</dcterms:identifier>
