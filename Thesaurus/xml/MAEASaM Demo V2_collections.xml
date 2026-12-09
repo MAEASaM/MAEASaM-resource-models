@@ -10428,7 +10428,7 @@
         <skos:member rdf:resource="http://localhost:8000/012ca355-d72e-415f-8a4f-e24a0bd8b1e8"/>
       </skos:Concept>
     </skos:member>
-    <skos:prefLabel xml:lang="en">{"id": "bdf79b6a-d304-44d7-a0ae-5b4ce7b3439b", "value": "LULC"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">{"id": "bdf79b6a-d304-44d7-a0ae-5b4ce7b3439b", "value": "Land use and land cover types"}</skos:prefLabel>
     <skos:member>
       <skos:Concept rdf:about="http://localhost:8000/2c3351a6-9fab-4a07-b862-0db1ab91826f"/>
     </skos:member>

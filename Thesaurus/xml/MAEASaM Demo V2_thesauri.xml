@@ -33969,7 +33969,7 @@
     <skos:altLabel xml:lang="en">{"id": "66495789-9bf1-42ae-b514-eec596e46300", "value": "Marine Isotope Stage 5c"}</skos:altLabel>
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/6b81c46a-b23d-4aa4-8a91-98ef112ba77e">
-    <skos:prefLabel xml:lang="en">{"id": "1dfbf034-2fc5-499c-a59e-99f965fdb412", "value": "Decidous or coniferous shrubland"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">{"id": "1dfbf034-2fc5-499c-a59e-99f965fdb412", "value": "Deciduous or coniferous shrubland"}</skos:prefLabel>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
     <skos:scopeNote xml:lang="fr">{"id": "582e7ee8-6a7a-4284-8082-2b2000e5dd18", "value": "Zone arbustive compos\u00e9e principalement"}</skos:scopeNote>
     <dcterms:identifier xml:lang="en">{"id": "53285b10-c25d-4e9c-b9aa-db23cab82fbb", "value": "http://localhost:8000/6b81c46a-b23d-4aa4-8a91-98ef112ba77e"}</dcterms:identifier>
@@ -35162,8 +35162,6 @@
   <skos:Concept rdf:about="http://localhost:8000/14233f38-a772-4d6f-91f2-90d7557adfda">
     <dcterms:identifier xml:lang="en">{"id": "12d9213c-2480-4cea-94c9-26029acbc2f4", "value": "http://localhost:8000/14233f38-a772-4d6f-91f2-90d7557adfda"}</dcterms:identifier>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
-    <skos:scopeNote xml:lang="fr">{"id": "ef258911-02d4-44c9-b033-bfe9b08089d2", "value": "Rassemblement physique de personnes au niveau domestique, territorial ou communautaire."}</skos:scopeNote>
-    <skos:scopeNote xml:lang="en">{"id": "a02d288f-ba84-4588-a31e-0118b0f96f78", "value": "Physical gathering of people at the domestic, territorial, or community level."}</skos:scopeNote>
     <skos:scopeNote xml:lang="en">{"id": "4717584e-c581-44c4-97db-d57d1db19717", "value": "Residential land uses range from high density, represented by the multiple-unit structures of urban cores, to low density, where houses are on lots of more than an acre, on the periphery of urban expansion."}</skos:scopeNote>
     <skos:scopeNote xml:lang="fr">{"id": "2203e229-1e21-4cfe-baaf-fd93802a9f87", "value": "L'utilisation des sols \u00e0 des fins r\u00e9sidentielles va de la haute densit\u00e9, repr\u00e9sent\u00e9e par les structures \u00e0 logements multiples des centres urbains, \u00e0 la faible densit\u00e9, o\u00f9 les maisons sont situ\u00e9es sur des terrains de plus d'un acre, \u00e0 la p\u00e9riph\u00e9rie de l'expansion urbaine."}</skos:scopeNote>
     <skos:prefLabel xml:lang="en">{"id": "4e1f0012-5fe7-4198-8e1f-1dd87f2cb20c", "value": "Residential"}</skos:prefLabel>
@@ -35364,10 +35362,8 @@
     <skos:prefLabel xml:lang="en">{"id": "73370da5-aac8-4854-9d42-4fca3631cb41", "value": "Buildings recording And investigation"}</skos:prefLabel>
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/e86f9224-fcff-4a2d-b8b0-003675a6eb38">
-    <skos:scopeNote xml:lang="en">{"id": "e95a99af-4fa0-49a9-a6b6-f42eb0d896dd", "value": "in or related to industry, or having a lot of industry and factories, etc."}</skos:scopeNote>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
     <skos:prefLabel xml:lang="en">{"id": "96a358e9-f1b6-4cb2-ac53-3cd9e00480da", "value": "Industrial"}</skos:prefLabel>
-    <skos:scopeNote xml:lang="fr">{"id": "10148eec-400a-45a3-ae3e-d3eef0f7ac47", "value": "dans ou en relation avec l'industrie, ou ayant beaucoup d'industries et d'usines, etc."}</skos:scopeNote>
     <skos:scopeNote xml:lang="fr">{"id": "783e0284-270c-4af5-bb0f-1000edd07b5e", "value": "Les zones industrielles comprennent un large \u00e9ventail d'utilisations des sols, allant de l'industrie l\u00e9g\u00e8re \u00e0 l'industrie lourde."}</skos:scopeNote>
     <dcterms:identifier xml:lang="en">{"id": "ccc10a53-3022-43d2-85d6-43074c4c304b", "value": "http://localhost:8000/3c22310b-9c41-4249-9bcc-1c853e4a9560"}</dcterms:identifier>
     <skos:scopeNote xml:lang="en">{"id": "0d6f65d1-8920-45ba-b0f5-f82f0c3e5aa5", "value": "Industrial areas include a wide array of land uses from light manufacturing to heavy manufacturing plants."}</skos:scopeNote>
@@ -36644,7 +36640,7 @@
     <skos:scopeNote xml:lang="fr">{"id": "f7dac666-cbd8-4440-a401-ed4b98525d9d", "value": "Zones caract\u00e9ris\u00e9es par une v\u00e9g\u00e9tation herbac\u00e9e qui a \u00e9t\u00e9 plant\u00e9e ou qui est g\u00e9r\u00e9e de mani\u00e8re intensive pour produire des denr\u00e9es alimentaires, des aliments pour animaux ou des fibres, ou qui est maintenue dans des environnements am\u00e9nag\u00e9s \u00e0 des fins sp\u00e9cifiques. La v\u00e9g\u00e9tation herbac\u00e9e repr\u00e9sente 75 \u00e0 100 % de la couverture."}</skos:scopeNote>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/b6bb058a-a3aa-484b-a995-152e098b5a07">
-        <skos:scopeNote xml:lang="en">{"id": "bba31d72-c02c-43a0-b222-a6b2febe8b84", "value": "Lands cultivated with crops that ocupy the area for long periods and are not replanted after harvest. E.g. tea plantations, sugar cane, nuts, orchards."}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "bba31d72-c02c-43a0-b222-a6b2febe8b84", "value": "Lands cultivated with crops that occupy the area for long periods and are not replanted after harvest. E.g. tea plantations, sugar cane, nuts, orchards."}</skos:scopeNote>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <skos:prefLabel xml:lang="en">{"id": "57436118-c4a8-4c81-8b87-325f4fcb4543", "value": "Permanent cropland"}</skos:prefLabel>
         <dcterms:identifier xml:lang="en">{"id": "0cf72e93-410b-4385-9737-7b63d61fd1d5", "value": "http://localhost:8000/b6bb058a-a3aa-484b-a995-152e098b5a07"}</dcterms:identifier>
@@ -38026,12 +38022,10 @@
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/ab5f5211-6a6a-4459-92f5-3c8000a51c4e">
         <dcterms:identifier xml:lang="en">{"id": "e32b750b-0c8b-406a-bdbd-18b75fb2e766", "value": "http://localhost:8000/6b81c46a-b23d-4aa4-8a91-98ef112ba77e"}</dcterms:identifier>
-        <skos:scopeNote xml:lang="fr">{"id": "fb0e7a3d-8fea-45c2-a8ab-073abc1b9c16", "value": "un peuplement ferm\u00e9 de buissons et de plantes grimpantes dont la hauteur est g\u00e9n\u00e9ralement comprise entre 3 et 7 m"}</skos:scopeNote>
-        <skos:scopeNote xml:lang="en">{"id": "4fb68d33-7fcf-47a0-acf0-7a865fd2fae0", "value": "a closed stand of bushes and climbers usually between 3 and 7 m tall"}</skos:scopeNote>
-        <skos:scopeNote xml:lang="fr">{"id": "debfbc1b-58df-4181-aedb-5278977e01a4", "value": "Zones d'arbres et d'arbustes dens\u00e9ment entrelac\u00e9s (formant souvent une communaut\u00e9 imp\u00e9n\u00e9trable). Compos\u00e9 de plantes \u00e0 tiges multiples sans structure ou couches clairement d\u00e9finissables avec une couverture de plus de 70 %."}</skos:scopeNote>
+        <skos:scopeNote xml:lang="fr">{"id": "fb0e7a3d-8fea-45c2-a8ab-073abc1b9c16", "value": "Zones d'arbres et d'arbustes dens\u00e9ment entrelac\u00e9s (formant souvent une communaut\u00e9 imp\u00e9n\u00e9trable). Compos\u00e9 de plantes \u00e0 tiges multiples sans structure ou couches clairement d\u00e9finissables avec une couverture de plus de 70 %. Aussi: un peuplement ferm\u00e9 de buissons et de plantes grimpantes dont la hauteur est g\u00e9n\u00e9ralement comprise entre 3 et 7 m."}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "4fb68d33-7fcf-47a0-acf0-7a865fd2fae0", "value": "Areas of densely interlaced trees and shrub species (often forming an impenetrable community). Composed of multi-stemmed plants with no clearly definable structure or layers with > 70% cover. Also: a closed stand of bushes and climbers usually between 3 and 7 m tall."}</skos:scopeNote>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <skos:prefLabel xml:lang="en">{"id": "d2883ce3-7889-470e-87c1-e3bcd04d8a45", "value": "Thicket"}</skos:prefLabel>
-        <skos:scopeNote xml:lang="en">{"id": "9d0d27de-c6b8-4696-b9e0-4a5fddd4637d", "value": "Areas of densely interlaced trees and shrub species (often forming an impenetrable community). Composed of multi-stemmed plants with no clearly definable structure or layers with &gt; 70% cover."}</skos:scopeNote>
       </skos:Concept>
     </skos:narrower>
     <skos:prefLabel xml:lang="en">{"id": "844be517-5ee9-46c2-bab7-b3619679011f", "value": "Bushland and thicket"}</skos:prefLabel>
@@ -38586,8 +38580,6 @@
     <skos:scopeNote xml:lang="fr">{"id": "8d07d332-a12b-4899-9a21-843fda82d449", "value": "Formation \u00e9daphique de physionomie distincte de peuplements ouverts ou ferm\u00e9s d'arbres (ou de buissons) se trouvant sur les rivages entre la laisse de haute mer et la laisse de basse mer."}</skos:scopeNote>
     <dcterms:identifier xml:lang="en">{"id": "f2dc182b-7bd1-4682-a5ef-3cc06b03a2d9", "value": "http://localhost:8000/2d162ea7-786a-4e45-95b1-ed55166826fd"}</dcterms:identifier>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
-    <skos:scopeNote xml:lang="fr">{"id": "0c5c9948-43b3-4d82-9c9a-8c4763c02cbf", "value": "un arbre tropical, que l'on trouve pr\u00e8s de l'eau, dont les racines tordues poussent en partie au-dessus du sol."}</skos:scopeNote>
-    <skos:scopeNote xml:lang="en">{"id": "b96bc756-a7d3-4829-b231-e3c18e11fd62", "value": "a tropical tree, found near water, whose twisted roots grow partly above ground."}</skos:scopeNote>
     <skos:prefLabel xml:lang="en">{"id": "498e099a-4a4f-4152-8191-f2d96794ff95", "value": "Mangroves"}</skos:prefLabel>
     <skos:scopeNote xml:lang="en">{"id": "f3072e9e-24c3-47a4-ad26-d9fee0eaaf57", "value": "An edaphic formation of distinct physiognomy of open or closed stands of trees (or bushes) occurring on shores between the high- and low-water marks"}</skos:scopeNote>
   </skos:Concept>
@@ -38663,10 +38655,10 @@
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/7fc06d75-ffc5-4c5b-a6a2-afe5b31e34e3">
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
-    <skos:scopeNote xml:lang="en">{"id": "f97f4610-7374-47f3-947c-a0d568fc1446", "value": "{\"id\": \"19a24050-a2b9-4270-bb9d-f761795729c1\", \"value\": \"Land covered with lichens and/or mosses. Lichens are composite\norganisms formed from the symbiotic association of fungi and\nalgae. Mosses contain photo-autotrophic land plants without true\nleaves, stems, roots but with leaf-and stemlike organs\"}"}</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">{"id": "f97f4610-7374-47f3-947c-a0d568fc1446", "value": "Land covered with lichens and/or mosses. Lichens are composite\norganisms formed from the symbiotic association of fungi and\nalgae. Mosses contain photo-autotrophic land plants without true\nleaves, stems, roots but with leaf-and stemlike organs"}</skos:scopeNote>
     <dcterms:identifier xml:lang="en">{"id": "ead15673-64ae-490d-acc0-34c221b80929", "value": "http://localhost:8000/7fc06d75-ffc5-4c5b-a6a2-afe5b31e34e3"}</dcterms:identifier>
     <skos:prefLabel xml:lang="en">{"id": "2159db29-d2db-4230-b9e9-05470a005ffc", "value": "Moss and lichen"}</skos:prefLabel>
-    <skos:scopeNote xml:lang="fr">{"id": "08508acd-5675-4c7b-ad39-19651fcae076", "value": "{\"id\": \"bd6697bb-5e26-4b3a-a0f2-3e6c4447021f\", \"value\": \"Terre couverte de lichens et/ou de mousses. Les lichens sont des organismes\nde l'association symbiotique de champignons et d'algues.\nalgues. Les mousses sont des plantes terrestres photo-autotrophes d\u00e9pourvues de v\u00e9ritables\nfeuilles, de tiges et de racines, mais avec des organes ressemblant \u00e0 des feuilles et \u00e0 des tiges.\"}"}</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">{"id": "08508acd-5675-4c7b-ad39-19651fcae076", "value": "Terre couverte de lichens et/ou de mousses. Les lichens sont des organismes\nde l'association symbiotique de champignons et d'algues.\nalgues. Les mousses sont des plantes terrestres photo-autotrophes d\u00e9pourvues de v\u00e9ritables\nfeuilles, de tiges et de racines, mais avec des organes ressemblant \u00e0 des feuilles et \u00e0 des tiges."}</skos:scopeNote>
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/a4ab9c3a-b89a-4316-866b-765870ae2542">
     <skos:prefLabel xml:lang="en">{"id": "75ba324e-35f5-4cd9-9b20-49b5f4cdc4d9", "value": "Not started"}</skos:prefLabel>
@@ -38801,7 +38793,7 @@
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/4a93eccb-4a93-44ed-9479-c455e68ef95a">
     <dcterms:identifier xml:lang="en">{"id": "4e93aee7-1769-46ee-b6c7-83fb84d1b01b", "value": "http://localhost:8000/4a93eccb-4a93-44ed-9479-c455e68ef95a"}</dcterms:identifier>
-    <skos:scopeNote xml:lang="fr">{"id": "89c101be-a7ab-44ce-b052-65d6c2fe744a", "value": "{\"id\": \"961f2c87-0746-4abc-b42f-b828937d3687\", \"value\": \"Zones caract\u00e9ris\u00e9es par une v\u00e9g\u00e9tation ligneuse naturelle ou semi-naturelle \u00e0 tiges a\u00e9riennes, g\u00e9n\u00e9ralement d'une hauteur inf\u00e9rieure \u00e0 6 m\u00e8tres, dont les individus ou les touffes ne se touchent pas et ne s'imbriquent pas les uns dans les autres. Les esp\u00e8ces \u00e0 feuilles persistantes et \u00e0 feuilles caduques de v\u00e9ritables arbustes, les jeunes arbres et les arbres ou arbustes de petite taille ou rabougris en raison des conditions environnementales sont inclus.\n\nTraduit avec www.DeepL.com/Translator (version gratuite)\"}"}</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">{"id": "89c101be-a7ab-44ce-b052-65d6c2fe744a", "value": "Zones caract\u00e9ris\u00e9es par une v\u00e9g\u00e9tation ligneuse naturelle ou semi-naturelle \u00e0 tiges a\u00e9riennes, g\u00e9n\u00e9ralement d'une hauteur inf\u00e9rieure \u00e0 6 m\u00e8tres, dont les individus ou les touffes ne se touchent pas et ne s'imbriquent pas les uns dans les autres. Les esp\u00e8ces \u00e0 feuilles persistantes et \u00e0 feuilles caduques de v\u00e9ritables arbustes, les jeunes arbres et les arbres ou arbustes de petite taille ou rabougris en raison des conditions environnementales sont inclus.\n\nTraduit avec www.DeepL.com/Translator (version gratuite)"}</skos:scopeNote>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/47467db5-7f0b-46d1-8ca8-942abd96f38f">
         <skos:scopeNote xml:lang="fr">{"id": "cb81e61c-c409-4fb3-80ed-6c3d3e442566", "value": "Arbustes compos\u00e9s d'esp\u00e8ces mixtes"}</skos:scopeNote>
@@ -38954,7 +38946,7 @@
       <skos:Concept rdf:about="http://localhost:8000/c215ad3f-7eaa-465a-80bb-c768f51beeba">
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <dcterms:identifier xml:lang="en">{"id": "baf1bb30-5499-46ba-931d-ef0c35ac76a6", "value": "http://localhost:8000/c215ad3f-7eaa-465a-80bb-c768f51beeba"}</dcterms:identifier>
-        <skos:scopeNote xml:lang="fr">{"id": "f8793a74-75ea-4ccc-8987-0edf585149f8", "value": "{\"id\": \"436c4f6f-e11b-4585-8f04-9df193dcd7cc\", \"value\": \"Formations o\u00f9 les arbres des diff\u00e9rents \u00e9tages et le sous-bois couvrent une forte proportion (&gt; 40 pour cent) du sol et ne pr\u00e9sentent pas de couche herbeuse dense et continue (cf. la d\u00e9finition suivante). Il s'agit de for\u00eats g\u00e9r\u00e9es ou non, primaires ou en phase avanc\u00e9e de reconstitution, qui peuvent avoir \u00e9t\u00e9 exploit\u00e9es une ou plusieurs fois, tout en conservant leurs caract\u00e9ristiques de peuplements forestiers, avec \u00e9ventuellement une structure et une composition modifi\u00e9es. La for\u00eat tropicale humide et la for\u00eat de mangrove sont des exemples typiques de formations foresti\u00e8res tropicales ferm\u00e9es.\n\nTraduit avec www.DeepL.com/Translator (version gratuite)\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="fr">{"id": "f8793a74-75ea-4ccc-8987-0edf585149f8", "value": "Formations o\u00f9 les arbres des diff\u00e9rents \u00e9tages et le sous-bois couvrent une forte proportion (> 40 pour cent) du sol et ne pr\u00e9sentent pas de couche herbeuse dense et continue (cf. la d\u00e9finition suivante). Il s'agit de for\u00eats g\u00e9r\u00e9es ou non, primaires ou en phase avanc\u00e9e de reconstitution, qui peuvent avoir \u00e9t\u00e9 exploit\u00e9es une ou plusieurs fois, tout en conservant leurs caract\u00e9ristiques de peuplements forestiers, avec \u00e9ventuellement une structure et une composition modifi\u00e9es. La for\u00eat tropicale humide et la for\u00eat de mangrove sont des exemples typiques de formations foresti\u00e8res tropicales ferm\u00e9es.\n\nTraduit avec www.DeepL.com/Translator (version gratuite)"}</skos:scopeNote>
         <skos:prefLabel xml:lang="en">{"id": "a9c01f25-a4a7-43ff-8962-97f0828617a8", "value": "Closed forest"}</skos:prefLabel>
         <skos:scopeNote xml:lang="en">{"id": "20584ce4-49ef-4c28-9c23-9f3f2fe425ba", "value": "Formations where trees in the various storeys and the undergrowth cover a high proportion (&gt; 40 percent) of the ground and do not have a continuous dense grass layer (cf. the following definition). They are either managed or unmanaged forests, primary or in advanced state of reconstitution and may have been logged-over one or more times, having kept their characteristics of forest stands, possibly with modified structure and composition. Typical examples of tropical closed forest formations include tropical rain forest and mangrove forest."}</skos:scopeNote>
       </skos:Concept>
@@ -39330,7 +39322,7 @@
     <skos:narrower rdf:resource="http://localhost:8000/4aafd63f-2b77-42b8-a3f3-332dd40a0296"/>
     <skos:narrower rdf:resource="http://localhost:8000/07fc6704-6c7e-451a-8bce-9f110869ea65"/>
     <skos:narrower rdf:resource="http://localhost:8000/7fc06d75-ffc5-4c5b-a6a2-afe5b31e34e3"/>
-    <skos:prefLabel xml:lang="en">{"id": "53234379-68b2-4a78-b797-c2dc19e764e5", "value": "LULC"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">{"id": "53234379-68b2-4a78-b797-c2dc19e764e5", "value": "Land use and land cover types"}</skos:prefLabel>
     <skos:narrower rdf:resource="http://localhost:8000/801b3a44-1e6a-4e0e-884c-7c543fd3a1ea"/>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/203d495d-16f5-4328-893b-84545634b98a">
