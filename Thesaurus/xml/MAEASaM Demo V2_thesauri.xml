@@ -38786,7 +38786,7 @@
     <skos:prefLabel xml:lang="en">{"id": "551170e7-fc04-4613-ac58-ad816e0ec408", "value": "Aerial photograph"}</skos:prefLabel>
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/121d0a7d-bda6-4a08-b7a3-a032d7382850">
-    <skos:prefLabel xml:lang="en">{"id": "fd28c26a-86ba-4aab-80c5-0523ee282c0a", "value": "Elevaton"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">{"id": "fd28c26a-86ba-4aab-80c5-0523ee282c0a", "value": "Elevation"}</skos:prefLabel>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
     <dcterms:identifier xml:lang="en">{"id": "735fb549-7a65-465b-99ec-968428eb18dd", "value": "http://localhost:8000/121d0a7d-bda6-4a08-b7a3-a032d7382850"}</dcterms:identifier>
     <skos:prefLabel xml:lang="ar">{"id": "d44e1a53-5f2e-4431-8d10-fd94db2984c7", "value": "\u0627\u0644\u0627\u0631\u062a\u0641\u0627\u0639"}</skos:prefLabel>
@@ -41167,7 +41167,7 @@
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/aec16299-4a6d-4008-9802-7ccabe073c39">
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
-        <skos:prefLabel xml:lang="en">{"id": "bdc3b6ea-1851-42f2-8d20-12def8c07968", "value": "Lenght"}</skos:prefLabel>
+        <skos:prefLabel xml:lang="en">{"id": "bdc3b6ea-1851-42f2-8d20-12def8c07968", "value": "Length"}</skos:prefLabel>
         <skos:prefLabel xml:lang="ar">{"id": "9ac2f2ab-1050-48e8-b626-55f3b5fe7457", "value": "\u0627\u0644\u0637\u0648\u0644"}</skos:prefLabel>
         <dcterms:identifier xml:lang="en">{"id": "43cdc94c-0aa5-4415-9f50-9ea4ef926697", "value": "http://localhost:8000/aec16299-4a6d-4008-9802-7ccabe073c39"}</dcterms:identifier>
       </skos:Concept>
@@ -41181,7 +41181,8 @@
       </skos:Concept>
     </skos:narrower>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
-    <skos:prefLabel xml:lang="en">{"id": "143ea6c5-1f83-4b93-ac8b-6c8ef2aa2a2b", "value": "Measurement type"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">{"id": "143ea6c5-1f83-4b93-ac8b-6c8ef2aa2a2b", "value": "Measurement types"}</skos:prefLabel>
+    <skos:narrower rdf:resource="http://localhost:8000/b7a0b55b-33b0-4a90-8bb6-f9aa2cbb031c"/>
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/b96b2016-28de-4a77-815f-59f6f4ec3795">
     <skos:prefLabel xml:lang="en">{"id": "aeb0ccf6-fd92-4539-90f8-2a52281b1568", "value": "Battlefields register"}</skos:prefLabel>
@@ -43233,5 +43234,11 @@
     <skos:prefLabel xml:lang="en">{"id": "8c853ae0-67c2-4e0c-ac85-6ecc093f5ff4", "value": "OSL dataset"}</skos:prefLabel>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
     <dcterms:identifier xml:lang="en">{"id": "f6d677d7-42c9-4be7-835e-dcc3de20b8d7", "value": "http://localhost:8000/0841f0d3-a1c3-45d9-b753-8ecac7f63270"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/b7a0b55b-33b0-4a90-8bb6-f9aa2cbb031c">
+    <skos:prefLabel xml:lang="en">{"id": "6c7cc58a-26a3-4312-9452-bf5a7eb1da38", "value": "Other"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="ar">{"id": "dbe1eeee-06aa-4425-bada-14b1ea1993e4", "value": "\u0622\u062e\u0631"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+    <dcterms:identifier xml:lang="en">{"id": "1982d865-e9fd-4c49-b141-0009aacd1a0f", "value": "http://localhost:8000/b7a0b55b-33b0-4a90-8bb6-f9aa2cbb031c"}</dcterms:identifier>
   </skos:Concept>
 </rdf:RDF>

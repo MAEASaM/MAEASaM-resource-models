@@ -12663,7 +12663,10 @@
     <skos:member>
       <skos:Concept rdf:about="http://localhost:8000/307fb4ae-237d-4943-9fe7-9029ec176b37"/>
     </skos:member>
-    <skos:prefLabel xml:lang="en">{"id": "72bc41be-5357-4466-b9d0-d702ca548422", "value": "Measurement type"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">{"id": "72bc41be-5357-4466-b9d0-d702ca548422", "value": "Measurement types"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/b7a0b55b-33b0-4a90-8bb6-f9aa2cbb031c"/>
+    </skos:member>
   </skos:Collection>
   <skos:Collection rdf:about="http://localhost:8000/1879d43f-b066-4421-b039-3b116556b9bf">
     <skos:member>
