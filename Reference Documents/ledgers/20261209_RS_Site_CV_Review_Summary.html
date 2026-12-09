@@ -1,0 +1,342 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>RS / Site controlled vocabulary review - 2026-12-09</title><style>
+:root{--bg:#f7f7f5;--card:#fff;--ink:#1f2328;--mute:#6b7280;--line:#e5e7eb;--dec:#2563eb;--mech:#6b7280;--warn:#dc2626}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink)}
+main{max-width:1280px;margin:0 auto;padding:32px 24px 64px}
+h1{font-size:26px;margin:0 0 4px}h2{font-size:19px;margin:44px 0 6px}p.sub{color:var(--mute);margin:0 0 18px}
+.stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px;margin:22px 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.stat b{display:block;font-size:26px}.stat span{color:var(--mute);font-size:13px}
+.legend{display:flex;flex-wrap:wrap;gap:16px;font-size:13px;color:var(--mute);margin:8px 0 4px}
+.k{display:inline-block;font-size:11px;font-weight:600;padding:1px 7px;border-radius:9px;color:#fff;margin-right:6px;vertical-align:1px}
+.k.d{background:var(--dec)}.k.m{background:var(--mech)}.k.q{background:var(--warn)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(380px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:flex;flex-direction:column}
+.card h3{margin:0;font-size:16px;display:flex;gap:10px;align-items:baseline}.num{color:var(--mute);font-weight:600;min-width:24px}
+.was{font-size:12.5px;color:var(--mute);margin:3px 0 0 34px}
+.count{margin:10px 0 2px;font-size:13px;color:var(--mute)}.count b{color:var(--ink)}
+.card h4{font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--mute);margin:12px 0 4px}
+ul{margin:0;padding:0;list-style:none}li{padding:4px 0;font-size:14px;border-top:1px dashed var(--line)}li:first-child{border-top:0}
+.tag{display:inline-block;font-size:11px;font-weight:600;padding:1px 7px;border-radius:9px;color:var(--c);background:color-mix(in srgb,var(--c) 12%,#fff);border:1px solid color-mix(in srgb,var(--c) 30%,#fff);margin-right:6px;white-space:nowrap}
+.meet{border-left:4px solid var(--warn)}.meet .q{font-size:14.5px}.meet .from{font-size:12.5px;color:var(--mute);margin-bottom:6px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}
+.filters button{font:inherit;font-size:13px;border:1px solid var(--line);background:#fff;border-radius:16px;padding:4px 12px;cursor:pointer}
+.filters button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:14px}
+th,td{text-align:left;padding:8px 10px;border-top:1px solid var(--line);vertical-align:top}th{background:#f1f2f4;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute);border-top:0}
+td.owner{width:150px;color:var(--mute)}td.v{white-space:nowrap;width:210px}
+.hold{background:#fffbeb;border-color:#fde68a}
+footer{margin-top:40px;color:var(--mute);font-size:12.5px}
+@media print{.filters{display:none}.card,tr{break-inside:avoid}}
+</style></head><body><main>
+<h1>RS / Site controlled vocabulary review</h1>
+<p class="sub">Review of the vocabularies used by the Remote Sensing and Site templates, 2026-12-09. Sources compared: Arches xml export, xlsx master, csv files, RS / Site templates. Changes are in the repo xml and csv files - not yet in the running Arches.</p>
+<div class="stats"><div class="stat"><b>20</b><span>vocabularies reviewed</span></div><div class="stat"><b>133</b><span>terms added</span></div><div class="stat"><b>9</b><span>vocabularies renamed</span></div><div class="stat"><b>20</b><span>new / regenerated csv files</span></div><div class="stat"><b>41</b><span>review decisions</span></div><div class="stat"><b>11</b><span>mechanical fixes</span></div><div class="stat"><b>9</b><span>questions for the meeting</span></div><div class="stat"><b>69</b><span>open items in total</span></div></div>
+<div class="legend"><span><span class="k d">Decision</span>decided during the review</span><span><span class="k m">Mechanical</span>typo / encoding / standard rule, no judgement involved</span><span><span class="k q">Meeting</span>needs the team on 2026-12-10</span></div>
+<h2>Questions for the 2026-12-10 meeting</h2><p class="sub">Decisions the review could not make alone. Several were applied provisionally and can be reverted.</p><div class="grid">
+<div class="card meet"><div class="from">26 · Site descriptive type</div><div><span class="tag" style="--c:#7c3aed">Team decision</span></div><p class="q">Which definition is canonical: dictionary (Kipfer, Darvill...) or the team&#x27;s own? ~130 terms have both and only the dictionary one is in Arches (e.g. Amphitheatre).</p></div>
+<div class="card meet"><div class="from">27 · Certainty</div><div><span class="tag" style="--c:#7c3aed">Team decision</span></div><p class="q">One list serves 5 fields (RS interpretation; Site geometry location / extent / descriptive type / chronology) but the definitions only cover location and extent. Write the missing descriptions, or split per field?</p></div>
+<div class="card meet"><div class="from">28 · Recording and verification methods</div><div><span class="tag" style="--c:#7c3aed">Team decision</span></div><p class="q">What is &quot;OSL dataset&quot;? (OpenStreetMap? Optically stimulated luminescence?)</p></div>
+<div class="card meet"><div class="from">30 · Climate zone</div><div><span class="tag" style="--c:#7c3aed">Team decision</span></div><p class="q">Approve the corrected definitions (full old/new table: Scripts/exports/20261209_30_Climate_zone_corrections.md); then copy them into the xlsx.</p></div>
+<div class="card meet"><div class="from">34 · Imagery dataset types</div><div><span class="tag" style="--c:#0e7490">Domain expert</span></div><p class="q">One list, or two fields (where the imagery was viewed vs which satellite / sensor)? Same provider now sits under two parents.</p></div>
+<div class="card meet"><div class="from">34 · Imagery dataset types</div><div><span class="tag" style="--c:#0e7490">Domain expert</span></div><p class="q">What does &quot;Satellite multispectral imagery (generic)&quot; mean - keep or rename?</p></div>
+<div class="card meet"><div class="from">35 · Overall site conditions</div><div><span class="tag" style="--c:#7c3aed">Team decision</span></div><p class="q">Two scales in one list: damage scale (Intact … Completely destroyed) and state of conservation (Good, Low, Concern, Critical). Keep both, pick one, or split?</p></div>
+<div class="card meet"><div class="from">36 · Disturbance cause</div><div><span class="tag" style="--c:#7c3aed">Team decision</span></div><p class="q">Flat list of 189 mixing broad and specific causes (Agriculture / Agricultural activities / Cultivation / Ploughing; Flood / Flooding / Inundation…). Group into a hierarchy or merge?</p></div>
+<div class="card meet"><div class="from">32 · Administrative area type</div><div><span class="tag" style="--c:#7c3aed">Team decision</span></div><p class="q">Not reviewed. Is this vocab needed at all? It sits next to 04 Administrative area level (used by Admin and RS). Keep, merge into 04, or drop the RS field?</p></div>
+</div>
+<h2>Vocabulary by vocabulary</h2><p class="sub">What changed, and what is still open. Filter the open items by who should pick them up:</p>
+<div class="filters" id="f"><button class="on" data-o="all">All</button><button data-o="team">Team decision</button><button data-o="expert">Domain expert</button><button data-o="ar">Arabic speaker</button><button data-o="fr">French speaker</button><button data-o="def">Write definitions</button><button data-o="xlsx">xlsx master</button><button data-o="arches">Arches</button></div><div class="grid" id="cards">
+<div class="card" data-owners="def expert team xlsx"><h3><span class="num">22</span>Activity types</h3>
+<div class="was">was: Activityevent type (+ the separate &quot;Activity&quot; collection)</div>
+<div class="count">Terms: 17 → <b>220</b> <span style="color:#15803d">(+203)</span></div><h4>What changed</h4><ul>
+<li><span class="k d">Decision</span>Merged the unused &quot;Activity&quot; collection (FISH intrusive / non-intrusive event tree) into this one, as in the xlsx.</li>
+<li><span class="k d">Decision</span>Folded 2 duplicate branches: Enhancement → Image enhancement, Classification → Image classification (old names kept as alt labels).</li>
+<li><span class="k d">Decision</span>Added 47 machine-learning / image-processing terms from xlsx columns G-H; spelling corrected.</li>
+<li><span class="k d">Decision</span>Renamed; RS and Site template collection names updated; xlsx tab renamed.</li>
+</ul><h4>Still open</h4><ul>
+<li data-o="team"><span class="tag" style="--c:#7c3aed">Team decision</span>Remove the now-empty &quot;Activity&quot; collection and its top concept?</li>
+<li data-o="expert"><span class="tag" style="--c:#0e7490">Domain expert</span>Check corrected labels: Convolutional neural network (CNN), FLANN-based matcher, GoogLeNet. Vague labels: Distribution, Statistical, Indices, Filters. Reinforcement learning sits under Unsupervised learning.</li>
+<li data-o="team"><span class="tag" style="--c:#7c3aed">Team decision</span>Duplicates inside the tree: Strip map and sample ×2, LiDAR survey ×2, Post excavation assessment ×2, Auger survey variants.</li>
+<li data-o="def"><span class="tag" style="--c:#4d7c0f">Write definitions</span>None of the 220 terms has a definition.</li>
+<li data-o="xlsx"><span class="tag" style="--c:#475569">xlsx master</span>xlsx still has the old spellings and lacks 16 Arches-only terms.</li>
+</ul></div>
+<div class="card" data-owners="def fr team"><h3><span class="num">23</span>Geometry qualifiers</h3>
+<div class="was">was: Geometry qualifier</div>
+<div class="count">Terms: 12 → <b>13</b> <span style="color:#15803d">(+1)</span></div><h4>What changed</h4><ul>
+<li><span class="k d">Decision</span>Added &quot;Uncertain&quot; (en / fr / ar from the xlsx).</li>
+<li><span class="k d">Decision</span>Renamed to plural.</li>
+<li><span class="k d">Decision</span>RS template example &quot;Outline&quot; (in no source) → &quot;Outer boundary&quot;.</li>
+</ul><h4>Still open</h4><ul>
+<li data-o="team"><span class="tag" style="--c:#7c3aed">Team decision</span>The list mixes geometry type (Point, Line, Polygon) with what the geometry represents (Centroid, Outer boundary, Core area...). Overlaps: Central point / Centroid; Outer boundary / Boundary line / Official boundary.</li>
+<li data-o="def"><span class="tag" style="--c:#4d7c0f">Write definitions</span>12 of 13 terms have no definition.</li>
+<li data-o="fr"><span class="tag" style="--c:#1d4ed8">French speaker</span>8 French labels missing.</li>
+</ul></div>
+<div class="card" data-owners="ar def team"><h3><span class="num">24</span>Evidence</h3>
+<div class="count">Terms: 16 → <b>20</b> <span style="color:#15803d">(+4)</span></div><h4>What changed</h4><ul>
+<li><span class="k d">Decision</span>Added Unknown, Not assessed, Uncertain, Not visible.</li>
+<li><span class="k m">Mechanical</span>Alt label &quot;Chencrus Ciliaris&quot; → &quot;Cenchrus ciliaris&quot;; RS example spelling aligned with the term.</li>
+</ul><h4>Still open</h4><ul>
+<li data-o="ar"><span class="tag" style="--c:#b45309">Arabic speaker</span>Arabic label of &quot;Vegetation type/mark/pattern&quot; means &quot;surface pattern&quot; - copied from the wrong row?</li>
+<li data-o="team"><span class="tag" style="--c:#7c3aed">Team decision</span>&quot;Not visible&quot; reads oddly for a field that records what was seen.</li>
+<li data-o="def"><span class="tag" style="--c:#4d7c0f">Write definitions</span>Status terms have no definitions; no French labels.</li>
+</ul></div>
+<div class="card" data-owners="ar fr team"><h3><span class="num">25</span>Site shape</h3>
+<div class="count">Terms: 14 → <b>19</b> <span style="color:#15803d">(+5)</span></div><h4>What changed</h4><ul>
+<li><span class="k d">Decision</span>Added Point, Unknown, Not assessed, Uncertain, Not visible.</li>
+<li><span class="k d">Decision</span>RS example &quot;Oval&quot; (in no source) → &quot;Sub-circular&quot;, also in the scope notes (4 languages).</li>
+<li><span class="k m">Mechanical</span>Broken-encoded Arabic note of &quot;User defined&quot; fixed.</li>
+</ul><h4>Still open</h4><ul>
+<li data-o="ar"><span class="tag" style="--c:#b45309">Arabic speaker</span>Semi-circular and Sub-circular share the same Arabic label &quot;<bdi dir="rtl">شبه دائري</bdi>&quot;.</li>
+<li data-o="team"><span class="tag" style="--c:#7c3aed">Team decision</span>&quot;Point&quot; is a geometry type, not a shape, and duplicates Geometry qualifiers&#x27; Point.</li>
+<li data-o="fr"><span class="tag" style="--c:#1d4ed8">French speaker</span>No French labels or definitions.</li>
+<li data-o="team"><span class="tag" style="--c:#7c3aed">Team decision</span>Site template &quot;Site shape&quot; has no Example 2.</li>
+</ul></div>
+<div class="card" data-owners="def fr team xlsx"><h3><span class="num">26</span>Site descriptive type</h3>
+<div class="count">Terms: 495 → <b>541</b> <span style="color:#15803d">(+46)</span></div><h4>What changed</h4><ul>
+<li><span class="k d">Decision</span>Added 46 terms that were only in the xlsx.</li>
+<li><span class="k m">Mechanical</span>Fixed 126 broken-encoded values.</li>
+<li><span class="k d">Decision</span>106 notes that were only &quot;/&quot; replaced by the team&#x27;s own description; 10 with no description anywhere removed.</li>
+<li><span class="k d">Decision</span>Rule used for now: dictionary definition first, team description only where there is none - flagged for the meeting.</li>
+</ul><h4>Still open</h4><ul>
+<li data-o="team"><span class="k q">Meeting</span><span class="tag" style="--c:#7c3aed">Team decision</span>Which definition is canonical: dictionary (Kipfer, Darvill...) or the team&#x27;s own? ~130 terms have both and only the dictionary one is in Arches (e.g. Amphitheatre).</li>
+<li data-o="def"><span class="tag" style="--c:#4d7c0f">Write definitions</span>153 terms have no definition in any source.</li>
+<li data-o="team"><span class="tag" style="--c:#7c3aed">Team decision</span>xlsx flags and comments (&quot;on hold&quot;, &quot;not a site type&quot;) were never migrated - e.g. Mine, Mangroves. Should those terms stay?</li>
+<li data-o="xlsx"><span class="tag" style="--c:#475569">xlsx master</span>&quot;Boulder burial&quot; listed twice.</li>
+<li data-o="fr"><span class="tag" style="--c:#1d4ed8">French speaker</span>316 terms without French; no Arabic or Portuguese.</li>
+</ul></div>
+<div class="card" data-owners="def team xlsx"><h3><span class="num">27</span>Certainty</h3>
+<div class="count">Terms: 10 → <b>10</b></div><h4>What changed</h4><ul>
+<li><span class="k d">Decision</span>The &quot;geometry extent&quot; text had been loaded as alt labels; now one definition per term: &quot;Geometry location: … Geometry extent: …&quot;.</li>
+<li><span class="k d">Decision</span>Stray notes copied from other vocabs removed; Unknown got the standard definition and its Arabic label.</li>
+<li><span class="k d">Decision</span>French labels added from the xlsx (accent fixed: Élevée).</li>
+</ul><h4>Still open</h4><ul>
+<li data-o="team"><span class="k q">Meeting</span><span class="tag" style="--c:#7c3aed">Team decision</span>One list serves 5 fields (RS interpretation; Site geometry location / extent / descriptive type / chronology) but the definitions only cover location and extent. Write the missing descriptions, or split per field?</li>
+<li data-o="def"><span class="tag" style="--c:#4d7c0f">Write definitions</span>Not assessed / Not visible have no definitions; French, Arabic, Portuguese incomplete.</li>
+<li data-o="xlsx"><span class="tag" style="--c:#475569">xlsx master</span>xlsx still spells &quot;Elevée&quot;.</li>
+</ul></div>
+<div class="card" data-owners="def team xlsx"><h3><span class="num">28</span>Recording and verification methods</h3>
+<div class="was">was: Recordingverification method</div>
+<div class="count">Terms: 13 → <b>19</b> <span style="color:#15803d">(+6)</span></div><h4>What changed</h4><ul>
+<li><span class="k d">Decision</span>Added the xlsx &quot;Remote sensing&quot; branch under Verified (5 children: Bing / Google Earth / Aerial photography / Other imagery inspection, OSL dataset).</li>
+<li><span class="k d">Decision</span>Renamed; 6 template fields updated; xlsx tab renamed.</li>
+</ul><h4>Still open</h4><ul>
+<li data-o="team"><span class="k q">Meeting</span><span class="tag" style="--c:#7c3aed">Team decision</span>What is &quot;OSL dataset&quot;? (OpenStreetMap? Optically stimulated luminescence?)</li>
+<li data-o="team"><span class="tag" style="--c:#7c3aed">Team decision</span>One list serves 6 different fields - check every term fits each one.</li>
+<li data-o="def"><span class="tag" style="--c:#4d7c0f">Write definitions</span>No definitions or translations for any term.</li>
+<li data-o="xlsx"><span class="tag" style="--c:#475569">xlsx master</span>Trailing spaces in &quot;Legacy document&quot;, &quot;Legacy map&quot;.</li>
+</ul></div>
+<div class="card" data-owners="def expert team xlsx"><h3><span class="num">29</span>Land use and land cover types</h3>
+<div class="was">was: LULC</div>
+<div class="count">Terms: 46 → <b>46</b></div><h4>What changed</h4><ul>
+<li><span class="k d">Decision</span>Thicket (listed twice in the xlsx) kept as one concept; its two definitions merged.</li>
+<li><span class="k d">Decision</span>Definitions copied from Site descriptive type removed from Residential, Industrial, Mangroves.</li>
+<li><span class="k m">Mechanical</span>4 broken encodings and 2 typos fixed (Deciduous, occupy).</li>
+<li><span class="k d">Decision</span>Renamed (the abbreviation was not self-explanatory); xlsx tab renamed.</li>
+</ul><h4>Still open</h4><ul>
+<li data-o="def"><span class="tag" style="--c:#4d7c0f">Write definitions</span>Dense / Sparse grassy woodland have no definition; French definition of Deciduous or coniferous shrubland is cut off.</li>
+<li data-o="expert"><span class="tag" style="--c:#0e7490">Domain expert</span>Some sources look wrong (built-up and mangrove terms cite a tree-species site).</li>
+<li data-o="team"><span class="tag" style="--c:#7c3aed">Team decision</span>Mixed label style: &quot;Built-up&quot; vs &quot;Built up urban&quot;, &quot;Open Water&quot;.</li>
+<li data-o="xlsx"><span class="tag" style="--c:#475569">xlsx master</span>Thicket twice; old typos.</li>
+</ul></div>
+<div class="card" data-owners="expert team"><h3><span class="num">30</span>Climate zone</h3>
+<div class="count">Terms: 35 → <b>35</b></div><h4>What changed</h4><ul>
+<li><span class="k d">Decision</span>Definitions corrected against the cited source (Peel et al. 2007): 6 contradicted it, Arid / Desert / Steppe were garbled; units added; typos fixed.</li>
+<li><span class="k m">Mechanical</span>Köppen codes: Bwh → BWh etc.; level-2 Dsa → Ds, Dwa → Dw.</li>
+</ul><h4>Still open</h4><ul>
+<li data-o="team"><span class="k q">Meeting</span><span class="tag" style="--c:#7c3aed">Team decision</span>Approve the corrected definitions (full old/new table: Scripts/exports/20261209_30_Climate_zone_corrections.md); then copy them into the xlsx.</li>
+<li data-o="expert"><span class="tag" style="--c:#0e7490">Domain expert</span>Missing codes (A-E, BW, BS, Cs, Cw, Cf, Df); Ds and Dw have no level-3 terms.</li>
+<li data-o="team"><span class="tag" style="--c:#7c3aed">Team decision</span>Name is still singular (plural naming rule).</li>
+</ul></div>
+<div class="card" data-owners="def xlsx"><h3><span class="num">31</span>Measurement types</h3>
+<div class="was">was: Measurement type</div>
+<div class="count">Terms: 4 → <b>5</b> <span style="color:#15803d">(+1)</span></div><h4>What changed</h4><ul>
+<li><span class="k m">Mechanical</span>Typos &quot;Lenght&quot; → Length, &quot;Elevaton&quot; → Elevation (makes the template example valid).</li>
+<li><span class="k d">Decision</span>Added &quot;Other&quot;; renamed to plural.</li>
+</ul><h4>Still open</h4><ul>
+<li data-o="def"><span class="tag" style="--c:#4d7c0f">Write definitions</span>No definitions or French.</li>
+<li data-o="xlsx"><span class="tag" style="--c:#475569">xlsx master</span>xlsx still has the typos; an old open note in the sheet (&quot;alternate in brackets or as a separate...&quot;) is unanswered.</li>
+</ul></div>
+<div class="card" data-owners="def fr team"><h3><span class="num">33</span>Collection, sampling and survey methods</h3>
+<div class="was">was: Collectionsamplingsurvey method</div>
+<div class="count">Terms: 31 → <b>31</b></div><h4>What changed</h4><ul>
+<li><span class="k d">Decision</span>Renamed; template fields updated.</li>
+<li><span class="k m">Mechanical</span>Snowball sampling, detectability, Échantillonnage spelling fixed.</li>
+</ul><h4>Still open</h4><ul>
+<li data-o="team"><span class="tag" style="--c:#7c3aed">Team decision</span>Hierarchy: survey practices (Spot check, Legacy data check, On the fly...) sit under Convenience sampling - the xlsx itself says it is not perfect.</li>
+<li data-o="fr"><span class="tag" style="--c:#1d4ed8">French speaker</span>20 terms without French; several French labels too short (&quot;Aléatoire&quot;, &quot;Systématique&quot;).</li>
+<li data-o="def"><span class="tag" style="--c:#4d7c0f">Write definitions</span>20 terms without definition; one says &quot;combining the three above methods&quot;.</li>
+</ul></div>
+<div class="card" data-owners="def expert"><h3><span class="num">34</span>Imagery dataset types</h3>
+<div class="was">was: Imagery dataset type</div>
+<div class="count">Terms: 18 → <b>23</b> <span style="color:#15803d">(+5)</span></div><h4>What changed</h4><ul>
+<li><span class="k d">Decision</span>Renamed to plural; template field updated; xlsx tab renamed.</li>
+<li><span class="k m">Mechanical</span>&quot;CNES  Airbus&quot; double space fixed.</li>
+<li><span class="k d">Decision</span>Added Aerial photography &gt; Vertical, Oblique, Kite photography, and Maxar under Google Earth Pro (same label as the other Maxar). The xlsx &quot;DO NOT USE&quot; block left out.</li>
+</ul><h4>Still open</h4><ul>
+<li data-o="expert"><span class="k q">Meeting</span><span class="tag" style="--c:#0e7490">Domain expert</span>One list, or two fields (where the imagery was viewed vs which satellite / sensor)? Same provider now sits under two parents.</li>
+<li data-o="expert"><span class="k q">Meeting</span><span class="tag" style="--c:#0e7490">Domain expert</span>What does &quot;Satellite multispectral imagery (generic)&quot; mean - keep or rename?</li>
+<li data-o="expert"><span class="tag" style="--c:#0e7490">Domain expert</span>What to do with the &quot;DO NOT USE&quot; block (Optical, SAR, LiDAR, Thermal...)?</li>
+<li data-o="def"><span class="tag" style="--c:#4d7c0f">Write definitions</span>No definitions at all.</li>
+</ul></div>
+<div class="card" data-owners="expert fr team"><h3><span class="num">35</span>Overall site conditions</h3>
+<div class="was">was: Overall site condition</div>
+<div class="count">Terms: 9 → <b>13</b> <span style="color:#15803d">(+4)</span></div><h4>What changed</h4><ul>
+<li><span class="k d">Decision</span>Added Low (alt Fair), Unknown, Not visible, Uncertain (&quot;Not assessed&quot; not added - &quot;Unassessed&quot; exists).</li>
+<li><span class="k d">Decision</span>French words stored as English alt labels moved to French labels and completed.</li>
+<li><span class="k d">Decision</span>Renamed to plural; Site example &quot;Damaged&quot; → &quot;Moderately damaged&quot;.</li>
+</ul><h4>Still open</h4><ul>
+<li data-o="team"><span class="k q">Meeting</span><span class="tag" style="--c:#7c3aed">Team decision</span>Two scales in one list: damage scale (Intact … Completely destroyed) and state of conservation (Good, Low, Concern, Critical). Keep both, pick one, or split?</li>
+<li data-o="fr"><span class="tag" style="--c:#1d4ed8">French speaker</span>Check the completed French labels; 8 terms without French.</li>
+<li data-o="team"><span class="tag" style="--c:#7c3aed">Team decision</span>&quot;Unassessed&quot; vs &quot;Not assessed&quot; - pick one wording across all vocabs.</li>
+<li data-o="expert"><span class="tag" style="--c:#0e7490">Domain expert</span>Damage thresholds unclear: Partially (-50%), Moderately (+50%) - then Heavily?</li>
+</ul></div>
+<div class="card" data-owners="ar def team xlsx"><h3><span class="num">36</span>Disturbance cause</h3>
+<div class="count">Terms: 187 → <b>189</b> <span style="color:#15803d">(+2)</span></div><h4>What changed</h4><ul>
+<li><span class="k d">Decision</span>Added Not visible, Other, Unknown.</li>
+<li><span class="k d">Decision</span>Misplaced definitions fixed one by one: Lack of planning text moved off Desertification; wrong definitions removed from Irrigation and Burial; duplicate on Lack of military awareness removed.</li>
+<li><span class="k d">Decision</span>Duplicate &quot;Pest Infestation&quot; deleted (&quot;Pest infestation&quot; kept).</li>
+<li><span class="k m">Mechanical</span>14 broken encodings; typos Earth displacement, Subsistence fishing, Tunnelling.</li>
+</ul><h4>Still open</h4><ul>
+<li data-o="team"><span class="k q">Meeting</span><span class="tag" style="--c:#7c3aed">Team decision</span>Flat list of 189 mixing broad and specific causes (Agriculture / Agricultural activities / Cultivation / Ploughing; Flood / Flooding / Inundation…). Group into a hierarchy or merge?</li>
+<li data-o="team"><span class="tag" style="--c:#7c3aed">Team decision</span>&quot;Rain intary&quot; - meaning unclear.</li>
+<li data-o="ar"><span class="tag" style="--c:#b45309">Arabic speaker</span>&quot;Other&quot; Arabic &quot;<bdi dir="rtl">غيرهم</bdi>&quot; means &quot;others (people)&quot;; &quot;<bdi dir="rtl">أخرى</bdi>&quot; would fit.</li>
+<li data-o="def"><span class="tag" style="--c:#4d7c0f">Write definitions</span>130 terms without definition; only 2 French labels.</li>
+<li data-o="xlsx"><span class="tag" style="--c:#475569">xlsx master</span>Duplicate rows (Demolition, Irrigation, Lack of military awareness), mislabelled 2nd &quot;Desertification&quot; row, old typos.</li>
+</ul></div>
+<div class="card" data-owners="def team"><h3><span class="num">37</span>Disturbance frequency</h3>
+<div class="count">Terms: 10 → <b>15</b> <span style="color:#15803d">(+5)</span></div><h4>What changed</h4><ul>
+<li><span class="k d">Decision</span>Added Unclear, Unknown, Not assessed, Uncertain, Not visible.</li>
+<li><span class="k d">Decision</span>&quot;Seasonly&quot; → &quot;Seasonally&quot;.</li>
+</ul><h4>Still open</h4><ul>
+<li data-o="team"><span class="tag" style="--c:#7c3aed">Team decision</span>&quot;Unclear&quot; vs &quot;Uncertain&quot; - keep both? Occasionally / Intermittent infrequent / Intermittent frequent overlap.</li>
+<li data-o="def"><span class="tag" style="--c:#4d7c0f">Write definitions</span>No definitions; no French.</li>
+</ul></div>
+<div class="card" data-owners="def team xlsx"><h3><span class="num">38</span>Disturbance effect</h3>
+<div class="count">Terms: 43 → <b>48</b> <span style="color:#15803d">(+5)</span></div><h4>What changed</h4><ul>
+<li><span class="k d">Decision</span>Added Collapse as its own concept (the cause list keeps its own Collapse) - makes the template example valid.</li>
+<li><span class="k d">Decision</span>Added Unknown, Not assessed, Not visible, Not applicable.</li>
+</ul><h4>Still open</h4><ul>
+<li data-o="def"><span class="tag" style="--c:#4d7c0f">Write definitions</span>No definitions; the xlsx asks for a guide linking causes to effects.</li>
+<li data-o="team"><span class="tag" style="--c:#7c3aed">Team decision</span>Odd alt labels: Material delamination = &quot;removal of archaeological material&quot;; Collapse = &quot;Structural damage-partial&quot;.</li>
+<li data-o="xlsx"><span class="tag" style="--c:#475569">xlsx master</span>Cell A1 overwritten with an unrelated sentence; &quot;Concealing&quot; on the wrong row.</li>
+</ul></div>
+<div class="card" data-owners="fr team xlsx"><h3><span class="num">39</span>Extent of impact</h3>
+<div class="count">Terms: 18 → <b>18</b></div><h4>What changed</h4><ul>
+<li><span class="k m">Mechanical</span>Stray comma removed from Small loss&#x27;s Arabic label; Unknown got the standard definition.</li>
+</ul><h4>Still open</h4><ul>
+<li data-o="team"><span class="tag" style="--c:#7c3aed">Team decision</span>Status terms (Unknown, Not assessed…) only under the qualitative branch - none for a percentage.</li>
+<li data-o="fr"><span class="tag" style="--c:#1d4ed8">French speaker</span>No French at all; percentage terms have no Arabic.</li>
+<li data-o="xlsx"><span class="tag" style="--c:#475569">xlsx master</span>Second branch heading says &quot;qualitative&quot; again (should be &quot;quantitative&quot;).</li>
+</ul></div>
+<div class="card" data-owners="def team"><h3><span class="num">40</span>Severity of impact</h3>
+<div class="count">Terms: 9 → <b>9</b></div><h4>What changed</h4><ul>
+<li><span class="k m">Mechanical</span>Unknown got the standard definition.</li>
+</ul><h4>Still open</h4><ul>
+<li data-o="team"><span class="tag" style="--c:#7c3aed">Team decision</span>One list for &quot;Severity of impact&quot; (happened) and &quot;Threat severity&quot; (future); &quot;No threat&quot; only fits the second.</li>
+<li data-o="def"><span class="tag" style="--c:#4d7c0f">Write definitions</span>No definitions - the ICOMOS impact-assessment scale the xlsx cites could be used.</li>
+</ul></div>
+<div class="card" data-owners="ar def team"><h3><span class="num">41</span>Threat probabilities</h3>
+<div class="was">was: Probability of threat affecting</div>
+<div class="count">Terms: 4 → <b>5</b> <span style="color:#15803d">(+1)</span></div><h4>What changed</h4><ul>
+<li><span class="k d">Decision</span>Added &quot;Not applicable&quot;; its definition (copied from Certainty) reworded for probability.</li>
+<li><span class="k d">Decision</span>Collection name was cut off - renamed to match the templates.</li>
+</ul><h4>Still open</h4><ul>
+<li data-o="ar"><span class="tag" style="--c:#b45309">Arabic speaker</span>Arabic definition of Not applicable still says &quot;certainty&quot;; no Arabic labels for any term.</li>
+<li data-o="team"><span class="tag" style="--c:#7c3aed">Team decision</span>Add Unknown / Not assessed like the other threat lists?</li>
+<li data-o="def"><span class="tag" style="--c:#4d7c0f">Write definitions</span>&quot;Remote&quot; definition is very thin and has no Arabic.</li>
+</ul></div>
+<div class="card" data-owners="fr team xlsx"><h3><span class="num">15</span>Measurement units</h3>
+<div class="count">Terms: 19 → <b>19</b></div><h4>What changed</h4><ul>
+<li><span class="k d">Decision</span>Labels made consistent: Gram (g) … Nanogram (ng); Inch (in), Foot (ft).</li>
+<li><span class="k d">Decision</span>Alt labels added for area units: m2, km2, ft2, mi2, ac.</li>
+<li><span class="k d">Decision</span>Site template examples &quot;Hectare&quot; / &quot;cm&quot; → &quot;Hectare (ha)&quot; / &quot;Centimetre (cm)&quot;.</li>
+</ul><h4>Still open</h4><ul>
+<li data-o="team"><span class="tag" style="--c:#7c3aed">Team decision</span>&quot;Square feet (ft2)&quot; kept plural - change to &quot;Square foot&quot;?</li>
+<li data-o="xlsx"><span class="tag" style="--c:#475569">xlsx master</span>xlsx still has the old labels and the &quot;Nnogram&quot; typo.</li>
+<li data-o="fr"><span class="tag" style="--c:#1d4ed8">French speaker</span>No French or definitions; Arabic abbreviations only on metric length units.</li>
+</ul></div>
+<div class="card hold" data-owners="team"><h3><span class="num">32</span>Administrative area type</h3><div class="count">On hold - not changed</div><h4>Still open</h4><ul><li data-o="team"><span class="k q">Meeting</span><span class="tag" style="--c:#7c3aed">Team decision</span>Not reviewed. Is this vocab needed at all? It sits next to 04 Administrative area level (used by Admin and RS). Keep, merge into 04, or drop the RS field?</li></ul></div>
+</div>
+<h2>Task board</h2><p class="sub">All open items grouped by the skill they need - fill in the owner column when handing them out.</p>
+<table><tr><th>Needs</th><th>Vocabulary</th><th>Task</th><th>Owner</th></tr>
+<tr><td rowspan="27"><span class="tag" style="--c:#7c3aed">Team decision</span><div style="color:var(--mute);font-size:12px;margin-top:4px">27 tasks</div></td><td class="v">22 Activity types</td><td>Remove the now-empty &quot;Activity&quot; collection and its top concept?</td><td class="owner"></td></tr>
+<tr><td class="v">22 Activity types</td><td>Duplicates inside the tree: Strip map and sample ×2, LiDAR survey ×2, Post excavation assessment ×2, Auger survey variants.</td><td class="owner"></td></tr>
+<tr><td class="v">23 Geometry qualifiers</td><td>The list mixes geometry type (Point, Line, Polygon) with what the geometry represents (Centroid, Outer boundary, Core area...). Overlaps: Central point / Centroid; Outer boundary / Boundary line / Official boundary.</td><td class="owner"></td></tr>
+<tr><td class="v">24 Evidence</td><td>&quot;Not visible&quot; reads oddly for a field that records what was seen.</td><td class="owner"></td></tr>
+<tr><td class="v">25 Site shape</td><td>&quot;Point&quot; is a geometry type, not a shape, and duplicates Geometry qualifiers&#x27; Point.</td><td class="owner"></td></tr>
+<tr><td class="v">25 Site shape</td><td>Site template &quot;Site shape&quot; has no Example 2.</td><td class="owner"></td></tr>
+<tr><td class="v">26 Site descriptive type</td><td><span class="k q">Meeting</span>Which definition is canonical: dictionary (Kipfer, Darvill...) or the team&#x27;s own? ~130 terms have both and only the dictionary one is in Arches (e.g. Amphitheatre).</td><td class="owner"></td></tr>
+<tr><td class="v">26 Site descriptive type</td><td>xlsx flags and comments (&quot;on hold&quot;, &quot;not a site type&quot;) were never migrated - e.g. Mine, Mangroves. Should those terms stay?</td><td class="owner"></td></tr>
+<tr><td class="v">27 Certainty</td><td><span class="k q">Meeting</span>One list serves 5 fields (RS interpretation; Site geometry location / extent / descriptive type / chronology) but the definitions only cover location and extent. Write the missing descriptions, or split per field?</td><td class="owner"></td></tr>
+<tr><td class="v">28 Recording and verification methods</td><td><span class="k q">Meeting</span>What is &quot;OSL dataset&quot;? (OpenStreetMap? Optically stimulated luminescence?)</td><td class="owner"></td></tr>
+<tr><td class="v">28 Recording and verification methods</td><td>One list serves 6 different fields - check every term fits each one.</td><td class="owner"></td></tr>
+<tr><td class="v">29 Land use and land cover types</td><td>Mixed label style: &quot;Built-up&quot; vs &quot;Built up urban&quot;, &quot;Open Water&quot;.</td><td class="owner"></td></tr>
+<tr><td class="v">30 Climate zone</td><td><span class="k q">Meeting</span>Approve the corrected definitions (full old/new table: Scripts/exports/20261209_30_Climate_zone_corrections.md); then copy them into the xlsx.</td><td class="owner"></td></tr>
+<tr><td class="v">30 Climate zone</td><td>Name is still singular (plural naming rule).</td><td class="owner"></td></tr>
+<tr><td class="v">33 Collection, sampling and survey methods</td><td>Hierarchy: survey practices (Spot check, Legacy data check, On the fly...) sit under Convenience sampling - the xlsx itself says it is not perfect.</td><td class="owner"></td></tr>
+<tr><td class="v">35 Overall site conditions</td><td><span class="k q">Meeting</span>Two scales in one list: damage scale (Intact … Completely destroyed) and state of conservation (Good, Low, Concern, Critical). Keep both, pick one, or split?</td><td class="owner"></td></tr>
+<tr><td class="v">35 Overall site conditions</td><td>&quot;Unassessed&quot; vs &quot;Not assessed&quot; - pick one wording across all vocabs.</td><td class="owner"></td></tr>
+<tr><td class="v">36 Disturbance cause</td><td><span class="k q">Meeting</span>Flat list of 189 mixing broad and specific causes (Agriculture / Agricultural activities / Cultivation / Ploughing; Flood / Flooding / Inundation…). Group into a hierarchy or merge?</td><td class="owner"></td></tr>
+<tr><td class="v">36 Disturbance cause</td><td>&quot;Rain intary&quot; - meaning unclear.</td><td class="owner"></td></tr>
+<tr><td class="v">37 Disturbance frequency</td><td>&quot;Unclear&quot; vs &quot;Uncertain&quot; - keep both? Occasionally / Intermittent infrequent / Intermittent frequent overlap.</td><td class="owner"></td></tr>
+<tr><td class="v">38 Disturbance effect</td><td>Odd alt labels: Material delamination = &quot;removal of archaeological material&quot;; Collapse = &quot;Structural damage-partial&quot;.</td><td class="owner"></td></tr>
+<tr><td class="v">39 Extent of impact</td><td>Status terms (Unknown, Not assessed…) only under the qualitative branch - none for a percentage.</td><td class="owner"></td></tr>
+<tr><td class="v">40 Severity of impact</td><td>One list for &quot;Severity of impact&quot; (happened) and &quot;Threat severity&quot; (future); &quot;No threat&quot; only fits the second.</td><td class="owner"></td></tr>
+<tr><td class="v">41 Threat probabilities</td><td>Add Unknown / Not assessed like the other threat lists?</td><td class="owner"></td></tr>
+<tr><td class="v">15 Measurement units</td><td>&quot;Square feet (ft2)&quot; kept plural - change to &quot;Square foot&quot;?</td><td class="owner"></td></tr>
+<tr><td class="v">32 Administrative area type</td><td><span class="k q">Meeting</span>Not reviewed. Is this vocab needed at all? It sits next to 04 Administrative area level (used by Admin and RS). Keep, merge into 04, or drop the RS field?</td><td class="owner"></td></tr>
+<tr><td class="v">All vocabularies</td><td>Status terms differ between vocabs: Unclear vs Uncertain, Unassessed vs Not assessed, which lists get Not applicable. Agree one set.</td><td class="owner"></td></tr>
+<tr><td rowspan="7"><span class="tag" style="--c:#0e7490">Domain expert</span><div style="color:var(--mute);font-size:12px;margin-top:4px">7 tasks</div></td><td class="v">22 Activity types</td><td>Check corrected labels: Convolutional neural network (CNN), FLANN-based matcher, GoogLeNet. Vague labels: Distribution, Statistical, Indices, Filters. Reinforcement learning sits under Unsupervised learning.</td><td class="owner"></td></tr>
+<tr><td class="v">29 Land use and land cover types</td><td>Some sources look wrong (built-up and mangrove terms cite a tree-species site).</td><td class="owner"></td></tr>
+<tr><td class="v">30 Climate zone</td><td>Missing codes (A-E, BW, BS, Cs, Cw, Cf, Df); Ds and Dw have no level-3 terms.</td><td class="owner"></td></tr>
+<tr><td class="v">34 Imagery dataset types</td><td><span class="k q">Meeting</span>One list, or two fields (where the imagery was viewed vs which satellite / sensor)? Same provider now sits under two parents.</td><td class="owner"></td></tr>
+<tr><td class="v">34 Imagery dataset types</td><td><span class="k q">Meeting</span>What does &quot;Satellite multispectral imagery (generic)&quot; mean - keep or rename?</td><td class="owner"></td></tr>
+<tr><td class="v">34 Imagery dataset types</td><td>What to do with the &quot;DO NOT USE&quot; block (Optical, SAR, LiDAR, Thermal...)?</td><td class="owner"></td></tr>
+<tr><td class="v">35 Overall site conditions</td><td>Damage thresholds unclear: Partially (-50%), Moderately (+50%) - then Heavily?</td><td class="owner"></td></tr>
+<tr><td rowspan="4"><span class="tag" style="--c:#b45309">Arabic speaker</span><div style="color:var(--mute);font-size:12px;margin-top:4px">4 tasks</div></td><td class="v">24 Evidence</td><td>Arabic label of &quot;Vegetation type/mark/pattern&quot; means &quot;surface pattern&quot; - copied from the wrong row?</td><td class="owner"></td></tr>
+<tr><td class="v">25 Site shape</td><td>Semi-circular and Sub-circular share the same Arabic label &quot;<bdi dir="rtl">شبه دائري</bdi>&quot;.</td><td class="owner"></td></tr>
+<tr><td class="v">36 Disturbance cause</td><td>&quot;Other&quot; Arabic &quot;<bdi dir="rtl">غيرهم</bdi>&quot; means &quot;others (people)&quot;; &quot;<bdi dir="rtl">أخرى</bdi>&quot; would fit.</td><td class="owner"></td></tr>
+<tr><td class="v">41 Threat probabilities</td><td>Arabic definition of Not applicable still says &quot;certainty&quot;; no Arabic labels for any term.</td><td class="owner"></td></tr>
+<tr><td rowspan="7"><span class="tag" style="--c:#1d4ed8">French speaker</span><div style="color:var(--mute);font-size:12px;margin-top:4px">7 tasks</div></td><td class="v">23 Geometry qualifiers</td><td>8 French labels missing.</td><td class="owner"></td></tr>
+<tr><td class="v">25 Site shape</td><td>No French labels or definitions.</td><td class="owner"></td></tr>
+<tr><td class="v">26 Site descriptive type</td><td>316 terms without French; no Arabic or Portuguese.</td><td class="owner"></td></tr>
+<tr><td class="v">33 Collection, sampling and survey methods</td><td>20 terms without French; several French labels too short (&quot;Aléatoire&quot;, &quot;Systématique&quot;).</td><td class="owner"></td></tr>
+<tr><td class="v">35 Overall site conditions</td><td>Check the completed French labels; 8 terms without French.</td><td class="owner"></td></tr>
+<tr><td class="v">39 Extent of impact</td><td>No French at all; percentage terms have no Arabic.</td><td class="owner"></td></tr>
+<tr><td class="v">15 Measurement units</td><td>No French or definitions; Arabic abbreviations only on metric length units.</td><td class="owner"></td></tr>
+<tr><td rowspan="15"><span class="tag" style="--c:#4d7c0f">Write definitions</span><div style="color:var(--mute);font-size:12px;margin-top:4px">15 tasks</div></td><td class="v">22 Activity types</td><td>None of the 220 terms has a definition.</td><td class="owner"></td></tr>
+<tr><td class="v">23 Geometry qualifiers</td><td>12 of 13 terms have no definition.</td><td class="owner"></td></tr>
+<tr><td class="v">24 Evidence</td><td>Status terms have no definitions; no French labels.</td><td class="owner"></td></tr>
+<tr><td class="v">26 Site descriptive type</td><td>153 terms have no definition in any source.</td><td class="owner"></td></tr>
+<tr><td class="v">27 Certainty</td><td>Not assessed / Not visible have no definitions; French, Arabic, Portuguese incomplete.</td><td class="owner"></td></tr>
+<tr><td class="v">28 Recording and verification methods</td><td>No definitions or translations for any term.</td><td class="owner"></td></tr>
+<tr><td class="v">29 Land use and land cover types</td><td>Dense / Sparse grassy woodland have no definition; French definition of Deciduous or coniferous shrubland is cut off.</td><td class="owner"></td></tr>
+<tr><td class="v">31 Measurement types</td><td>No definitions or French.</td><td class="owner"></td></tr>
+<tr><td class="v">33 Collection, sampling and survey methods</td><td>20 terms without definition; one says &quot;combining the three above methods&quot;.</td><td class="owner"></td></tr>
+<tr><td class="v">34 Imagery dataset types</td><td>No definitions at all.</td><td class="owner"></td></tr>
+<tr><td class="v">36 Disturbance cause</td><td>130 terms without definition; only 2 French labels.</td><td class="owner"></td></tr>
+<tr><td class="v">37 Disturbance frequency</td><td>No definitions; no French.</td><td class="owner"></td></tr>
+<tr><td class="v">38 Disturbance effect</td><td>No definitions; the xlsx asks for a guide linking causes to effects.</td><td class="owner"></td></tr>
+<tr><td class="v">40 Severity of impact</td><td>No definitions - the ICOMOS impact-assessment scale the xlsx cites could be used.</td><td class="owner"></td></tr>
+<tr><td class="v">41 Threat probabilities</td><td>&quot;Remote&quot; definition is very thin and has no Arabic.</td><td class="owner"></td></tr>
+<tr><td rowspan="11"><span class="tag" style="--c:#475569">xlsx master</span><div style="color:var(--mute);font-size:12px;margin-top:4px">11 tasks</div></td><td class="v">22 Activity types</td><td>xlsx still has the old spellings and lacks 16 Arches-only terms.</td><td class="owner"></td></tr>
+<tr><td class="v">26 Site descriptive type</td><td>&quot;Boulder burial&quot; listed twice.</td><td class="owner"></td></tr>
+<tr><td class="v">27 Certainty</td><td>xlsx still spells &quot;Elevée&quot;.</td><td class="owner"></td></tr>
+<tr><td class="v">28 Recording and verification methods</td><td>Trailing spaces in &quot;Legacy document&quot;, &quot;Legacy map&quot;.</td><td class="owner"></td></tr>
+<tr><td class="v">29 Land use and land cover types</td><td>Thicket twice; old typos.</td><td class="owner"></td></tr>
+<tr><td class="v">31 Measurement types</td><td>xlsx still has the typos; an old open note in the sheet (&quot;alternate in brackets or as a separate...&quot;) is unanswered.</td><td class="owner"></td></tr>
+<tr><td class="v">36 Disturbance cause</td><td>Duplicate rows (Demolition, Irrigation, Lack of military awareness), mislabelled 2nd &quot;Desertification&quot; row, old typos.</td><td class="owner"></td></tr>
+<tr><td class="v">38 Disturbance effect</td><td>Cell A1 overwritten with an unrelated sentence; &quot;Concealing&quot; on the wrong row.</td><td class="owner"></td></tr>
+<tr><td class="v">39 Extent of impact</td><td>Second branch heading says &quot;qualitative&quot; again (should be &quot;quantitative&quot;).</td><td class="owner"></td></tr>
+<tr><td class="v">15 Measurement units</td><td>xlsx still has the old labels and the &quot;Nnogram&quot; typo.</td><td class="owner"></td></tr>
+<tr><td class="v">All vocabularies</td><td>Bring the xlsx master in line with the xml for 15, 22, 27, 29, 30, 31, 33, 36, 37, 38, 39, 41 (typos and labels fixed only in the xml).</td><td class="owner"></td></tr>
+<tr><td rowspan="2"><span class="tag" style="--c:#be123c">Arches</span><div style="color:var(--mute);font-size:12px;margin-top:4px">2 tasks</div></td><td class="v">All vocabularies</td><td>Before re-import: check that no Arches record uses the deleted &quot;Pest Infestation&quot; concept (4112c95c-5c3d-4b5b-9e1c-4372d3b13a26).</td><td class="owner"></td></tr>
+<tr><td class="v">All vocabularies</td><td>Re-import both xml files (thesauri + collections) - none of the changes above are in the running Arches yet.</td><td class="owner"></td></tr>
+</table>
+<h2>Before the next Arches import</h2><ul class="card" style="display:block"><li><span class="tag" style="--c:#be123c">Arches</span>Before re-import: check that no Arches record uses the deleted &quot;Pest Infestation&quot; concept (4112c95c-5c3d-4b5b-9e1c-4372d3b13a26).</li><li><span class="tag" style="--c:#be123c">Arches</span>Re-import both xml files (thesauri + collections) - none of the changes above are in the running Arches yet.</li></ul>
+<footer>Details per change (ids, exact old/new text): Thesaurus/CV_Change_Log.md. Open items with full context: Thesaurus/CV_Task_List.md (CV-32 to CV-53). Generated 2026-12-09.</footer>
+<script>
+document.getElementById('f').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+document.querySelectorAll('#f button').forEach(x=>x.classList.toggle('on',x===b));const o=b.dataset.o;
+document.querySelectorAll('#cards .card').forEach(c=>{c.style.display=(o==='all'||c.dataset.owners.split(' ').includes(o))?'':'none';
+c.querySelectorAll('li[data-o]').forEach(li=>li.style.opacity=(o==='all'||li.dataset.o===o)?1:.35)})});
+</script></main></body></html>
