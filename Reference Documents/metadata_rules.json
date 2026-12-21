@@ -8,7 +8,9 @@
   "input_instructions": {
     "Concept-list": "Please write the term exactly as recorded in the \"{collection}\" controlled vocabulary.",
     "String": "Please enter the information as free text.",
-    "Resource-Instance-List": "Please write the MAEASaM ID of the relevant record from the \"{collection}\" resource instance.",
+    "Resource-Instance-List": "Please write the name exactly as it is recorded in \"{collection}\", or its MAEASaM ID if you know it. Separate multiple values with a semicolon (;).",
+    "Resource-Instance-List: Information (rm)": "Please write the source as \"Author, Title, Year\", with the title exactly as it is recorded in \"{collection}\" (e.g. Edwards and Osman, Mahas survey 1990, 2024), or its MAEASaM ID if you know it. Separate multiple values with a semicolon (;).",
+    "Resource-Instance-List: Site (rm)": "Please write the MAEASaM ID of the related site (e.g. SITE-BWA-00000003). If the ID is not known, write the site name exactly as it is recorded in \"{collection}\". Separate multiple values with a semicolon (;).",
     "Date": "Please enter the date in ISO format (YYYY-MM-DD).",
     "EDTF": "Please enter the date using the Extended Date/Time Format (EDTF) standard. See the EDTF specification for guidance: https://www.loc.gov/standards/datetime/ Note: avoid the combined uncertain+approximate qualifier (%) - a known Arches issue currently drops it on save (see known_issues below). The single '?' (uncertain) and '~' (approximate) qualifiers work correctly.",
     "Boolean": "Please enter either \"Yes\" or \"No\" as the value.",
@@ -86,6 +88,16 @@
     "In the Collection row, if the relationship is to a controlled vocabulary (Concept-list data type), write it as \"Name of Vocab (cv)\", e.g. \"Resource Type (cv)\".",
     "In the Collection row, if the relationship is to a resource model (Resource-Instance-List data type), write it as \"Name of Model (rm)\", e.g. \"Actor (rm)\".",
     "If the data type is neither Concept-list nor Resource-Instance-List, the Collection cell is not applicable — write \"N/A\" rather than leaving it blank."
+  ],
+
+  "related_record_entry_rules": [
+    "Decided by the user 2026-12-18. Templates are written for the person filling in the form: related records are entered by name, and the ingest pipeline converts names to ResourceIDs (see Data_Ingestion_Workflow.md, 'Relations by natural key, not UUID'). A MAEASaM ID is always accepted too.",
+    "What counts as the name: Actor = Name; Chronology = Chronology name value; Information = \"Author, Title, Year\" (see the source format rule below); Site = MAEASaM ID, with the name exactly as recorded accepted when the ID is not known (site names repeat - 21 repeated names in the 2026-10-13 demo export - and contributors assign the Site IDs themselves, so they know them); Map = Map name; Media = Title; Administrative = Administrative area name plus the parent unit or country (names repeat); Grid = SASES code.",
+    "Examples for these fields show the name exactly as it is written in the related record, not the ID.",
+    "Source format (decided 2026-12-18): \"Author, Title, Year\". One author: surname; two: \"Surname and Surname\"; three or more: \"Surname et al.\"; organisation: its full name; no year: \"n.d.\". The title is written in full. Checked on Datasets/20260910_InfoDefault.csv: all 658 records are distinguishable this way, while title alone or author and year alone are not.",
+    "Multiple values are separated with a semicolon, because names can contain commas.",
+    "The pipeline converts only exact, single matches. Names with no match or more than one match go to a check list; they are never guessed.",
+    "Rolled out model by model. Templates not yet updated still have the older 'Please write the MAEASaM ID ...' text (see Task_List.md)."
   ],
 
   "operational_info_rules": [

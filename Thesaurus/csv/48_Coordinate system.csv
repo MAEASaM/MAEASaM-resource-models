@@ -1,0 +1,4 @@
+Term ID,Parent Term ID,Term (En),Term (Fr),Term (Ar),Term (Pt),Alt Label(s) (En),Definition (En),Definition (Fr),Definition (Ar),Definition (Pt),Source (En),Status
+460f2a1d-4f8d-4a15-bfc0-2443000aaaab,,"Cartesian 2D. Axes: easting, northing (E,N). Orientations: east, north. UoM: meters",,,,,,,,,,
+7c476ab9-5206-41cd-8cdf-0e8e4a0232f4,,"Ellipsoidal 2D. Axes: latitude, longitude. Orientations: north, east. UoM: degree",,,,,,,,,,
+638bcc26-fa43-4c1d-9f51-2dbb11fd265f,,"Ellipsoidal 2D. Axes: latitude, longitude. Orientations: north, east. UoM: DMS",,,,,,,,,,

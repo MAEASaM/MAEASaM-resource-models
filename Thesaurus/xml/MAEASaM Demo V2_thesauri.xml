@@ -73,6 +73,7 @@
     </skos:inScheme>
     <dcterms:identifier xml:lang="en">{"id": "80f7b5e7-805c-48b5-ac75-cf6201108ad4", "value": "http://localhost:8000/9fba45d6-d8de-452a-be69-3e775b8bd753"}</dcterms:identifier>
     <skos:prefLabel xml:lang="en">{"id": "c0438096-b44f-4f2d-af42-a82d495953c2", "value": "Researcher ID"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">{"id": "09dc8a5b-2266-4f9c-8575-4e4d35bb8590", "value": "Identifiant de chercheur"}</skos:prefLabel>
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/5b5a626e-09b1-476a-9859-bd5b84b02ec6">
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
@@ -1685,7 +1686,7 @@
   <skos:Concept rdf:about="http://localhost:8000/0161b4d9-6437-4443-b76e-312d36413882">
     <skos:prefLabel xml:lang="en">{"id": "b8eae97f-cb34-4d7c-b91d-d4ee6d9b3a82", "value": "Stagnosols"}</skos:prefLabel>
     <dcterms:identifier xml:lang="en">{"id": "b850741e-4d96-4787-9e85-a597e0ecf232", "value": "http://localhost:8000/0161b4d9-6437-4443-b76e-312d36413882"}</dcterms:identifier>
-    <skos:scopeNote xml:lang="en">{"id": "9f4773cb-e09f-40e5-9b7b-8d28db431464", "value": "{\"id\": \"31b2fec0-7b55-4c97-b3ea-0bbe4d8e0cd3\", \"value\": \"Stagnosols are soils with a perched water table, \noften caused by the presence of an impermeable \nbarrier deep in the soil. Perched water tables lead \nto temporary water logging and the mobilisation of \niron and/or manganese. This process gives rise to a \ncharacteristic colour pattern; aggregate surfaces are \nbleached and depleted of iron whereas the centres \nare enriched showing brown to orange colours. \nA common name in many national classification \nsystems is pseudogley. They have been recorded in \nC\u00f4te d'Ivoire, Central African Republic and Chad.\"}"}</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">{"id": "9f4773cb-e09f-40e5-9b7b-8d28db431464", "value": "Stagnosols are soils with a perched water table, \noften caused by the presence of an impermeable \nbarrier deep in the soil. Perched water tables lead \nto temporary water logging and the mobilisation of \niron and/or manganese. This process gives rise to a \ncharacteristic colour pattern; aggregate surfaces are \nbleached and depleted of iron whereas the centres \nare enriched showing brown to orange colours. \nA common name in many national classification \nsystems is pseudogley. They have been recorded in \nC\u00f4te d'Ivoire, Central African Republic and Chad."}</skos:scopeNote>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/082af19b-fc93-4560-8236-4556479f545a">
@@ -1802,7 +1803,7 @@
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
     <dcterms:identifier xml:lang="en">{"id": "9eacd8bc-95c5-4e78-aade-3ce112aaff70", "value": "http://localhost:8000/ad350e32-2c0f-424c-9a0c-d2b6991d3ecc"}</dcterms:identifier>
     <skos:prefLabel xml:lang="en">{"id": "6dc829b7-b02e-4d9a-8629-cfba697fb5a3", "value": "Well"}</skos:prefLabel>
-    <skos:scopeNote xml:lang="en">{"id": "a2f07288-6ec9-4b7b-85a2-84ae653fe6ff", "value": "{\"id\": \"4d889875-abed-4148-b421-bd69e95a1e4f\", \"value\": \"A pit or hole sunk into the earth to reach a supplyA pit or hole sunk into the earth to reach a supply\n of water.\"}"}</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">{"id": "a2f07288-6ec9-4b7b-85a2-84ae653fe6ff", "value": "A pit or hole sunk into the earth to reach a supplyA pit or hole sunk into the earth to reach a supply\n of water."}</skos:scopeNote>
     <skos:scopeNote xml:lang="fr">{"id": "cf0787da-eaed-426a-a216-1e3ea58cc76c", "value": "Un puits ou un trou creus\u00e9 dans la terre pour atteindre une r\u00e9serve d'eau."}</skos:scopeNote>
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/dfe0e506-0337-43e6-84c5-67e3b62c8616">
@@ -13709,7 +13710,13 @@
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
       </skos:Concept>
     </skos:narrower>
-    <skos:prefLabel xml:lang="en">{"id": "06bd64af-d16d-426a-821f-3b6052b26d0d", "value": "Materialobject type"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">{"id": "06bd64af-d16d-426a-821f-3b6052b26d0d", "value": "Material/object type"}</skos:prefLabel>
+    <skos:narrower rdf:resource="http://localhost:8000/d150a4ac-0d98-49cf-bdf4-67ee77ee66af"/>
+    <skos:narrower rdf:resource="http://localhost:8000/4e8f6fff-9c33-44b3-b90e-325f18a70060"/>
+    <skos:narrower rdf:resource="http://localhost:8000/e34710a6-6c68-47ae-b48c-924254f3b758"/>
+    <skos:narrower rdf:resource="http://localhost:8000/9bcaaaf8-4bab-4ec6-88bd-6f60894a67ab"/>
+    <skos:narrower rdf:resource="http://localhost:8000/7557a8b2-abfa-4ef2-8bbe-ea8d2e61bd0c"/>
+    <skos:narrower rdf:resource="http://localhost:8000/2d053fc4-0919-4f82-ab91-89fc10a8fc06"/>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/c6124f46-a477-45fc-b190-479260143411">
         <skos:altLabel xml:lang="en">{"id": "08e07c92-9cc4-43e0-b801-cff7ee7044b6", "value": "Collars"}</skos:altLabel>
@@ -14073,10 +14080,10 @@
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/12c3c112-f97a-49ef-a408-72c2f3d51f01">
         <skos:prefLabel xml:lang="en">{"id": "87cf589e-58f9-417f-96fc-2c856e902e83", "value": "Mine"}</skos:prefLabel>
-        <skos:scopeNote xml:lang="en">{"id": "ae1726d3-10b2-4201-afb4-b46d04fc6695", "value": "{\"id\": \"414c73df-f39f-49af-aad2-8c757f5b5162\", \"value\": \"mine [MC].\n Any kind of excavation into the ground for the purpose of extracting\n some kind of raw material such as stone, metal ore, coal, or flint. The\n simplest mines are basically pits sunk into the ground to find or follow\n outcrops of the desired material; these can be described as open\u2013cast mines\n . Lines of shallow extraction pits following surface outcrops of metal ore\n are known as rakes . Deeper, rather cylindrical holes may be described as\n simple shaft mines . Examples where the shaft is expanded at the bottom to\n maximize the area available for extracting a particular layer of material are\n known as bell pits . Shafts that provide access to a series of galleries that\n follow seams of material underground are known as galleried shaft mines .\n Pits that run horizontally into a hill slope or cliff following material into the\n slope are known as adits or drift mines . The techniques of mining\n developed steadily from Neolithic times onwards in most parts of the world,\n the use of fire-setting and stone mauls being the commonest way of\n extracting hard rocks until hardened iron or steel tools became available in later medieval times. The use of drills and explosives appears from the 18th century ad. In prehistoric times, soft rock such as gravel or chalk was\n excavated using bone and antler tools and stone and flint axes. The\n archaeology of mines and mining is often rather complicated because as\n well as the underground elements (which are often well preserved) there\n will be surface structures including spoil heaps, processing areas, working\n floors, a range of shelters and facilities, drainage works, and perhaps\n aqueducts, leats, reservoirs, and other water management works where\n water power was used or where material removed from the mine itself\n needed to be washed.\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "ae1726d3-10b2-4201-afb4-b46d04fc6695", "value": "mine [MC].\n Any kind of excavation into the ground for the purpose of extracting\n some kind of raw material such as stone, metal ore, coal, or flint. The\n simplest mines are basically pits sunk into the ground to find or follow\n outcrops of the desired material; these can be described as open\u2013cast mines\n . Lines of shallow extraction pits following surface outcrops of metal ore\n are known as rakes . Deeper, rather cylindrical holes may be described as\n simple shaft mines . Examples where the shaft is expanded at the bottom to\n maximize the area available for extracting a particular layer of material are\n known as bell pits . Shafts that provide access to a series of galleries that\n follow seams of material underground are known as galleried shaft mines .\n Pits that run horizontally into a hill slope or cliff following material into the\n slope are known as adits or drift mines . The techniques of mining\n developed steadily from Neolithic times onwards in most parts of the world,\n the use of fire-setting and stone mauls being the commonest way of\n extracting hard rocks until hardened iron or steel tools became available in later medieval times. The use of drills and explosives appears from the 18th century ad. In prehistoric times, soft rock such as gravel or chalk was\n excavated using bone and antler tools and stone and flint axes. The\n archaeology of mines and mining is often rather complicated because as\n well as the underground elements (which are often well preserved) there\n will be surface structures including spoil heaps, processing areas, working\n floors, a range of shelters and facilities, drainage works, and perhaps\n aqueducts, leats, reservoirs, and other water management works where\n water power was used or where material removed from the mine itself\n needed to be washed."}</skos:scopeNote>
         <skos:altLabel xml:lang="en">{"id": "e530fa2c-8702-4929-b349-2711e4319fda", "value": "Mines"}</skos:altLabel>
         <dcterms:identifier xml:lang="en">{"id": "0ab0acd4-7a79-4c7a-ac57-1bc2d226867b", "value": "http://localhost:8000/12c3c112-f97a-49ef-a408-72c2f3d51f01"}</dcterms:identifier>
-        <skos:scopeNote xml:lang="fr">{"id": "a4171b54-655b-495c-9e0a-a2505b21645d", "value": "{\"id\": \"6f32022c-077f-4f93-bbda-c54f1e0d9e1f\", \"value\": \"mine [MC].\n Tout type d'excavation dans le sol dans le but d'extraire une mati\u00e8re premi\u00e8re telle que la pierre, le minerai m\u00e9tallique, le charbon ou le silex. Les mines les plus simples sont essentiellement des puits creus\u00e9s dans le sol pour trouver ou suivre des affleurements du mat\u00e9riau d\u00e9sir\u00e9 ; elles peuvent \u00eatre d\u00e9crites comme des mines \u00e0 ciel ouvert. Les lignes de puits d'extraction peu profonds qui suivent les affleurements de minerai m\u00e9tallique sont appel\u00e9es r\u00e2teaux/andaineur. Les trous plus profonds et plut\u00f4t cylindriques peuvent \u00eatre d\u00e9crits comme des mines \u00e0 puits simple. Les exemples o\u00f9 le puits est \u00e9largi au fond pour maximiser la surface disponible pour l'extraction d'une couche particuli\u00e8re de mat\u00e9riau sont connus sous le nom de puits en cloche. Les puits qui donnent acc\u00e8s \u00e0 une s\u00e9rie de galeries qui suivent des filons de mat\u00e9riaux souterrains sont connus sous le nom de mines \u00e0 puits en galerie. Les puits qui s'enfoncent horizontalement dans la pente d'une colline ou d'une falaise en suivant le mat\u00e9riau dans la pente sont appel\u00e9s adits ou drift. Les techniques d'exploitation mini\u00e8re se sont d\u00e9velopp\u00e9es r\u00e9guli\u00e8rement \u00e0 partir de l'\u00e9poque n\u00e9olithique dans la plupart des r\u00e9gions du monde, l'utilisation de l'allumage du feu et des maillots de pierre \u00e9tant le moyen le plus commun pour extraire les roches dures jusqu'\u00e0 ce que des outils en fer ou en acier durci soient disponibles \u00e0 la fin de l'\u00e9poque m\u00e9di\u00e9vale. L'utilisation de forets et d'explosifs appara\u00eet \u00e0 partir du 18e si\u00e8cle. \u00c0 l'\u00e9poque pr\u00e9historique, les roches tendres telles que le gravier ou la craie \u00e9taient extraites \u00e0 l'aide d'outils en os et en bois de cerf et de haches en pierre et en silex. L'arch\u00e9ologie des mines et de l'exploitation mini\u00e8re est souvent assez compliqu\u00e9e car, en plus des \u00e9l\u00e9ments souterrains (qui sont souvent bien pr\u00e9serv\u00e9s), il y aura des structures de surface, y compris des terrils, des zones de traitement, des \u00e9tages de travail, une s\u00e9rie d'abris et d'installations, des ouvrages de drainage, et peut-\u00eatre des aqueducs, des foss\u00e9s, des r\u00e9servoirs et d'autres ouvrages de gestion de l'eau lorsque l'\u00e9nergie hydraulique \u00e9tait utilis\u00e9e ou lorsque les mat\u00e9riaux extraits de la mine devaient \u00eatre lav\u00e9s.\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="fr">{"id": "a4171b54-655b-495c-9e0a-a2505b21645d", "value": "mine [MC].\n Tout type d'excavation dans le sol dans le but d'extraire une mati\u00e8re premi\u00e8re telle que la pierre, le minerai m\u00e9tallique, le charbon ou le silex. Les mines les plus simples sont essentiellement des puits creus\u00e9s dans le sol pour trouver ou suivre des affleurements du mat\u00e9riau d\u00e9sir\u00e9 ; elles peuvent \u00eatre d\u00e9crites comme des mines \u00e0 ciel ouvert. Les lignes de puits d'extraction peu profonds qui suivent les affleurements de minerai m\u00e9tallique sont appel\u00e9es r\u00e2teaux/andaineur. Les trous plus profonds et plut\u00f4t cylindriques peuvent \u00eatre d\u00e9crits comme des mines \u00e0 puits simple. Les exemples o\u00f9 le puits est \u00e9largi au fond pour maximiser la surface disponible pour l'extraction d'une couche particuli\u00e8re de mat\u00e9riau sont connus sous le nom de puits en cloche. Les puits qui donnent acc\u00e8s \u00e0 une s\u00e9rie de galeries qui suivent des filons de mat\u00e9riaux souterrains sont connus sous le nom de mines \u00e0 puits en galerie. Les puits qui s'enfoncent horizontalement dans la pente d'une colline ou d'une falaise en suivant le mat\u00e9riau dans la pente sont appel\u00e9s adits ou drift. Les techniques d'exploitation mini\u00e8re se sont d\u00e9velopp\u00e9es r\u00e9guli\u00e8rement \u00e0 partir de l'\u00e9poque n\u00e9olithique dans la plupart des r\u00e9gions du monde, l'utilisation de l'allumage du feu et des maillots de pierre \u00e9tant le moyen le plus commun pour extraire les roches dures jusqu'\u00e0 ce que des outils en fer ou en acier durci soient disponibles \u00e0 la fin de l'\u00e9poque m\u00e9di\u00e9vale. L'utilisation de forets et d'explosifs appara\u00eet \u00e0 partir du 18e si\u00e8cle. \u00c0 l'\u00e9poque pr\u00e9historique, les roches tendres telles que le gravier ou la craie \u00e9taient extraites \u00e0 l'aide d'outils en os et en bois de cerf et de haches en pierre et en silex. L'arch\u00e9ologie des mines et de l'exploitation mini\u00e8re est souvent assez compliqu\u00e9e car, en plus des \u00e9l\u00e9ments souterrains (qui sont souvent bien pr\u00e9serv\u00e9s), il y aura des structures de surface, y compris des terrils, des zones de traitement, des \u00e9tages de travail, une s\u00e9rie d'abris et d'installations, des ouvrages de drainage, et peut-\u00eatre des aqueducs, des foss\u00e9s, des r\u00e9servoirs et d'autres ouvrages de gestion de l'eau lorsque l'\u00e9nergie hydraulique \u00e9tait utilis\u00e9e ou lorsque les mat\u00e9riaux extraits de la mine devaient \u00eatre lav\u00e9s."}</skos:scopeNote>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
       </skos:Concept>
     </skos:narrower>
@@ -16429,7 +16436,7 @@
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/fa503be6-558a-4f12-af37-05cf5ad5611b">
         <dcterms:identifier xml:lang="en">{"id": "5a22bba0-535e-41bc-9cb8-34d44749444b", "value": "http://localhost:8000/fa503be6-558a-4f12-af37-05cf5ad5611b"}</dcterms:identifier>
-        <skos:prefLabel xml:lang="en">{"id": "49122df9-9e1f-45cd-868f-a11354e51cb4", "value": "Wall feature (stone) mud)"}</skos:prefLabel>
+        <skos:prefLabel xml:lang="en">{"id": "49122df9-9e1f-45cd-868f-a11354e51cb4", "value": "Wall feature (stone, mud)"}</skos:prefLabel>
         <skos:altLabel xml:lang="en">{"id": "6a17282c-d040-4fa7-a235-5e9ede77ebd0", "value": "Wall features (stone, mud)"}</skos:altLabel>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
       </skos:Concept>
@@ -17885,11 +17892,11 @@
     </skos:narrower>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/5bb65500-9e5a-4604-82ad-2405b317005f">
-        <skos:scopeNote xml:lang="en">{"id": "392c0db9-adf7-4637-bc90-5c48a0da83f8", "value": "{\"id\": \"77b3c0f0-de8b-4ae4-8819-8b1092083ad3\", \"value\": \"Metallurgical Analysis\n Category: Technique\n Definition: The study of metals. Metal artifacts and the\n tools or waste products of their manufacture are examinedto reconstruct manufacturing processes, the source of raw\n materials, and the usage. This may be done by the various\n techniques of chemical analysis, or may involve metallo-\n graphic examination under a microscope. In the case of\n copper, bronze, and other nonferrous metals, such analysis\n may yield information about alloys, casting, cold-working,\n and annealing. For iron and steel, there may be informa-\n tion about forging, carburization, quenching, and\n tempering.\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "392c0db9-adf7-4637-bc90-5c48a0da83f8", "value": "Metallurgical Analysis\n Category: Technique\n Definition: The study of metals. Metal artifacts and the\n tools or waste products of their manufacture are examinedto reconstruct manufacturing processes, the source of raw\n materials, and the usage. This may be done by the various\n techniques of chemical analysis, or may involve metallo-\n graphic examination under a microscope. In the case of\n copper, bronze, and other nonferrous metals, such analysis\n may yield information about alloys, casting, cold-working,\n and annealing. For iron and steel, there may be informa-\n tion about forging, carburization, quenching, and\n tempering."}</skos:scopeNote>
         <dcterms:identifier xml:lang="en">{"id": "1dafac24-9693-4bf3-9677-2f60b3dcf53e", "value": "http://localhost:8000/5bb65500-9e5a-4604-82ad-2405b317005f"}</dcterms:identifier>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <skos:prefLabel xml:lang="en">{"id": "3b38abd6-a8bd-4df0-90eb-6c7f2500e369", "value": "Metallurgical"}</skos:prefLabel>
-        <skos:scopeNote xml:lang="fr">{"id": "d7744b2b-1172-4532-8bf0-6ef86e21fd0e", "value": "{\"id\": \"de35da25-a314-4062-98d9-1ec92525ab71\", \"value\": \"Analyse m\u00e9tallurgique\n Cat\u00e9gorie : Technique\n D\u00e9finition : L'\u00e9tude des m\u00e9taux. Les artefacts m\u00e9talliques et les outils ou d\u00e9chets de leur fabrication sont examin\u00e9s afin de reconstituer les processus de fabrication, la source des mati\u00e8res premi\u00e8res et l'utilisation.\n Cela peut \u00eatre fait par les diff\u00e9rentes techniques d'analyse chimique ou par un examen m\u00e9tallographique au microscope.\n Dans le cas du cuivre, du bronze et d'autres m\u00e9taux non ferreux, cette analyse peut donner des informations sur les alliages, la fonte, le travail \u00e0 froid et le recuit,\n Dans le cas du fer et de l'acier, on peut obtenir des informations sur le forgeage, la c\u00e9mentation et la trempe et le revenu.\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="fr">{"id": "d7744b2b-1172-4532-8bf0-6ef86e21fd0e", "value": "Analyse m\u00e9tallurgique\n Cat\u00e9gorie : Technique\n D\u00e9finition : L'\u00e9tude des m\u00e9taux. Les artefacts m\u00e9talliques et les outils ou d\u00e9chets de leur fabrication sont examin\u00e9s afin de reconstituer les processus de fabrication, la source des mati\u00e8res premi\u00e8res et l'utilisation.\n Cela peut \u00eatre fait par les diff\u00e9rentes techniques d'analyse chimique ou par un examen m\u00e9tallographique au microscope.\n Dans le cas du cuivre, du bronze et d'autres m\u00e9taux non ferreux, cette analyse peut donner des informations sur les alliages, la fonte, le travail \u00e0 froid et le recuit,\n Dans le cas du fer et de l'acier, on peut obtenir des informations sur le forgeage, la c\u00e9mentation et la trempe et le revenu."}</skos:scopeNote>
         <skos:altLabel xml:lang="en">{"id": "bfef79dd-2351-44ef-b978-f733444e9644", "value": "Metallurgical items"}</skos:altLabel>
       </skos:Concept>
     </skos:narrower>
@@ -18041,7 +18048,7 @@
         <dcterms:identifier xml:lang="en">{"id": "76235eb8-f064-436f-b17f-7471967222eb", "value": "http://localhost:8000/29ec9736-3a4a-4b6e-86f8-c416837d05d1"}</dcterms:identifier>
         <skos:scopeNote xml:lang="fr">{"id": "94ba1713-ef17-42bf-bce8-2bbfef697dba", "value": "Excr\u00e9ments humains ou animaux (f\u00e8ces) conserv\u00e9s g\u00e9n\u00e9ralement par dessiccation, fossilisation, ou dans des conditions de saturation en eau."}</skos:scopeNote>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
-        <skos:scopeNote xml:lang="en">{"id": "edd1b1d2-5b54-459b-8cf8-cb2d60aece03", "value": "{\"id\": \"f359d6b7-3b97-4730-aafd-be02621af405\", \"value\": \"Human or animal excrement (faeces) preserved usually by desiccation,\n fossilization, or in waterlogged conditions.\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "edd1b1d2-5b54-459b-8cf8-cb2d60aece03", "value": "Human or animal excrement (faeces) preserved usually by desiccation,\n fossilization, or in waterlogged conditions."}</skos:scopeNote>
         <skos:altLabel xml:lang="en">{"id": "1c634fa8-d07b-46bf-95a7-c79dc6cfdfea", "value": "Coprolites"}</skos:altLabel>
       </skos:Concept>
     </skos:narrower>
@@ -19473,10 +19480,10 @@
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/624e2864-58d0-40e1-8b81-06887e5e5900">
         <skos:altLabel xml:lang="en">{"id": "183e92e4-e055-4d8f-b3b4-58b2b86eab74", "value": "Moats"}</skos:altLabel>
-        <skos:scopeNote xml:lang="en">{"id": "9566de5c-e615-41c4-887c-e2a453750cb3", "value": "{\"id\": \"db689464-e379-4d62-a1b3-fa4687056080\", \"value\": \"Moat\n Category: Structure\n Definition: A deep, broad ditch, either dry or filled with\n water, that is dug and surrounds a castle, fortification, build-\n ing, or town, historically to provide it with a preliminary line\n of defense.\n KIPFER, Encyclopedic Dictionary of Archaeology, p. 874\n moat [Co].\n A deliberately constructed ditch or cutting filled with water that\n surrounds a structure or settlement. Moats are usually constructed to\n provide a measure of defence, drainage of the central area, and/or a supply\n of aquatic food resources such as fish and fowl.\n DARVILL, Oxford Concise Dictionary of Archaeology, p. 606/1096\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "9566de5c-e615-41c4-887c-e2a453750cb3", "value": "Moat\n Category: Structure\n Definition: A deep, broad ditch, either dry or filled with\n water, that is dug and surrounds a castle, fortification, build-\n ing, or town, historically to provide it with a preliminary line\n of defense.\n KIPFER, Encyclopedic Dictionary of Archaeology, p. 874\n moat [Co].\n A deliberately constructed ditch or cutting filled with water that\n surrounds a structure or settlement. Moats are usually constructed to\n provide a measure of defence, drainage of the central area, and/or a supply\n of aquatic food resources such as fish and fowl.\n DARVILL, Oxford Concise Dictionary of Archaeology, p. 606/1096"}</skos:scopeNote>
         <dcterms:identifier xml:lang="en">{"id": "60e910b1-7026-4e2c-a1a6-640c308cf571", "value": "http://localhost:8000/624e2864-58d0-40e1-8b81-06887e5e5900"}</dcterms:identifier>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
-        <skos:scopeNote xml:lang="fr">{"id": "47ec2cc3-6686-4dd0-a4b1-1942e2756ff1", "value": "{\"id\": \"6705b30d-ba2d-4811-aefd-e69f3edbed06\", \"value\": \"Douves\n Cat\u00e9gorie : Structure\n D\u00e9finition : Foss\u00e9 large et profond, sec ou rempli d'eau, creus\u00e9 et entourant un ch\u00e2teau, une fortification, un b\u00e2timent ou une ville, historiquement pour lui fournir une premi\u00e8re ligne de d\u00e9fense.\n \n foss\u00e9 [Co].\n Foss\u00e9 ou coupe d\u00e9lib\u00e9r\u00e9ment construit et rempli d'eau qui entoure une structure ou un \u00e9tablissement. Les douves sont g\u00e9n\u00e9ralement construites par mesure de d\u00e9fense, le drainage de la zone centrale et/ou l'approvisionnement en ressources alimentaires aquatiques telles que les poissons et les volailles.\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="fr">{"id": "47ec2cc3-6686-4dd0-a4b1-1942e2756ff1", "value": "Douves\n Cat\u00e9gorie : Structure\n D\u00e9finition : Foss\u00e9 large et profond, sec ou rempli d'eau, creus\u00e9 et entourant un ch\u00e2teau, une fortification, un b\u00e2timent ou une ville, historiquement pour lui fournir une premi\u00e8re ligne de d\u00e9fense.\n \n foss\u00e9 [Co].\n Foss\u00e9 ou coupe d\u00e9lib\u00e9r\u00e9ment construit et rempli d'eau qui entoure une structure ou un \u00e9tablissement. Les douves sont g\u00e9n\u00e9ralement construites par mesure de d\u00e9fense, le drainage de la zone centrale et/ou l'approvisionnement en ressources alimentaires aquatiques telles que les poissons et les volailles."}</skos:scopeNote>
         <skos:prefLabel xml:lang="en">{"id": "48cbe325-5c9a-4a3a-8a4e-c682943e62ca", "value": "Moat"}</skos:prefLabel>
       </skos:Concept>
     </skos:narrower>
@@ -21275,8 +21282,8 @@
         <skos:prefLabel xml:lang="en">{"id": "2eb6ca38-02d8-4d9f-88db-c4cfba08b871", "value": "Square"}</skos:prefLabel>
         <skos:altLabel xml:lang="en">{"id": "7ed10903-be1d-4b3b-95c3-7b9a7e009be9", "value": "Squares"}</skos:altLabel>
         <dcterms:identifier xml:lang="en">{"id": "b6448de4-20ca-4def-9015-f8e2a3663f24", "value": "http://localhost:8000/951edc42-e926-47df-ab05-5713b96deac6"}</dcterms:identifier>
-        <skos:scopeNote xml:lang="en">{"id": "217c6887-4057-48ef-a272-c35032602028", "value": "{\"id\": \"90607182-cfd2-4290-aff3-7bbe8bc6faf8\", \"value\": \"The process of extracting usable metal from an ore by heating to\n extreme temperatures in a hearth or furnace. Some metals may melt while\n being smelted and these can be run off or trapped in crucibles as ingots. But\n melting metals was not necessarily the aim; the main chemical reaction in\n smelting is that of reducing a metal oxide in the form of a bloom which can\n then be further worked by forging to drive off the remaining impurities.\n Archaeological remains of the smelting process include hearths and\n furnaces containing slag, tuy\u00e8res, cinder, slag, and possibly ingot fragments\"}"}</skos:scopeNote>
-        <skos:scopeNote xml:lang="fr">{"id": "cc938138-388e-434d-a3d9-6625ac1bd52d", "value": "{\"id\": \"1d08f4bf-4dbf-405b-a678-969353bf86ff\", \"value\": \"Un monument fun\u00e9raire de la pr\u00e9histoire tardive dans les \u00eeles britanniques qui comprend un monticule circulaire de terre et de roche red\u00e9pos\u00e9e, d'un diam\u00e8tre compris entre 6 et 15 m\u00e8tres de diam\u00e8tre, qui recouvre un d\u00e9p\u00f4t fun\u00e9raire central et qui est entour\u00e9 d'un foss\u00e9 de carri\u00e8re grossi\u00e8rement carr\u00e9 ou rectangulaire. La s\u00e9pulture centrale est g\u00e9n\u00e9ralement une inhumation d'adulte et est plac\u00e9e sur l'ancienne surface du sol ou dans une fosse fun\u00e9raire. Des objets fun\u00e9raires, comprenant dans certains cas des v\u00e9hicules \u00e0 roues complets ou d\u00e9mont\u00e9s, accompagnent g\u00e9n\u00e9ralement l'inhumation.\n La plupart des tumulus carr\u00e9s datent de la p\u00e9riode de La T\u00e8ne I en Grande-Bretagne, en gros des 6e et 5e si\u00e8cles avant J.-C., et se trouvent principalement dans le Humberside et l'East Riding of Yorkshire. Un nombre croissant, cependant, est reconnu dans d'autres parties de l'Angleterre. La tradition des tumulus carr\u00e9s en Angleterre a \u00e9t\u00e9 caract\u00e9ris\u00e9e comme un \u00e9l\u00e9ment cl\u00e9 de la culture d'Arras qui a pu \u00eatre introduite dans l'est de l'Angleterre par des colons venus de France.\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "217c6887-4057-48ef-a272-c35032602028", "value": "The process of extracting usable metal from an ore by heating to\n extreme temperatures in a hearth or furnace. Some metals may melt while\n being smelted and these can be run off or trapped in crucibles as ingots. But\n melting metals was not necessarily the aim; the main chemical reaction in\n smelting is that of reducing a metal oxide in the form of a bloom which can\n then be further worked by forging to drive off the remaining impurities.\n Archaeological remains of the smelting process include hearths and\n furnaces containing slag, tuy\u00e8res, cinder, slag, and possibly ingot fragments"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="fr">{"id": "cc938138-388e-434d-a3d9-6625ac1bd52d", "value": "Un monument fun\u00e9raire de la pr\u00e9histoire tardive dans les \u00eeles britanniques qui comprend un monticule circulaire de terre et de roche red\u00e9pos\u00e9e, d'un diam\u00e8tre compris entre 6 et 15 m\u00e8tres de diam\u00e8tre, qui recouvre un d\u00e9p\u00f4t fun\u00e9raire central et qui est entour\u00e9 d'un foss\u00e9 de carri\u00e8re grossi\u00e8rement carr\u00e9 ou rectangulaire. La s\u00e9pulture centrale est g\u00e9n\u00e9ralement une inhumation d'adulte et est plac\u00e9e sur l'ancienne surface du sol ou dans une fosse fun\u00e9raire. Des objets fun\u00e9raires, comprenant dans certains cas des v\u00e9hicules \u00e0 roues complets ou d\u00e9mont\u00e9s, accompagnent g\u00e9n\u00e9ralement l'inhumation.\n La plupart des tumulus carr\u00e9s datent de la p\u00e9riode de La T\u00e8ne I en Grande-Bretagne, en gros des 6e et 5e si\u00e8cles avant J.-C., et se trouvent principalement dans le Humberside et l'East Riding of Yorkshire. Un nombre croissant, cependant, est reconnu dans d'autres parties de l'Angleterre. La tradition des tumulus carr\u00e9s en Angleterre a \u00e9t\u00e9 caract\u00e9ris\u00e9e comme un \u00e9l\u00e9ment cl\u00e9 de la culture d'Arras qui a pu \u00eatre introduite dans l'est de l'Angleterre par des colons venus de France."}</skos:scopeNote>
       </skos:Concept>
     </skos:narrower>
     <skos:narrower>
@@ -28890,6 +28897,7 @@
   <skos:Concept rdf:about="http://localhost:8000/870225ce-a55a-4cfe-8c2c-fd584b0ea904">
     <dcterms:identifier xml:lang="en">{"id": "0e400b0f-e20d-46fb-bfc7-8676c55a7de9", "value": "http://localhost:8000/870225ce-a55a-4cfe-8c2c-fd584b0ea904"}</dcterms:identifier>
     <skos:prefLabel xml:lang="en">{"id": "4fa73fa0-5826-4b29-9597-76885f62934e", "value": "Historic"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "a88fda4c-ae07-47a2-9ea9-aa5285247e1a", "value": "A name recorded in historical sources that has not been in use for a long time."}</skos:scopeNote>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/e6182880-9b14-4d54-b601-00b434e10589">
@@ -29822,6 +29830,7 @@
   <skos:Concept rdf:about="http://localhost:8000/786ae8c2-333d-413a-83f5-ecb8f7ea6faa">
     <dcterms:identifier xml:lang="en">{"id": "e5c4c6af-ce49-4b64-981b-c6af45d944e6", "value": "http://localhost:8000/786ae8c2-333d-413a-83f5-ecb8f7ea6faa"}</dcterms:identifier>
     <skos:prefLabel xml:lang="en">{"id": "3d1bb33e-1477-445e-89db-b69c7824e981", "value": "Former"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "42bceeb9-5338-4081-8fba-fa8928733542", "value": "A name used for the site in the recent past (for example during the colonial period) that is no longer in use."}</skos:scopeNote>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/ed404237-fa8c-48fc-bfc4-1906da996a8d">
@@ -30053,7 +30062,7 @@
     </skos:narrower>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/c6e457bc-ca9e-4768-a9f8-32fd37aeb82c">
-        <skos:scopeNote xml:lang="en">{"id": "60898674-cad1-4c41-8cc5-fd286369b287", "value": "Floodplain bottom, channel floodplain finelake sediments, channel alluvium"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "60898674-cad1-4c41-8cc5-fd286369b287", "value": "Floodplain bottom, channel floodplain fine lake sediments, channel alluvium"}</skos:scopeNote>
         <skos:prefLabel xml:lang="en">{"id": "7c95f825-e93e-45de-b24d-16ea1e042f8c", "value": "Hill bottom/channel floodplain"}</skos:prefLabel>
         <dcterms:identifier xml:lang="en">{"id": "0b4a88c4-fd7e-4741-b9e9-c43e903d2fba", "value": "http://localhost:8000/c6e457bc-ca9e-4768-a9f8-32fd37aeb82c"}</dcterms:identifier>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
@@ -30699,6 +30708,7 @@
   <skos:Concept rdf:about="http://localhost:8000/56d51a5e-ccef-4b63-9e02-479042de8139">
     <dcterms:identifier xml:lang="en">{"id": "2fe21c76-7dc6-4380-806f-2aaef153bbd6", "value": "http://localhost:8000/56d51a5e-ccef-4b63-9e02-479042de8139"}</dcterms:identifier>
     <skos:prefLabel xml:lang="fr">{"id": "e287898b-9f76-4059-b9f2-f4b383ef798a", "value": "Mod\u00e9r\u00e9"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="fr">{"id": "58826752-5c4c-4eeb-96ec-1d493f2d2d65", "value": "Entre 30 et 50 %."}</skos:scopeNote>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
     <skos:scopeNote xml:lang="en">{"id": "417d975d-4550-4e35-a97b-e67a4d163f33", "value": "Between 30% to 50%"}</skos:scopeNote>
     <skos:prefLabel xml:lang="en">{"id": "47a73669-235d-481c-b854-3625c1c2e012", "value": "Moderate"}</skos:prefLabel>
@@ -31417,7 +31427,7 @@
     <skos:prefLabel xml:lang="en">{"id": "8647a663-a693-46e7-8cb1-c4032bd372e2", "value": "Plinthosols"}</skos:prefLabel>
     <dcterms:identifier xml:lang="en">{"id": "247156bb-f633-46f6-8fe8-409500f4cd7c", "value": "http://localhost:8000/fa2247d0-c597-4e14-8f83-8d5af9018fdd"}</dcterms:identifier>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
-    <skos:scopeNote xml:lang="en">{"id": "be1d5c1c-f0aa-45d2-a5bf-af76213df49c", "value": "{\"id\": \"e603f713-96c0-4a5c-989e-9696ce695342\", \"value\": \"Plinthosols display an accumulation of iron (and manganese) in the subsoil as large mottles or concretions. This \niron-rich layer develops mostly under the influence of fluctuating groundwater. While buried, the layer (called \nplinthite) is soft and can be cut by a knife. However, once exposed to air and sunlight, it hardens irreversibly and \nis often known as ironstone). When brought to the surface by erosion, the hard ironstone layer forms a cap \nthat protects the area from further erosion. Non-protected areas continue to erode and what originally were \nthe lower parts became the highest parts in the landscape. This phenomenon is known as landscape inversion.\"}"}</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">{"id": "be1d5c1c-f0aa-45d2-a5bf-af76213df49c", "value": "Plinthosols display an accumulation of iron (and manganese) in the subsoil as large mottles or concretions. This \niron-rich layer develops mostly under the influence of fluctuating groundwater. While buried, the layer (called \nplinthite) is soft and can be cut by a knife. However, once exposed to air and sunlight, it hardens irreversibly and \nis often known as ironstone). When brought to the surface by erosion, the hard ironstone layer forms a cap \nthat protects the area from further erosion. Non-protected areas continue to erode and what originally were \nthe lower parts became the highest parts in the landscape. This phenomenon is known as landscape inversion."}</skos:scopeNote>
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/a24baa34-4209-49f2-b689-709e664869bb">
     <dcterms:identifier xml:lang="en">{"id": "06dcc9a8-16ba-4e8b-a8b8-39a03a30f860", "value": "http://localhost:8000/a24baa34-4209-49f2-b689-709e664869bb"}</dcterms:identifier>
@@ -32923,7 +32933,7 @@
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/016ca228-d60b-4083-b0db-d59be8b2f0cc">
     <skos:prefLabel xml:lang="en">{"id": "5dbca6d0-cc61-4a4e-8cb6-77cca08858d0", "value": "20935"}</skos:prefLabel>
-    <skos:scopeNote xml:lang="en">{"id": "903599b7-0481-46f8-bb72-e6ffa63d683f", "value": "{\"id\": \"a2ca09b9-5747-4043-8753-384769578701\", \"value\": \"EPSG:20935 \u2014 Arc\u202f1950 / UTM zone\u202f35S\nA projected coordinate system using the Arc\u202f1950 datum and UTM Zone 35 South\u2014employed in southern Africa (Botswana, Zambia, Zimbabwe).\"}"}</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">{"id": "903599b7-0481-46f8-bb72-e6ffa63d683f", "value": "EPSG:20935 \u2014 Arc\u202f1950 / UTM zone\u202f35S\nA projected coordinate system using the Arc\u202f1950 datum and UTM Zone 35 South\u2014employed in southern Africa (Botswana, Zambia, Zimbabwe)."}</skos:scopeNote>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
     <dcterms:identifier xml:lang="en">{"id": "ac114c3d-7f53-4eaa-9ea6-a2ffb33a7551", "value": "http://localhost:8000/016ca228-d60b-4083-b0db-d59be8b2f0cc"}</dcterms:identifier>
   </skos:Concept>
@@ -33069,7 +33079,7 @@
   <skos:Concept rdf:about="http://localhost:8000/e6a08120-8c38-4a13-adf7-ec5660253fa1">
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/c8c75abd-5bbf-454c-a20b-4893c67df4d6">
-        <skos:scopeNote xml:lang="en">{"id": "cda17902-8dd6-405c-8d4f-c330c815bbd1", "value": "{\"id\": \"985fbcaa-4fa4-44b5-bac8-be517a9efbc4\", \"value\": \"These are young soils. Generally lacking distinct horizons, Cambisols exhibit only slight evidence of \nsoil-forming processes usually through variations in colour, the formation of structure or presence of \nclay minerals. They are extensive throughout Africa and can have varied characteristics depending on \nthe nature of the parent material, climate and terrain.\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "cda17902-8dd6-405c-8d4f-c330c815bbd1", "value": "These are young soils. Generally lacking distinct horizons, Cambisols exhibit only slight evidence of \nsoil-forming processes usually through variations in colour, the formation of structure or presence of \nclay minerals. They are extensive throughout Africa and can have varied characteristics depending on \nthe nature of the parent material, climate and terrain."}</skos:scopeNote>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <dcterms:identifier xml:lang="en">{"id": "08fc5017-1e9f-4af6-bbe1-005d23487db6", "value": "http://localhost:8000/c8c75abd-5bbf-454c-a20b-4893c67df4d6"}</dcterms:identifier>
         <skos:prefLabel xml:lang="en">{"id": "44954428-a5ef-4eaa-b61d-b5cd4f709783", "value": "Cambisols"}</skos:prefLabel>
@@ -33079,14 +33089,14 @@
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/e8c95eb0-d3a9-437b-9bb0-c9a487b59cc2">
         <skos:prefLabel xml:lang="en">{"id": "3c660d58-e2d6-4a87-98af-6be371534a2e", "value": "Leptosols"}</skos:prefLabel>
-        <skos:scopeNote xml:lang="en">{"id": "f73a337f-2ffb-47a4-a240-274f672f3d7a", "value": "{\"id\": \"53947342-86f9-4283-8f9c-76f537d91601\", \"value\": \"Leptosols are shallow soils over hard rock, very gravelly material or highly calcareous deposits. \nBecause of limited pedogenic development, Leptosols have a weak soil structure. Leptosols occur all \nover Africa, especially in mountainous and desert regions where hard rock is exposed or comes close \nto the surface and the physical disintegration of rocks due to freeze/thaw or heating/cooling cycles \nare the main soil-forming processes. In WRB, bare rocks exposes at the surface (possibly displaying \nonly microscopic soil formation) are referred to as Nudilithic Leptosols\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "f73a337f-2ffb-47a4-a240-274f672f3d7a", "value": "Leptosols are shallow soils over hard rock, very gravelly material or highly calcareous deposits. \nBecause of limited pedogenic development, Leptosols have a weak soil structure. Leptosols occur all \nover Africa, especially in mountainous and desert regions where hard rock is exposed or comes close \nto the surface and the physical disintegration of rocks due to freeze/thaw or heating/cooling cycles \nare the main soil-forming processes. In WRB, bare rocks exposes at the surface (possibly displaying \nonly microscopic soil formation) are referred to as Nudilithic Leptosols"}</skos:scopeNote>
         <dcterms:identifier xml:lang="en">{"id": "a6095531-b0a2-4a37-9d64-0a47ec952a3d", "value": "http://localhost:8000/e8c95eb0-d3a9-437b-9bb0-c9a487b59cc2"}</dcterms:identifier>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
       </skos:Concept>
     </skos:narrower>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/a8744620-1247-4f08-acf0-ad2cd5b0886a">
-        <skos:scopeNote xml:lang="en">{"id": "32892d35-2d10-44f5-b8a7-c750c22e590d", "value": "{\"id\": \"4ade51b8-15ac-4a50-a118-dd786d99a371\", \"value\": \"Fluvisols occur in all periodically flooded areas such as flood plains, river fans, valleys, tidal marshes \nand mangroves throughout Africa. Fluvisols show a layering of sediments with pedogenic horizons as \na result of deposition by water. Their characteristics and fertility depend on the nature and sequence \nof the sediments and length of periods of soil formation after or between flood events. High water \nvelocities or turbulent action gives rise to gravelly or sandy soils. Low velocities or standing water give \nrise to fine-textured soils, often mixed with significant amounts of organic debris.\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "32892d35-2d10-44f5-b8a7-c750c22e590d", "value": "Fluvisols occur in all periodically flooded areas such as flood plains, river fans, valleys, tidal marshes \nand mangroves throughout Africa. Fluvisols show a layering of sediments with pedogenic horizons as \na result of deposition by water. Their characteristics and fertility depend on the nature and sequence \nof the sediments and length of periods of soil formation after or between flood events. High water \nvelocities or turbulent action gives rise to gravelly or sandy soils. Low velocities or standing water give \nrise to fine-textured soils, often mixed with significant amounts of organic debris."}</skos:scopeNote>
         <skos:prefLabel xml:lang="en">{"id": "3426ebc0-a2d5-4ad8-a71b-e3849fa92136", "value": "Fluvisols"}</skos:prefLabel>
         <dcterms:identifier xml:lang="en">{"id": "83d74bc8-fb11-42c7-9695-86e3719ed54c", "value": "http://localhost:8000/a8744620-1247-4f08-acf0-ad2cd5b0886a"}</dcterms:identifier>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
@@ -33096,13 +33106,13 @@
       <skos:Concept rdf:about="http://localhost:8000/85836cc6-9ac9-418e-bb96-f3d1bf30b0d0">
         <dcterms:identifier xml:lang="en">{"id": "fcd9ecf0-25f2-4d18-af46-f2d6d976efd8", "value": "http://localhost:8000/85836cc6-9ac9-418e-bb96-f3d1bf30b0d0"}</dcterms:identifier>
         <skos:prefLabel xml:lang="en">{"id": "711a6857-cae0-4d76-8bc4-635506e0b01a", "value": "Ferralsols"}</skos:prefLabel>
-        <skos:scopeNote xml:lang="en">{"id": "b116a88a-a302-4bbc-958a-f6a3345d4c98", "value": "{\"id\": \"7d1296cc-9c33-4725-928c-89f2a15acaed\", \"value\": \"Ferralsols are widespread in Central, Eastern and Southern Africa. Mostly associated with high rainfall \nareas and very old (Tertiary) land surfaces, they are strongly leached soils that have lost nearly all \nof their weatherable minerals over time. As a result, they are dominated by stable products such as \naluminium oxides, iron oxides and kaolinite which give Ferralsols their strong red and yellow colours. \nLevels of calcium and magnesium are very low. The binding of particles by iron oxides gives an \napparent sandy or silty feeling (pseudosand).\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "b116a88a-a302-4bbc-958a-f6a3345d4c98", "value": "Ferralsols are widespread in Central, Eastern and Southern Africa. Mostly associated with high rainfall \nareas and very old (Tertiary) land surfaces, they are strongly leached soils that have lost nearly all \nof their weatherable minerals over time. As a result, they are dominated by stable products such as \naluminium oxides, iron oxides and kaolinite which give Ferralsols their strong red and yellow colours. \nLevels of calcium and magnesium are very low. The binding of particles by iron oxides gives an \napparent sandy or silty feeling (pseudosand)."}</skos:scopeNote>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
       </skos:Concept>
     </skos:narrower>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/39b7787f-288b-4cf8-8349-fa4f644c2092">
-        <skos:scopeNote xml:lang="en">{"id": "7fe993f7-56bc-4c97-bb56-9d7db60892be", "value": "{\"id\": \"074cb99e-456b-404c-a66b-f8c71d21b68f\", \"value\": \"Umbrisols have a deep, dark-coloured surface layer that is rich in organic matter but has a low nutrient \ncontent. They are mainly associated with acid parent materials and areas with high rainfall. In Africa \nthey mainly occur in mountains and highland regions and on sandy soils in the tropics in areas with \nhigh rainfall. Umbrisols are the counterpart of nutrient-rich soils with a dark surface horizon (i.e. \nChernozems, Kastanozems and Phaeozems).\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "7fe993f7-56bc-4c97-bb56-9d7db60892be", "value": "Umbrisols have a deep, dark-coloured surface layer that is rich in organic matter but has a low nutrient \ncontent. They are mainly associated with acid parent materials and areas with high rainfall. In Africa \nthey mainly occur in mountains and highland regions and on sandy soils in the tropics in areas with \nhigh rainfall. Umbrisols are the counterpart of nutrient-rich soils with a dark surface horizon (i.e. \nChernozems, Kastanozems and Phaeozems)."}</skos:scopeNote>
         <dcterms:identifier xml:lang="en">{"id": "8527ec92-e511-4939-bd9e-d3f4439d70dd", "value": "http://localhost:8000/39b7787f-288b-4cf8-8349-fa4f644c2092"}</dcterms:identifier>
         <skos:prefLabel xml:lang="en">{"id": "0354eb3e-76a3-4cd0-bf22-b1d61e3f24cf", "value": "Umbrisols"}</skos:prefLabel>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
@@ -33110,7 +33120,7 @@
     </skos:narrower>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/a324af51-395a-4316-b46c-cd9b9983ae9e">
-        <skos:scopeNote xml:lang="en">{"id": "dbf0f9a5-26bf-4cdc-b2cd-d6f8e7c6e5c3", "value": "{\"id\": \"d73950d8-e303-47fe-8016-e8d948ac5c72\", \"value\": \"Arensols develop as a result of the in situ weathering of quartz-rich parent material or in recently \ndeposited sands (e.g. dunes in deserts and beaches). They are among the most extensive soil types \nin the world and are the dominant soil in Africa. The Kalahari Sands is the largest body of sand on \nEarth. Soil formation is often limited by a low weathering rate. If vegetation has not developed, they \ncan be prone to wind erosion. Once vegetated, the accumulation of organic matter, clay bands or the \nformation of humus-aluminium complexes can occur.\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "dbf0f9a5-26bf-4cdc-b2cd-d6f8e7c6e5c3", "value": "Arenosols develop as a result of the in situ weathering of quartz-rich parent material or in recently \ndeposited sands (e.g. dunes in deserts and beaches). They are among the most extensive soil types \nin the world and are the dominant soil in Africa. The Kalahari Sands is the largest body of sand on \nEarth. Soil formation is often limited by a low weathering rate. If vegetation has not developed, they \ncan be prone to wind erosion. Once vegetated, the accumulation of organic matter, clay bands or the \nformation of humus-aluminium complexes can occur."}</skos:scopeNote>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <dcterms:identifier xml:lang="en">{"id": "8f24d43a-bf2b-47cb-b7f8-44d15b9cefb7", "value": "http://localhost:8000/a324af51-395a-4316-b46c-cd9b9983ae9e"}</dcterms:identifier>
         <skos:prefLabel xml:lang="en">{"id": "2730127e-0595-43e4-8a2b-8dc9942220da", "value": "Arenosols"}</skos:prefLabel>
@@ -33118,7 +33128,7 @@
     </skos:narrower>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/2fe07683-dac8-4ca5-aa73-160a3c462408">
-        <skos:scopeNote xml:lang="en">{"id": "c9745d81-25e3-49e9-8833-780782d6b34f", "value": "{\"id\": \"8420990c-e592-447d-abc4-6f6a5e490176\", \"value\": \"Kastanozems have a deep, dark coloured surface \nlayer with a significant accumulation of organic \nmatter and high base saturation and an accumulation \nof (secondary) calcium carbonate in the subsoil. \nKastanozems are mostly found in the Mediterranean \npart of Africa and as localised occurrences in \nsouthern Africa. They develop in the drier parts of \nthe savannah regions where there is still sufficient \nbiomass production to form the organic-rich surface \nlayer and dry enough to facilitate the precipitation of \ncarbonates or gypsum\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "c9745d81-25e3-49e9-8833-780782d6b34f", "value": "Kastanozems have a deep, dark coloured surface \nlayer with a significant accumulation of organic \nmatter and high base saturation and an accumulation \nof (secondary) calcium carbonate in the subsoil. \nKastanozems are mostly found in the Mediterranean \npart of Africa and as localised occurrences in \nsouthern Africa. They develop in the drier parts of \nthe savannah regions where there is still sufficient \nbiomass production to form the organic-rich surface \nlayer and dry enough to facilitate the precipitation of \ncarbonates or gypsum"}</skos:scopeNote>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <skos:prefLabel xml:lang="en">{"id": "935f5731-f436-41d6-aba7-3ea0dd58dd0e", "value": "Kastanozems"}</skos:prefLabel>
         <dcterms:identifier xml:lang="en">{"id": "6ab0bc34-a5e3-46af-a039-98698c27274c", "value": "http://localhost:8000/2fe07683-dac8-4ca5-aa73-160a3c462408"}</dcterms:identifier>
@@ -33126,7 +33136,7 @@
     </skos:narrower>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/8d22d363-e523-40dc-b7aa-d83be28a556c">
-        <skos:scopeNote xml:lang="en">{"id": "a9018bb7-6018-41f6-b44a-337a14c2b66a", "value": "{\"id\": \"6dbd1072-864e-456e-bbb8-e38caed8da76\", \"value\": \"Chernozems have a very dark-brown or blackish \nsurface horizon with a significant accumulation of \norganic matter and a neutral pH. Secondary calcium \ncarbonate deposits occur within 50 cm of the \nlower limit of the humus-rich horizon. They show \nhigh biological activity and are typically found in the \nlong-grassland areas in humid-temperate climates \n(e.g. prairies). Chernozems are among the most \nproductive soil types in the world\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "a9018bb7-6018-41f6-b44a-337a14c2b66a", "value": "Chernozems have a very dark-brown or blackish \nsurface horizon with a significant accumulation of \norganic matter and a neutral pH. Secondary calcium \ncarbonate deposits occur within 50 cm of the \nlower limit of the humus-rich horizon. They show \nhigh biological activity and are typically found in the \nlong-grassland areas in humid-temperate climates \n(e.g. prairies). Chernozems are among the most \nproductive soil types in the world"}</skos:scopeNote>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <skos:prefLabel xml:lang="en">{"id": "bcc65c79-8cbc-4551-b746-bb494596f211", "value": "Chernozems"}</skos:prefLabel>
         <dcterms:identifier xml:lang="en">{"id": "be5680c2-785e-41bb-99a9-4994ce0ff3d3", "value": "http://localhost:8000/8d22d363-e523-40dc-b7aa-d83be28a556c"}</dcterms:identifier>
@@ -33135,7 +33145,7 @@
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/965fc0ee-d04f-4fff-9903-7ad24662571d">
         <skos:prefLabel xml:lang="en">{"id": "be688f57-4ec4-4a02-aa58-44c628e48e0e", "value": "Solonetz"}</skos:prefLabel>
-        <skos:scopeNote xml:lang="en">{"id": "69cdd4c7-72ae-4f10-81e3-67cc0738d835", "value": "{\"id\": \"accf95ce-79e2-4468-a444-0428e782dc19\", \"value\": \"Solonetz are strongly alkaline soils. They display with a dense, clay-rich subsoil containing a high amount \nof exchangeable sodium and a distinctive columnar structure. Sodium has the ability to disperse clay \nparticles and organic matter in the topsoil, which are subsequently washed deeper into the soil. Large \npores are filled with clay and structural elements capped with organic coatings. Solonetz are normally \nassociated with flat lands in climates with hot, dry summers or with former coastal deposits that \ncontain a high proportion of salt.\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "69cdd4c7-72ae-4f10-81e3-67cc0738d835", "value": "Solonetz are strongly alkaline soils. They display with a dense, clay-rich subsoil containing a high amount \nof exchangeable sodium and a distinctive columnar structure. Sodium has the ability to disperse clay \nparticles and organic matter in the topsoil, which are subsequently washed deeper into the soil. Large \npores are filled with clay and structural elements capped with organic coatings. Solonetz are normally \nassociated with flat lands in climates with hot, dry summers or with former coastal deposits that \ncontain a high proportion of salt."}</skos:scopeNote>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <dcterms:identifier xml:lang="en">{"id": "4838243f-e555-47c7-86b8-9e018e08688a", "value": "http://localhost:8000/965fc0ee-d04f-4fff-9903-7ad24662571d"}</dcterms:identifier>
       </skos:Concept>
@@ -33145,7 +33155,7 @@
         <skos:prefLabel xml:lang="en">{"id": "c173a044-90f5-47b0-81d2-97ef2de869e9", "value": "Cryosols"}</skos:prefLabel>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <dcterms:identifier xml:lang="en">{"id": "f270a967-d1c1-4c96-80ad-36a5eace4f39", "value": "http://localhost:8000/da81faf8-dfea-4e43-88ea-a5252dd975b7"}</dcterms:identifier>
-        <skos:scopeNote xml:lang="en">{"id": "abbf107b-dd24-4afa-b35e-9f04f26e4d20", "value": "{\"id\": \"d843261c-5204-476d-ac44-8e1feb3a232f\", \"value\": \"Cryosols develop in cold regions where permanently \nfrozen subsoil (permafrost) is found. In this type of \nsoil, water occurs primarily in the form of ice and \ncryogenic processes such as freeze-thawing cycles, \ncryoturbation (warping), frost heave, cryogenic \nsorting, cracking and ice segregation are the \ndominant soil-forming processes. Cryosols often \nexhibit distorted horizons and/or patterned ground.\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "abbf107b-dd24-4afa-b35e-9f04f26e4d20", "value": "Cryosols develop in cold regions where permanently \nfrozen subsoil (permafrost) is found. In this type of \nsoil, water occurs primarily in the form of ice and \ncryogenic processes such as freeze-thawing cycles, \ncryoturbation (warping), frost heave, cryogenic \nsorting, cracking and ice segregation are the \ndominant soil-forming processes. Cryosols often \nexhibit distorted horizons and/or patterned ground."}</skos:scopeNote>
       </skos:Concept>
     </skos:narrower>
     <skos:narrower>
@@ -33153,7 +33163,7 @@
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <skos:prefLabel xml:lang="en">{"id": "d6724abd-d3b9-45d8-9ba9-145fd8d4dbfa", "value": "Podzols"}</skos:prefLabel>
         <dcterms:identifier xml:lang="en">{"id": "a2e9ea14-b116-4342-9aa9-02b517562b58", "value": "http://localhost:8000/4348117b-e613-4d6f-bc74-27c54ef0101d"}</dcterms:identifier>
-        <skos:scopeNote xml:lang="en">{"id": "5839dbba-c07c-4023-8cee-b0c9bdcbfafc", "value": "{\"id\": \"b1af3b0b-1a52-4e83-882e-f10b63cd6d91\", \"value\": \"Podzols have a distinctive ash-grey horizon which has \nbeen bleached by the loss of organic matter and iron \noxides. This sits on top of a dark accumulation horizon \nof redeposited humus and/or reddish iron compounds. \nTypically occurring in temperate zones, Podzols are not \nwell developed in Africa; most of them barely exhibit \nthe ash-grey layer and the amount of accumulated \norganic matter in the subsoil is not very high. Podzols \nhave been recorded in the Kalahari Sands (Angola), \nCongo, Zambia, South Africa and Zimbabwe and some \ncoastal sand deposits in western Africa.\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "5839dbba-c07c-4023-8cee-b0c9bdcbfafc", "value": "Podzols have a distinctive ash-grey horizon which has \nbeen bleached by the loss of organic matter and iron \noxides. This sits on top of a dark accumulation horizon \nof redeposited humus and/or reddish iron compounds. \nTypically occurring in temperate zones, Podzols are not \nwell developed in Africa; most of them barely exhibit \nthe ash-grey layer and the amount of accumulated \norganic matter in the subsoil is not very high. Podzols \nhave been recorded in the Kalahari Sands (Angola), \nCongo, Zambia, South Africa and Zimbabwe and some \ncoastal sand deposits in western Africa."}</skos:scopeNote>
       </skos:Concept>
     </skos:narrower>
     <dcterms:identifier xml:lang="en">{"id": "ccfc8e88-8064-412b-8167-b3c609978929", "value": "http://localhost:8000/e6a08120-8c38-4a13-adf7-ec5660253fa1"}</dcterms:identifier>
@@ -33162,20 +33172,20 @@
         <skos:prefLabel xml:lang="en">{"id": "090e57fa-abe1-4214-abe9-638d8115526e", "value": "Solonchaks"}</skos:prefLabel>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <dcterms:identifier xml:lang="en">{"id": "ca1fd574-d4ec-4ffc-a3a7-d9513c4435c9", "value": "http://localhost:8000/473ed9b5-154f-47c3-97a2-9a214e98ced2"}</dcterms:identifier>
-        <skos:scopeNote xml:lang="en">{"id": "f1904488-4b6f-4614-a1d2-532e88890387", "value": "{\"id\": \"8fd948a6-2bc1-44b7-8371-db53b22fe7e6\", \"value\": \"Solonchaks are strongly saline with high concentrations of soluble salts. They are mostly associated \nwith arid regions and with areas where saline groundwater comes close to the surface or where \nevapo-transpiration rates are considerably higher than precipitation, at least during a large part of the \nyear. Salts dissolved in soil moisture remain behind after the evaporation of the water and accumulate \non or just below the surface. Their characteristics and limitations to plant growth depend on the \namount, depth and composition of the salts.\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "f1904488-4b6f-4614-a1d2-532e88890387", "value": "Solonchaks are strongly saline with high concentrations of soluble salts. They are mostly associated \nwith arid regions and with areas where saline groundwater comes close to the surface or where \nevapo-transpiration rates are considerably higher than precipitation, at least during a large part of the \nyear. Salts dissolved in soil moisture remain behind after the evaporation of the water and accumulate \non or just below the surface. Their characteristics and limitations to plant growth depend on the \namount, depth and composition of the salts."}</skos:scopeNote>
       </skos:Concept>
     </skos:narrower>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/f9e6bcd4-3fef-496d-b00d-1bc986f7d090">
         <skos:prefLabel xml:lang="en">{"id": "9b100aba-345d-4a63-b919-286a68726049", "value": "Gypsisols"}</skos:prefLabel>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
-        <skos:scopeNote xml:lang="en">{"id": "05a90c74-76f8-4638-a929-e95ba47ad22b", "value": "{\"id\": \"cec9876f-851c-4bef-9bdb-1640ca88b8dc\", \"value\": \"Gypsisols are soils with substantial (secondary) accumulation of gypsum (CaSO4\n .2H2\n O). They are \nfound in the driest parts of the arid climate zone, and in Africa the are predominantly found in the \nnorthern Sahara. Many Gypsisols occur in depressions and reflect former lake beds that have dried \nup through evaporation. The processes for gypsum precipitation are similar to Calcisols (see previous \npage). Gypsum that forms a solid hard pan is referred to as gypcrete. Natural vegetation is sparse and \ndominated by xerophytic shrubs or ephemeral grasses\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "05a90c74-76f8-4638-a929-e95ba47ad22b", "value": "Gypsisols are soils with substantial (secondary) accumulation of gypsum (CaSO4\n .2H2\n O). They are \nfound in the driest parts of the arid climate zone, and in Africa the are predominantly found in the \nnorthern Sahara. Many Gypsisols occur in depressions and reflect former lake beds that have dried \nup through evaporation. The processes for gypsum precipitation are similar to Calcisols (see previous \npage). Gypsum that forms a solid hard pan is referred to as gypcrete. Natural vegetation is sparse and \ndominated by xerophytic shrubs or ephemeral grasses"}</skos:scopeNote>
         <dcterms:identifier xml:lang="en">{"id": "c8fd9e1b-54c4-448c-b088-56e17b8417b5", "value": "http://localhost:8000/f9e6bcd4-3fef-496d-b00d-1bc986f7d090"}</dcterms:identifier>
       </skos:Concept>
     </skos:narrower>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/f43e1471-5b06-4bd0-bcfc-32017f8f39fe">
-        <skos:scopeNote xml:lang="en">{"id": "47f7be64-76e7-4787-aa21-5ca47eeb98ce", "value": "{\"id\": \"d922d42a-fc2f-4f02-b08a-e708ac9cbd4a\", \"value\": \"Acrisols are acidic soils dominated by kaolinte and display a clay accumulation horizon in the \nsubsoil. They are quite common in Africa and are mainly found in the wetter parts of the tropics \nand subtropics. They are normally associated with acidic bedrock and are deficient in nutrients, thus \nrequiring substantial applications of fertiliser to produce satisfactory crop yields.\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "47f7be64-76e7-4787-aa21-5ca47eeb98ce", "value": "Acrisols are acidic soils dominated by kaolinite and display a clay accumulation horizon in the \nsubsoil. They are quite common in Africa and are mainly found in the wetter parts of the tropics \nand subtropics. They are normally associated with acidic bedrock and are deficient in nutrients, thus \nrequiring substantial applications of fertiliser to produce satisfactory crop yields."}</skos:scopeNote>
         <dcterms:identifier xml:lang="en">{"id": "904e5fc7-3ede-4d12-9d86-44e7dd6da884", "value": "http://localhost:8000/f43e1471-5b06-4bd0-bcfc-32017f8f39fe"}</dcterms:identifier>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <skos:prefLabel xml:lang="en">{"id": "3e448ca9-f564-495b-a010-9bd5d3925427", "value": "Acrisols"}</skos:prefLabel>
@@ -33185,14 +33195,14 @@
       <skos:Concept rdf:about="http://localhost:8000/620cc9f3-fc9d-4e5e-aca4-749ed81e947f">
         <dcterms:identifier xml:lang="en">{"id": "861e2e9d-c91a-4664-a433-bec646581591", "value": "http://localhost:8000/620cc9f3-fc9d-4e5e-aca4-749ed81e947f"}</dcterms:identifier>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
-        <skos:scopeNote xml:lang="en">{"id": "60550847-8f5e-41e7-97de-9cf187bf506f", "value": "{\"id\": \"4d83a50d-8da4-4630-b720-e3950569b405\", \"value\": \"Andosols develop from materials ejected from volcanoes (e.g. ash, pumice, cinder) which weather to \nproduce specific clay minerals. In more humid climates, many Andosols develop a thick, dark topsoil \nas a result of the fixing of organic substances by aluminium that is released from the weathering of the \nclay minerals. Andosols are found along the Rift Valley in Eastern Africa, around Mount Cameroon,and \nin Madagascar. They have a high potential for agricultural production, but many suffer from strong \nphosphorus fixation due to high levels of active iron and aluminium\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "60550847-8f5e-41e7-97de-9cf187bf506f", "value": "Andosols develop from materials ejected from volcanoes (e.g. ash, pumice, cinder) which weather to \nproduce specific clay minerals. In more humid climates, many Andosols develop a thick, dark topsoil \nas a result of the fixing of organic substances by aluminium that is released from the weathering of the \nclay minerals. Andosols are found along the Rift Valley in Eastern Africa, around Mount Cameroon,and \nin Madagascar. They have a high potential for agricultural production, but many suffer from strong \nphosphorus fixation due to high levels of active iron and aluminium"}</skos:scopeNote>
         <skos:prefLabel xml:lang="en">{"id": "33a6c167-782f-44f0-aecb-aed89ecc9305", "value": "Andosols"}</skos:prefLabel>
       </skos:Concept>
     </skos:narrower>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/b6fa2275-585e-4df7-8116-9041b6588072">
         <dcterms:identifier xml:lang="en">{"id": "09815cc9-039a-4098-aea0-6a1c23094238", "value": "http://localhost:8000/b6fa2275-585e-4df7-8116-9041b6588072"}</dcterms:identifier>
-        <skos:scopeNote xml:lang="en">{"id": "3184dc4c-73ca-4f85-8f12-c419a0b00e3f", "value": "{\"id\": \"16523122-428b-4234-9e2b-4f19bb8d6f90\", \"value\": \"Luvisols have a distinct increase in clay content with depth as a result of clay movement from the upper \npart of the soil to the lower part. The clay is usually a mixture of kaolinite, illite and montmorillonite, \ngiving the soil a high nutrient-holding capacity. In general, Luvisols have a well-developed soil structure, \nwhich contributes to a good water-holding capacity. Luvisols in Africa are mainly found in the \nMediterranean region and in the southern and eastern parts of Africa on relatively young surfaces\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "3184dc4c-73ca-4f85-8f12-c419a0b00e3f", "value": "Luvisols have a distinct increase in clay content with depth as a result of clay movement from the upper \npart of the soil to the lower part. The clay is usually a mixture of kaolinite, illite and montmorillonite, \ngiving the soil a high nutrient-holding capacity. In general, Luvisols have a well-developed soil structure, \nwhich contributes to a good water-holding capacity. Luvisols in Africa are mainly found in the \nMediterranean region and in the southern and eastern parts of Africa on relatively young surfaces"}</skos:scopeNote>
         <skos:prefLabel xml:lang="en">{"id": "7eac4515-9388-4355-ba99-90c08c08ebba", "value": "Luvisols"}</skos:prefLabel>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
       </skos:Concept>
@@ -33200,7 +33210,7 @@
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/40b29dfb-5e97-41c5-af06-085c2f7ad558">
         <dcterms:identifier xml:lang="en">{"id": "ea66ebf5-6083-4bea-aa7e-615dd48738b4", "value": "http://localhost:8000/40b29dfb-5e97-41c5-af06-085c2f7ad558"}</dcterms:identifier>
-        <skos:scopeNote xml:lang="en">{"id": "7d8f455b-cf4b-4ef7-b06d-bb798eef1cf8", "value": "{\"id\": \"d1f4aeda-8123-4b60-b7c2-75605c5eec0e\", \"value\": \"Phaeozems are characterised by their, thick, dark-coloured, surface layer which is rich in organic \nmatter and well-supplied with nutrients. Their development requires a reasonable amount of \nprecipitation and a lush vegetation, preferably grasses. This characteristic distinguishes them from \nChernozems, which they border where conditions are wetter, and Kastanozems where conditions are \ndrier. Outside Africa, they are typical prairie soils. Most Phaeozems in Africa occur in the highlands, \nbut their distribution is quite limited\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "7d8f455b-cf4b-4ef7-b06d-bb798eef1cf8", "value": "Phaeozems are characterised by their, thick, dark-coloured, surface layer which is rich in organic \nmatter and well-supplied with nutrients. Their development requires a reasonable amount of \nprecipitation and a lush vegetation, preferably grasses. This characteristic distinguishes them from \nChernozems, which they border where conditions are wetter, and Kastanozems where conditions are \ndrier. Outside Africa, they are typical prairie soils. Most Phaeozems in Africa occur in the highlands, \nbut their distribution is quite limited"}</skos:scopeNote>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <skos:prefLabel xml:lang="en">{"id": "a28b4e2f-3361-4da6-84d7-b2acd6de23dd", "value": "Phaeozems"}</skos:prefLabel>
       </skos:Concept>
@@ -33215,7 +33225,7 @@
     </skos:narrower>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/8dbdf182-e802-4982-9aae-b120a2fcf815">
-        <skos:scopeNote xml:lang="en">{"id": "4a62a141-b107-4936-b34a-39f4b5af7a5c", "value": "{\"id\": \"d17980c9-d191-49cb-b765-d2b84787efee\", \"value\": \"Histosols, also known as peat, contain a high amount of organic matter, usually more than 20%, \nand have a high water content. Their bulk density is very low and when drained, they suffer from \nirreversible shrinkage and surface subsidence. Histosols are rather rare in Africa, occurring mostly \nin wetlands, isolated pockets in low-lying areas or depressions and in coastal regions where organic \ndebris accumulates. Their distribution is limited by the rapid decomposition of organic material in \ntropical regions due to the permanently high temperatures.\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "4a62a141-b107-4936-b34a-39f4b5af7a5c", "value": "Histosols, also known as peat, contain a high amount of organic matter, usually more than 20%, \nand have a high water content. Their bulk density is very low and when drained, they suffer from \nirreversible shrinkage and surface subsidence. Histosols are rather rare in Africa, occurring mostly \nin wetlands, isolated pockets in low-lying areas or depressions and in coastal regions where organic \ndebris accumulates. Their distribution is limited by the rapid decomposition of organic material in \ntropical regions due to the permanently high temperatures."}</skos:scopeNote>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <dcterms:identifier xml:lang="en">{"id": "b9999a93-09f8-4cdb-b984-7f6471f32b36", "value": "http://localhost:8000/8dbdf182-e802-4982-9aae-b120a2fcf815"}</dcterms:identifier>
         <skos:prefLabel xml:lang="en">{"id": "8b4d1a7a-53f6-45d1-a891-0e93b2bccfc9", "value": "Histosols"}</skos:prefLabel>
@@ -33226,7 +33236,7 @@
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/58780f88-9c09-4111-89f2-95697132c80f">
         <skos:prefLabel xml:lang="en">{"id": "a6910a5b-5a32-45b0-8c89-9bfd0b5f819c", "value": "Lixisols"}</skos:prefLabel>
-        <skos:scopeNote xml:lang="en">{"id": "69397941-836f-4ddb-bdb7-d742d8f05b13", "value": "{\"id\": \"4e2c4455-3015-4650-8ab5-ccfcb655035d\", \"value\": \"Lixisols are slightly acid soils that show a distinct increase in clay content with depth. The clay is predominantly \nkaolinite with limited capacity to hold nutrients. Occurring mainly in the dry savannah region with low biomass \nproduction, Lixisols do not hold much organic matter and lack a well developed soil structure. High-intensity \nrainfall will destroy any soil structure present making Lixisols prone to erosion. If the soil is not protected, a \ncrust may develop which prevents rain entering the soil. Overland flow will then erode the topsoil which is the \nmost fertile part. Wind erosion may be an issue as loose soil particles at the surface can easily be blown away\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "69397941-836f-4ddb-bdb7-d742d8f05b13", "value": "Lixisols are slightly acid soils that show a distinct increase in clay content with depth. The clay is predominantly \nkaolinite with limited capacity to hold nutrients. Occurring mainly in the dry savannah region with low biomass \nproduction, Lixisols do not hold much organic matter and lack a well developed soil structure. High-intensity \nrainfall will destroy any soil structure present making Lixisols prone to erosion. If the soil is not protected, a \ncrust may develop which prevents rain entering the soil. Overland flow will then erode the topsoil which is the \nmost fertile part. Wind erosion may be an issue as loose soil particles at the surface can easily be blown away"}</skos:scopeNote>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <dcterms:identifier xml:lang="en">{"id": "c130290e-00b1-4c6e-98d4-7a9bb34fc700", "value": "http://localhost:8000/58780f88-9c09-4111-89f2-95697132c80f"}</dcterms:identifier>
       </skos:Concept>
@@ -33235,7 +33245,7 @@
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/9f36d58e-124e-4d2a-8d80-ef56626525cb">
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
-        <skos:scopeNote xml:lang="en">{"id": "f11c0c44-a2c7-446d-ac58-0de0681a5982", "value": "{\"id\": \"8c311b43-a7b4-42e7-875c-4841c4491044\", \"value\": \"Nitisols develop mainly from basic iron-rich rocks such as basalt. Their main characteristics are a dark \nred colour and a well-developed structure that is nutty in appearance with shiny surfaces. The active \niron content (i.e. amorphous iron oxides and hydroxides) is high, which enforces strong bonding of \nsoil particles and the formation of the nut-shaped aggregates. The shiny surfaces are a mixture of clay \nand iron coatings. Most Nitisols are dominated by kaolinite clay. While common in eastern Africa, they \nalso occur in many other parts of Africa\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "f11c0c44-a2c7-446d-ac58-0de0681a5982", "value": "Nitisols develop mainly from basic iron-rich rocks such as basalt. Their main characteristics are a dark \nred colour and a well-developed structure that is nutty in appearance with shiny surfaces. The active \niron content (i.e. amorphous iron oxides and hydroxides) is high, which enforces strong bonding of \nsoil particles and the formation of the nut-shaped aggregates. The shiny surfaces are a mixture of clay \nand iron coatings. Most Nitisols are dominated by kaolinite clay. While common in eastern Africa, they \nalso occur in many other parts of Africa"}</skos:scopeNote>
         <skos:prefLabel xml:lang="en">{"id": "157f0f65-8705-4bad-9546-e0df33381ac7", "value": "Nitisols"}</skos:prefLabel>
         <dcterms:identifier xml:lang="en">{"id": "d48a00c5-1f78-436b-8329-9ae9b62dc18f", "value": "http://localhost:8000/9f36d58e-124e-4d2a-8d80-ef56626525cb"}</dcterms:identifier>
       </skos:Concept>
@@ -33245,14 +33255,14 @@
         <skos:prefLabel xml:lang="en">{"id": "d47cb9e2-cb4f-4008-8823-255b3b808f6c", "value": "Planosols"}</skos:prefLabel>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <dcterms:identifier xml:lang="en">{"id": "caa6aed3-db80-4e81-baba-fb0f5ac7ca01", "value": "http://localhost:8000/95f60bbc-4642-4f7c-b05f-acff7a61c273"}</dcterms:identifier>
-        <skos:scopeNote xml:lang="en">{"id": "d51656f5-6ee2-4704-bdfd-ea49f2ad21e2", "value": "{\"id\": \"91abbc2e-c076-49a0-8369-12980acf5735\", \"value\": \"The most important characteristic of Planosols is the very slow permeability of the subsoil which \ncauses water entering the soil to stagnate above this layer. The transition to the slowly permeable \nlayer is very sharp - clay content at least doubles or significantly increases. As a result of the frequent \nwaterlogging in the topsoil, iron and manganese are dissolved and precipitated as reddish-brown or \nblack concretions on both sides of the abrupt boundary. The removal of iron in the topsoil causes the \nstructure to collapse. Therefore, most Planosols have a structureless topsoil.\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "d51656f5-6ee2-4704-bdfd-ea49f2ad21e2", "value": "The most important characteristic of Planosols is the very slow permeability of the subsoil which \ncauses water entering the soil to stagnate above this layer. The transition to the slowly permeable \nlayer is very sharp - clay content at least doubles or significantly increases. As a result of the frequent \nwaterlogging in the topsoil, iron and manganese are dissolved and precipitated as reddish-brown or \nblack concretions on both sides of the abrupt boundary. The removal of iron in the topsoil causes the \nstructure to collapse. Therefore, most Planosols have a structureless topsoil."}</skos:scopeNote>
       </skos:Concept>
     </skos:narrower>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/e32d1237-d65e-486b-9150-b2c05d0a0392">
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <dcterms:identifier xml:lang="en">{"id": "9c87535f-28bb-4759-9ce5-cb15b17ccf4e", "value": "http://localhost:8000/e32d1237-d65e-486b-9150-b2c05d0a0392"}</dcterms:identifier>
-        <skos:scopeNote xml:lang="en">{"id": "8e82679a-8361-4ee9-aa67-9438cc66a525", "value": "{\"id\": \"11bb36d8-66b3-4d3e-8c2d-09413fc9a6ef\", \"value\": \"Durisols are associated with old surfaces in arid and \nsemi-arid environments in western South Africa, \nsouthern Namibia and along the coast of Morocco. \nThey display hardened (secondary) accumulations of \nsilica (SiO2\n ) in the soil. Durisols develop over long \nperiods during which the soil reaction is so alkaline \n(pH &gt; 8) that silicon becomes mobile. The dissolved \nsilicon precipitates as an amorphous opal, nodules \n(durinodes) and eventually, hard layers known as \nduripans develop (in South Africa these are known as \ndorbanks). Eventually, such hard pans may turn into \nsilcrete.\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "8e82679a-8361-4ee9-aa67-9438cc66a525", "value": "Durisols are associated with old surfaces in arid and \nsemi-arid environments in western South Africa, \nsouthern Namibia and along the coast of Morocco. \nThey display hardened (secondary) accumulations of \nsilica (SiO2\n ) in the soil. Durisols develop over long \nperiods during which the soil reaction is so alkaline \n(pH &gt; 8) that silicon becomes mobile. The dissolved \nsilicon precipitates as an amorphous opal, nodules \n(durinodes) and eventually, hard layers known as \nduripans develop (in South Africa these are known as \ndorbanks). Eventually, such hard pans may turn into \nsilcrete."}</skos:scopeNote>
         <skos:prefLabel xml:lang="en">{"id": "2fd6b672-5f10-41e3-bd0d-f79c3c3f7b9d", "value": "Durisols"}</skos:prefLabel>
       </skos:Concept>
     </skos:narrower>
@@ -33260,7 +33270,7 @@
       <skos:Concept rdf:about="http://localhost:8000/0287672d-c3e9-4240-b833-441f435d22f9">
         <skos:prefLabel xml:lang="en">{"id": "5a4a16b7-8a53-461a-af96-4b319cd6b576", "value": "Regosols"}</skos:prefLabel>
         <dcterms:identifier xml:lang="en">{"id": "c04659a2-e8f3-4522-95d9-4fa89ba7edcf", "value": "http://localhost:8000/0287672d-c3e9-4240-b833-441f435d22f9"}</dcterms:identifier>
-        <skos:scopeNote xml:lang="en">{"id": "18ef1dd9-a7e8-4e12-95db-c94d06edea8f", "value": "{\"id\": \"a2a3a825-9606-4197-b15f-c96782d6e7ac\", \"value\": \"Regosols are weakly developed mineral soils in unconsolidated medium and fine-textured material - more \ncoarse-textured soils are Arenosols (in the case of sand) or Leptosols (in the case of gravel). Regosols \nshow only slight signs of soil development - some accumulation of organic matter producing a somewhat \ndarker topsoil is often the only evidence of soil formation. Limiting factors for soil development range \nfrom low temperatures, prolonged dryness, characteristics of the parent material or erosion. Regosols \nare extensive in eroding lands such as mountains or deserts where soil formation is generally absent.\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "18ef1dd9-a7e8-4e12-95db-c94d06edea8f", "value": "Regosols are weakly developed mineral soils in unconsolidated medium and fine-textured material - more \ncoarse-textured soils are Arenosols (in the case of sand) or Leptosols (in the case of gravel). Regosols \nshow only slight signs of soil development - some accumulation of organic matter producing a somewhat \ndarker topsoil is often the only evidence of soil formation. Limiting factors for soil development range \nfrom low temperatures, prolonged dryness, characteristics of the parent material or erosion. Regosols \nare extensive in eroding lands such as mountains or deserts where soil formation is generally absent."}</skos:scopeNote>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
       </skos:Concept>
     </skos:narrower>
@@ -33268,13 +33278,13 @@
       <skos:Concept rdf:about="http://localhost:8000/d2389f33-e202-4b64-9d26-3fba7b8c1bef">
         <dcterms:identifier xml:lang="en">{"id": "7585eb58-92b9-4776-87c7-a681d4fbbc13", "value": "http://localhost:8000/d2389f33-e202-4b64-9d26-3fba7b8c1bef"}</dcterms:identifier>
         <skos:prefLabel xml:lang="en">{"id": "02eb7366-1e20-4821-ac25-c3107277fe16", "value": "Calcisols"}</skos:prefLabel>
-        <skos:scopeNote xml:lang="en">{"id": "049f8e92-2b9b-4188-b61d-82b39b3a3394", "value": "{\"id\": \"eefd3f6d-638b-4c39-aa64-7641d8c5af93\", \"value\": \"Calcisols occur in many parts of Africa, especially where the climate is dry enough to allow the \naccumulation of calcium carbonate in the soil. They form through the leaching of carbonates from the \nupper part of the soil which precipitate when the subsoil becomes oversaturated, from carbonate\nrich water moving through the soil or by the evaporation of water which leaves behind dissolved \ncarbonates. Precipitated calcium carbonate can fill the pores in the soil, thereby acting as a cementing \nagent, and can form a solid hard pan (calcrete) that is impenetrable to plant roots\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "049f8e92-2b9b-4188-b61d-82b39b3a3394", "value": "Calcisols occur in many parts of Africa, especially where the climate is dry enough to allow the \naccumulation of calcium carbonate in the soil. They form through the leaching of carbonates from the \nupper part of the soil which precipitate when the subsoil becomes oversaturated, from carbonate\nrich water moving through the soil or by the evaporation of water which leaves behind dissolved \ncarbonates. Precipitated calcium carbonate can fill the pores in the soil, thereby acting as a cementing \nagent, and can form a solid hard pan (calcrete) that is impenetrable to plant roots"}</skos:scopeNote>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
       </skos:Concept>
     </skos:narrower>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/b236da0d-6182-416d-bcb9-aeadd51d2946">
-        <skos:scopeNote xml:lang="en">{"id": "073f9eb3-b195-45e9-a8e6-a873c84631d7", "value": "{\"id\": \"97f70851-0163-45d8-b336-308cdbd8374e\", \"value\": \"Alisols have a higher clay content in the subsoil than in the topsoil as a result of clay migration. \nAlisols have a low base saturation at certain depths and high-activity clays (e.g. vermiculite, illite and \nmontmorillonite) are present in the clay-rich horizon. The acidity is caused by the weathering of \nminerals which release a large amount of aluminium - often at levels that are toxic to most crops. They \noccur predominantly in humid tropical, humid subtropical and warm temperate regions.\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "073f9eb3-b195-45e9-a8e6-a873c84631d7", "value": "Alisols have a higher clay content in the subsoil than in the topsoil as a result of clay migration. \nAlisols have a low base saturation at certain depths and high-activity clays (e.g. vermiculite, illite and \nmontmorillonite) are present in the clay-rich horizon. The acidity is caused by the weathering of \nminerals which release a large amount of aluminium - often at levels that are toxic to most crops. They \noccur predominantly in humid tropical, humid subtropical and warm temperate regions."}</skos:scopeNote>
         <dcterms:identifier xml:lang="en">{"id": "e98bb3d6-728d-4a62-95b4-7ccc95957139", "value": "http://localhost:8000/b236da0d-6182-416d-bcb9-aeadd51d2946"}</dcterms:identifier>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <skos:prefLabel xml:lang="en">{"id": "072aebe7-8f3c-48af-9dd6-0b4d66cd64cc", "value": "Alisols"}</skos:prefLabel>
@@ -33284,7 +33294,7 @@
       <skos:Concept rdf:about="http://localhost:8000/212b8315-32e2-4fd0-bae6-54ceb64e7585">
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <dcterms:identifier xml:lang="en">{"id": "34a667d9-e3ac-48d4-805e-6a30c5d6ae30", "value": "http://localhost:8000/212b8315-32e2-4fd0-bae6-54ceb64e7585"}</dcterms:identifier>
-        <skos:scopeNote xml:lang="en">{"id": "21e6132a-cd4f-4595-ab87-08afd8ffe55e", "value": "{\"id\": \"8ee9aaf9-be52-4a51-83c9-4e5fc6085245\", \"value\": \"Technosols contain large quantities of man-made \nartefacts (e.g. household garbage or industrial \nwaste), or contain material that has been brought \nto the surface (e.g. mine dumps or oil spills) or are \nsoils that have been sealed by an artificial surface (e.g. \nroads, hard standing areas). They often contain toxic \nmaterial. Most Technosols occur in and around urban \nareas and mining areas\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "21e6132a-cd4f-4595-ab87-08afd8ffe55e", "value": "Technosols contain large quantities of man-made \nartefacts (e.g. household garbage or industrial \nwaste), or contain material that has been brought \nto the surface (e.g. mine dumps or oil spills) or are \nsoils that have been sealed by an artificial surface (e.g. \nroads, hard standing areas). They often contain toxic \nmaterial. Most Technosols occur in and around urban \nareas and mining areas"}</skos:scopeNote>
         <skos:prefLabel xml:lang="en">{"id": "5fe852aa-a471-4067-999e-a9424253d44a", "value": "Technosols"}</skos:prefLabel>
       </skos:Concept>
     </skos:narrower>
@@ -33292,13 +33302,13 @@
       <skos:Concept rdf:about="http://localhost:8000/e3135ec5-74b4-4d3d-8572-b5cbeffcf73a">
         <dcterms:identifier xml:lang="en">{"id": "7dfe00da-5820-4920-b306-eedd443f9109", "value": "http://localhost:8000/e3135ec5-74b4-4d3d-8572-b5cbeffcf73a"}</dcterms:identifier>
         <skos:prefLabel xml:lang="en">{"id": "7a681bce-6aca-4bcf-b8b7-c0a48ed5b308", "value": "Vertisols"}</skos:prefLabel>
-        <skos:scopeNote xml:lang="en">{"id": "b41dcadd-8bff-421f-9694-13ae6969fdd1", "value": "{\"id\": \"a89709a2-eae7-497c-9e40-fabd84f8668c\", \"value\": \"Vertisols are clayey soils that exhibit wide cracks which open and close periodically upon drying and \nwetting. This is caused by the presence of the clay mineral, montmorillonite, which takes up water \nwhen it becomes wet (and expands) and releases the water again upon drying out (shrinks). This \nprocess brings material from the surface into the subsoil giving rise to a \u2018mixed or churned\u2019 soil (see \npage 27). Vertisols are widespread in Africa; especially in the Maghreb, Sudan and Ethiopia.\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "b41dcadd-8bff-421f-9694-13ae6969fdd1", "value": "Vertisols are clayey soils that exhibit wide cracks which open and close periodically upon drying and \nwetting. This is caused by the presence of the clay mineral, montmorillonite, which takes up water \nwhen it becomes wet (and expands) and releases the water again upon drying out (shrinks). This \nprocess brings material from the surface into the subsoil giving rise to a \u2018mixed or churned\u2019 soil (see \npage 27). Vertisols are widespread in Africa; especially in the Maghreb, Sudan and Ethiopia."}</skos:scopeNote>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
       </skos:Concept>
     </skos:narrower>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/7eda866d-8e52-4108-9349-a9da5e78a004">
-        <skos:scopeNote xml:lang="en">{"id": "5c045b2d-16d7-4abb-ad28-6074cfe0e73e", "value": "{\"id\": \"cf38e630-8da4-420a-8d92-8fc119e3fdbe\", \"value\": \"Anthrosols are formed through human activities \nsuch as the addition of organic material, household \nwastes, lime, charcoal, earth-sods or mineral matter. \nThe added material is usually deeply tilled into the \noriginal soil. In most cases, a buried soil can still be \nfound at some depth from the surface. Anthrosols \ninclude \u2018Paddy Soil\u2019 where the long-term cultivation \nof rice causes unique soil characteristics as a result \nof the repeated lack of oxygen. The morphological \nand chemical characteristics of these soils vary and \ndepend on the specific human activity.\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "5c045b2d-16d7-4abb-ad28-6074cfe0e73e", "value": "Anthrosols are formed through human activities \nsuch as the addition of organic material, household \nwastes, lime, charcoal, earth-sods or mineral matter. \nThe added material is usually deeply tilled into the \noriginal soil. In most cases, a buried soil can still be \nfound at some depth from the surface. Anthrosols \ninclude \u2018Paddy Soil\u2019 where the long-term cultivation \nof rice causes unique soil characteristics as a result \nof the repeated lack of oxygen. The morphological \nand chemical characteristics of these soils vary and \ndepend on the specific human activity."}</skos:scopeNote>
         <dcterms:identifier xml:lang="en">{"id": "c9fbd2ba-fc9f-4eb2-97bd-774a49c9818e", "value": "http://localhost:8000/7eda866d-8e52-4108-9349-a9da5e78a004"}</dcterms:identifier>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <skos:prefLabel xml:lang="en">{"id": "ababa906-72ef-4a66-b074-6e5afd1341a9", "value": "Anthrosols"}</skos:prefLabel>
@@ -33799,7 +33809,8 @@
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/09f67380-cc95-4c17-9558-00c3d721c964">
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
-        <skos:prefLabel xml:lang="en">{"id": "3d07110b-fc12-4c2d-836c-3e68e54e4d51", "value": "Oxygen Isotope analysis"}</skos:prefLabel>
+        <skos:prefLabel xml:lang="en">{"id": "3d07110b-fc12-4c2d-836c-3e68e54e4d51", "value": "Oxygen isotope analysis"}</skos:prefLabel>
+        <skos:altLabel xml:lang="en">{"id": "3c8c500f-b71b-4c38-b7f0-ffa35059853d", "value": "Oxygen Isotope analysis"}</skos:altLabel>
         <skos:scopeNote xml:lang="en">{"id": "75c09e23-eaad-4d48-9f3e-cc602a13ef9f", "value": "The use of oxygen (O) isotope ratios in ice or ocean sediment cores to date global environmental change."}</skos:scopeNote>
         <dcterms:identifier xml:lang="en">{"id": "ef4a2907-ee12-4c97-91c2-8db7358d3dfa", "value": "http://localhost:8000/09f67380-cc95-4c17-9558-00c3d721c964"}</dcterms:identifier>
       </skos:Concept>
@@ -33816,7 +33827,8 @@
       <skos:Concept rdf:about="http://localhost:8000/502ab1ac-c11a-4c38-8139-152817fc2d87">
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <skos:scopeNote xml:lang="en">{"id": "3a0e7471-8de2-4b0c-b58d-275a6c8d413e", "value": "A dating technique for the founding of individual populations based on the assumption of steady rates of mutation in mitochondrial DNA. Sometimes used to produce dates for stratigraphic layers containing fossil specimens of populations."}</skos:scopeNote>
-        <skos:prefLabel xml:lang="en">{"id": "99b90f55-18bd-4a89-88bb-89d271678758", "value": "Mitochondrial dna"}</skos:prefLabel>
+        <skos:prefLabel xml:lang="en">{"id": "99b90f55-18bd-4a89-88bb-89d271678758", "value": "Mitochondrial DNA"}</skos:prefLabel>
+        <skos:altLabel xml:lang="en">{"id": "5f66d57d-d4b4-4669-9b75-e3f83d784e85", "value": "Mitochondrial dna"}</skos:altLabel>
         <dcterms:identifier xml:lang="en">{"id": "d0538aa6-8ae1-4375-bd1d-ae41252bd90d", "value": "http://localhost:8000/502ab1ac-c11a-4c38-8139-152817fc2d87"}</dcterms:identifier>
       </skos:Concept>
     </skos:narrower>
@@ -33842,7 +33854,8 @@
       <skos:Concept rdf:about="http://localhost:8000/85c417c3-8926-4c01-9833-0d4b5f5d1c95">
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <skos:scopeNote xml:lang="en">{"id": "048bc927-6dd7-4321-954e-3191a07401bf", "value": "A technique which uses the measurement of decay in radioactive lead (Pb) isotopes to determine a date. Useful for sediments and lead-based paints between 1 and 400 years old."}</skos:scopeNote>
-        <skos:prefLabel xml:lang="en">{"id": "fe0776f8-ee37-40b5-bf1a-47a6c5746606", "value": "Lead Isotope dating"}</skos:prefLabel>
+        <skos:prefLabel xml:lang="en">{"id": "fe0776f8-ee37-40b5-bf1a-47a6c5746606", "value": "Lead isotope dating"}</skos:prefLabel>
+        <skos:altLabel xml:lang="en">{"id": "65982c48-8ad1-4298-a63a-0ca7bc1dc660", "value": "Lead Isotope dating"}</skos:altLabel>
         <dcterms:identifier xml:lang="en">{"id": "c9fd463a-d7d3-482d-9f01-76fce3c472e3", "value": "http://localhost:8000/85c417c3-8926-4c01-9833-0d4b5f5d1c95"}</dcterms:identifier>
       </skos:Concept>
     </skos:narrower>
@@ -34122,7 +34135,7 @@
         <skos:prefLabel xml:lang="en">{"id": "d5e9697b-9404-4e7a-b100-7f03996081d4", "value": "Metamorphic"}</skos:prefLabel>
         <dcterms:identifier xml:lang="en">{"id": "05e14aab-a51e-42a9-a630-d5609dee7998", "value": "http://localhost:8000/9d7897fb-592a-45d4-b6c7-76efac149d24"}</dcterms:identifier>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
-        <skos:scopeNote xml:lang="en">{"id": "77ce09c5-d46b-4d97-abab-01bc41e29f4d", "value": "{\"id\": \"646df79f-e590-435f-96d7-206dc7308060\", \"value\": \"Any rock that has been altered by metamorphism, involving heating and pressure. Also known as tertiary rock because metamorphic rock is derived from primary igneous rocks and secondary sedimentary rocks.\n denoting or relating to rock that has undergone transformation by heat, pressure, or other natural agencies, e.g. in the folding of strata or the nearby  intrusion of igneous rocks.\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "77ce09c5-d46b-4d97-abab-01bc41e29f4d", "value": "Any rock that has been altered by metamorphism, involving heating and pressure. Also known as tertiary rock because metamorphic rock is derived from primary igneous rocks and secondary sedimentary rocks.\n denoting or relating to rock that has undergone transformation by heat, pressure, or other natural agencies, e.g. in the folding of strata or the nearby  intrusion of igneous rocks."}</skos:scopeNote>
       </skos:Concept>
     </skos:narrower>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
@@ -34745,7 +34758,7 @@
       <skos:Concept rdf:about="http://localhost:8000/638bcc26-fa43-4c1d-9f51-2dbb11fd265f">
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <dcterms:identifier xml:lang="en">{"id": "b7b07931-3600-49c9-97a9-aa9c4c4d3199", "value": "http://localhost:8000/638bcc26-fa43-4c1d-9f51-2dbb11fd265f"}</dcterms:identifier>
-        <skos:prefLabel xml:lang="en">{"id": "7a07a05d-c37a-41fa-8518-d0f466decb18", "value": "Ellipsoidal 2D. Axes: latitude, longitude. orientations: north, east. UoM: DMS"}</skos:prefLabel>
+        <skos:prefLabel xml:lang="en">{"id": "7a07a05d-c37a-41fa-8518-d0f466decb18", "value": "Ellipsoidal 2D. Axes: latitude, longitude. Orientations: north, east. UoM: DMS"}</skos:prefLabel>
       </skos:Concept>
     </skos:narrower>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
@@ -34988,7 +35001,7 @@
     <skos:prefLabel xml:lang="en">{"id": "dff7ee33-f650-4851-af31-d2115e36890d", "value": "Current"}</skos:prefLabel>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
     <dcterms:identifier xml:lang="en">{"id": "4cff7b7a-c7ee-432c-9ad8-e82d84cb82ac", "value": "http://localhost:8000/f2aa5cfc-89ae-494d-a368-426120f078f3"}</dcterms:identifier>
-    <skos:scopeNote xml:lang="en">{"id": "bcc6f793-3706-4996-9b2c-3e2e929305fa", "value": "{\"id\": \"6f5809f4-61cc-41c8-ac1c-dd5499293f7e\", \"value\": \"this geometry is the current one represented in Arches (i.e. \"Current\")\"}"}</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">{"id": "bcc6f793-3706-4996-9b2c-3e2e929305fa", "value": "This geometry is the current one represented in Arches."}</skos:scopeNote>
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/ebf1a86c-a4d6-43db-9233-a9e133030eb5">
     <skos:prefLabel xml:lang="en">{"id": "8be512d8-0212-4123-a801-86fccb931296", "value": "Meroitic"}</skos:prefLabel>
@@ -35370,14 +35383,14 @@
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/5412a6b8-393d-4a1f-9697-a383012f4aa6">
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
-        <skos:scopeNote xml:lang="en">{"id": "64c39865-a872-43b6-a72c-4ac2342aa9c1", "value": "{\"id\": \"8dffc791-3dca-4762-9250-08e608c4b3c5\", \"value\": \"WGS\u202f84 / UTM zone\u202f36S\nA UTM projection for the southern hemisphere Zone 36S, used in East and Southern Africa (e.g., enya. Malawi. Mozambique. Rwanda. South Africa. Tanzania. Uganda. Zambia. Zimbabwe) https://epsg.io/32736?utm_source\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "64c39865-a872-43b6-a72c-4ac2342aa9c1", "value": "WGS\u202f84 / UTM zone\u202f36S\nA UTM projection for the southern hemisphere Zone 36S, used in East and Southern Africa (e.g., Kenya. Malawi. Mozambique. Rwanda. South Africa. Tanzania. Uganda. Zambia. Zimbabwe) https://epsg.io/32736?utm_source"}</skos:scopeNote>
         <dcterms:identifier xml:lang="en">{"id": "ae6b0c47-e499-4084-84a7-fd772f0d4e0c", "value": "http://localhost:8000/5412a6b8-393d-4a1f-9697-a383012f4aa6"}</dcterms:identifier>
         <skos:prefLabel xml:lang="en">{"id": "3c45630b-6529-47b9-8c5d-5ee1e9ab0e9a", "value": "32736"}</skos:prefLabel>
       </skos:Concept>
     </skos:narrower>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/89da338a-5ecd-46ff-8955-c01cf16d7f97">
-        <skos:scopeNote xml:lang="en">{"id": "5db6677b-549e-48ba-adf8-dd873331a7e7", "value": "{\"id\": \"ab61d024-6e07-4d85-a8b5-f77adf27227c\", \"value\": \"WGS 84 / Equi7 Africa\nA continent-wide azimuthal equidistant projection designed for raster/mapping across Africa and the Arabian Peninsula https://epsg.io/27701\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "5db6677b-549e-48ba-adf8-dd873331a7e7", "value": "WGS 84 / Equi7 Africa\nA continent-wide azimuthal equidistant projection designed for raster/mapping across Africa and the Arabian Peninsula https://epsg.io/27701"}</skos:scopeNote>
         <dcterms:identifier xml:lang="en">{"id": "fffaefb1-7df5-4b9b-a44b-4edeb036b535", "value": "http://localhost:8000/89da338a-5ecd-46ff-8955-c01cf16d7f97"}</dcterms:identifier>
         <skos:prefLabel xml:lang="en">{"id": "27dea781-6ee7-4972-aeaa-28ec04963acb", "value": "27701"}</skos:prefLabel>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
@@ -35405,7 +35418,7 @@
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <skos:prefLabel xml:lang="en">{"id": "bc0105cf-7552-43c6-9faa-cabbfafef955", "value": "32628"}</skos:prefLabel>
         <dcterms:identifier xml:lang="en">{"id": "d4a24f80-a83c-4b04-ab2e-17881c2a05de", "value": "http://localhost:8000/b766ddcc-7a62-4f1d-81af-3863c47e3a63"}</dcterms:identifier>
-        <skos:scopeNote xml:lang="en">{"id": "973267ae-6c83-41e4-aa38-fa1b0a4a4a40", "value": "{\"id\": \"f5bf6092-f7d3-4e60-84a7-d4dc9af40483\", \"value\": \"WGS\u202f84 / UTM zone\u202f28N\nA UTM projection for the northern hemisphere Zone 28N, covering west Africa from 18\u00b0W to 12\u00b0W, including Morocco, Senegal, and others.https://epsg.io/32628?utm_source\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "973267ae-6c83-41e4-aa38-fa1b0a4a4a40", "value": "WGS\u202f84 / UTM zone\u202f28N\nA UTM projection for the northern hemisphere Zone 28N, covering west Africa from 18\u00b0W to 12\u00b0W, including Morocco, Senegal, and others.https://epsg.io/32628?utm_source"}</skos:scopeNote>
       </skos:Concept>
     </skos:narrower>
     <skos:narrower>
@@ -35413,10 +35426,11 @@
         <skos:prefLabel xml:lang="en">{"id": "5496fb91-8e07-4bb0-ba3c-5f1c3eb41462", "value": "21036"}</skos:prefLabel>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <dcterms:identifier xml:lang="en">{"id": "e3a8c01a-5ad3-46ab-84cf-e89be231262d", "value": "http://localhost:8000/e2684822-bec3-429b-bba3-7b36f5f579a2"}</dcterms:identifier>
-        <skos:scopeNote xml:lang="en">{"id": "b346784c-0987-47a3-9c4e-07a71daed9c2", "value": "{\"id\": \"b7da46fe-c3b5-4b76-9a2b-cc16aff5db65\", \"value\": \"Arc\u202f1960 / UTM zone\u202f36S\nBased on the Arc\u202f1960 datum with UTM Zone 36 South\u2014covering parts of Kenya, Tanzania, and Uganda.\nhttps://epsg.io/21036?utm_source\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "b346784c-0987-47a3-9c4e-07a71daed9c2", "value": "Arc\u202f1960 / UTM zone\u202f36S\nBased on the Arc\u202f1960 datum with UTM Zone 36 South\u2014covering parts of Kenya, Tanzania, and Uganda.\nhttps://epsg.io/21036?utm_source"}</skos:scopeNote>
       </skos:Concept>
     </skos:narrower>
     <skos:prefLabel xml:lang="en">{"id": "021b2f98-d17f-4a29-869a-82add77dd0a0", "value": "EPSG"}</skos:prefLabel>
+    <skos:narrower rdf:resource="http://localhost:8000/03d136fa-dae9-4a57-ba21-855f724cb589"/>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/978b694b-86c5-453d-9302-a89408885c32">
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
@@ -35497,7 +35511,8 @@
     </skos:narrower>
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/7a00f2f6-a801-4fef-ae6d-9569a5472b71">
-    <skos:prefLabel xml:lang="en">{"id": "83e4b08b-a3a5-483c-80df-1ab5be533b29", "value": "Non-for-profit"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">{"id": "83e4b08b-a3a5-483c-80df-1ab5be533b29", "value": "Not-for-profit"}</skos:prefLabel>
+    <skos:altLabel xml:lang="en">{"id": "9dd65ea0-63b7-4fa7-ade0-f344ea683493", "value": "Non-for-profit"}</skos:altLabel>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
     <skos:altLabel xml:lang="en">{"id": "fcfcb967-13aa-4a2c-a59a-d72b9b8147a4", "value": "Non profit"}</skos:altLabel>
     <dcterms:identifier xml:lang="en">{"id": "cc14209f-af49-4a7c-8660-d207173d28e1", "value": "http://localhost:8000/7a00f2f6-a801-4fef-ae6d-9569a5472b71"}</dcterms:identifier>
@@ -36091,6 +36106,7 @@
       </skos:Concept>
     </skos:narrower>
     <skos:prefLabel xml:lang="en">{"id": "23ac12ed-b1f7-4c8d-981f-2c77e202a383", "value": "Designation"}</skos:prefLabel>
+    <skos:narrower rdf:resource="http://localhost:8000/f249d473-2f38-4896-b82e-ad32eba7a2f7"/>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/05d3d078-9679-4691-98d5-a819431cf48f">
         <dcterms:identifier xml:lang="en">{"id": "450612e8-6416-4406-b84a-eab44c589f36", "value": "http://localhost:8000/05d3d078-9679-4691-98d5-a819431cf48f"}</dcterms:identifier>
@@ -36166,7 +36182,7 @@
         <dcterms:identifier xml:lang="en">{"id": "c2697e3b-2fc8-479b-973e-5fa9acab2dcb", "value": "http://localhost:8000/a4affadf-b0c1-4d53-b5bc-47b88c90ffa2"}</dcterms:identifier>
         <skos:altLabel xml:lang="en">{"id": "1df5b254-8840-4161-ab33-c2d6a7cb237c", "value": "WHS"}</skos:altLabel>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
-        <skos:scopeNote xml:lang="fr">{"id": "7b88b02a-bbf9-41b8-8668-1aa5377dc9e8", "value": "{\"id\": \"32c53881-d120-4998-9072-bb2a445ada9a\", \"value\": \"Sites du patrimoine culturel et/ou naturel consid\u00e9r\u00e9s comme ayant une \"valeur universelle exceptionnelle\", qui peut \u00eatre culturelle, historique, scientifique ou religieuse. Les sites sont inscrits sur la liste du patrimoine mondial par le Comit\u00e9 du patrimoine mondial s'ils r\u00e9pondent \u00e0 au moins un des dix crit\u00e8res utilis\u00e9s pour d\u00e9finir leur valeur universelle pour l'humanit\u00e9.\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="fr">{"id": "7b88b02a-bbf9-41b8-8668-1aa5377dc9e8", "value": "Sites du patrimoine culturel et/ou naturel consid\u00e9r\u00e9s comme ayant une \"valeur universelle exceptionnelle\", qui peut \u00eatre culturelle, historique, scientifique ou religieuse. Les sites sont inscrits sur la liste du patrimoine mondial par le Comit\u00e9 du patrimoine mondial s'ils r\u00e9pondent \u00e0 au moins un des dix crit\u00e8res utilis\u00e9s pour d\u00e9finir leur valeur universelle pour l'humanit\u00e9."}</skos:scopeNote>
       </skos:Concept>
     </skos:narrower>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
@@ -36343,6 +36359,7 @@
     </skos:narrower>
     <skos:narrower rdf:resource="http://localhost:8000/fbf2fe5f-f9ac-4c3a-a552-935957686d7d"/>
     <skos:prefLabel xml:lang="en">{"id": "46021f99-9bb4-4d3d-9f62-43b68fc5a513", "value": "Soil texture"}</skos:prefLabel>
+    <skos:narrower rdf:resource="http://localhost:8000/9a81330b-416d-45ef-932e-58b80ee4d413"/>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/a7adaf47-3948-4975-b2a3-c5cff793a99c">
@@ -36368,7 +36385,7 @@
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/879f40d0-3417-4341-939b-1e4ce9982b6c">
         <dcterms:identifier xml:lang="en">{"id": "80c61103-816e-426d-96ca-7156bb816307", "value": "http://localhost:8000/879f40d0-3417-4341-939b-1e4ce9982b6c"}</dcterms:identifier>
-        <skos:prefLabel xml:lang="en">{"id": "9ac932dd-8c37-4981-8973-99736f22db3d", "value": "Sandy caly loam"}</skos:prefLabel>
+        <skos:prefLabel xml:lang="en">{"id": "9ac932dd-8c37-4981-8973-99736f22db3d", "value": "Sandy clay loam"}</skos:prefLabel>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
       </skos:Concept>
     </skos:narrower>
@@ -36748,6 +36765,7 @@
       <skos:Concept rdf:about="http://localhost:8000/bb3271b8-ed02-492b-888a-b5e146dab705">
         <dcterms:identifier xml:lang="en">{"id": "b73bf749-d19c-49e3-aba8-dc61dd8d7b3c", "value": "http://localhost:8000/bb3271b8-ed02-492b-888a-b5e146dab705"}</dcterms:identifier>
         <skos:prefLabel xml:lang="fr">{"id": "b1af5678-8c6c-44e9-9331-6fbf9380ccd4", "value": "Rare"}</skos:prefLabel>
+        <skos:scopeNote xml:lang="fr">{"id": "8018a829-c1d6-45ad-a9c1-e8fdd66b04b7", "value": "Moins de 5 %."}</skos:scopeNote>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <skos:prefLabel xml:lang="en">{"id": "b7452759-5142-4481-bd29-d3fdc70a7a14", "value": "Sparse"}</skos:prefLabel>
         <skos:scopeNote xml:lang="en">{"id": "d1ca702d-af5e-4a39-b2a5-5cf87143f3bd", "value": "Less than 5%"}</skos:scopeNote>
@@ -36762,6 +36780,7 @@
       </skos:Concept>
     </skos:narrower>
     <skos:prefLabel xml:lang="en">{"id": "fb193ad8-a171-42b7-abe7-404cceff701f", "value": "Density of materials"}</skos:prefLabel>
+    <skos:narrower rdf:resource="http://localhost:8000/0cf468fa-b52f-4f7a-ad72-717b8158c1b7"/>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/8b34f1b4-2c19-4551-8977-331bdd451541">
         <skos:altLabel xml:lang="en">{"id": "952ad66e-6fc1-4ec1-97da-67054a0944c6", "value": "Single find"}</skos:altLabel>
@@ -36784,6 +36803,7 @@
     <skos:narrower rdf:resource="http://localhost:8000/56d51a5e-ccef-4b63-9e02-479042de8139"/>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/0a171942-5afd-42f6-8cf3-40bc87cedf26">
+        <skos:scopeNote xml:lang="fr">{"id": "ff486334-80d4-4b7c-aa54-75b897aa3703", "value": "Entre 50 et 80 %."}</skos:scopeNote>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <skos:prefLabel xml:lang="en">{"id": "c910fc12-a0c3-44a5-9b2b-c5fc77504866", "value": "Moderate/High"}</skos:prefLabel>
         <skos:scopeNote xml:lang="en">{"id": "035d91ce-9a57-416f-a4f7-74a8d7d108a6", "value": "Between 50% and 80%"}</skos:scopeNote>
@@ -36793,6 +36813,7 @@
     </skos:narrower>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/2c6d6de1-f81b-4432-8a24-6458e4775ebb">
+        <skos:scopeNote xml:lang="fr">{"id": "ed3db029-1f96-4f83-bbc6-ebeda39b67cc", "value": "Entre 5 % et 30 %"}</skos:scopeNote>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <skos:prefLabel xml:lang="en">{"id": "286cde18-64a9-43c2-a4c1-de864e75fc47", "value": "Sparse/Moderate"}</skos:prefLabel>
         <skos:scopeNote xml:lang="en">{"id": "de8e04e5-89e9-400b-9a76-9adae7d43ab5", "value": "Between 5% and 30%"}</skos:scopeNote>
@@ -38618,6 +38639,7 @@
       <skos:Concept rdf:about="http://localhost:8000/b0dc89a3-63c2-4d2c-8525-e4352d631a89">
         <dcterms:identifier xml:lang="en">{"id": "58126059-a9d3-4507-9b80-6bc1b34222fc", "value": "http://localhost:8000/b0dc89a3-63c2-4d2c-8525-e4352d631a89"}</dcterms:identifier>
         <skos:prefLabel xml:lang="en">{"id": "2e8ee2cc-f1c0-480d-9384-fa9027610fcf", "value": "Current"}</skos:prefLabel>
+        <skos:scopeNote xml:lang="en">{"id": "74047136-f1c9-484b-a29b-1ddbbc9f9873", "value": "The name by which the site is known and referred to today."}</skos:scopeNote>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
       </skos:Concept>
     </skos:narrower>
@@ -38714,6 +38736,8 @@
     </skos:narrower>
     <dcterms:identifier xml:lang="en">{"id": "8607406d-84fb-4f15-b6cb-a25df38354d4", "value": "http://localhost:8000/08acf78f-d779-4856-9295-58be4d8b86fc"}</dcterms:identifier>
     <skos:prefLabel xml:lang="en">{"id": "5883d5d2-6c6e-48c9-a683-4258c75b6afe", "value": "Cultural heritage site"}</skos:prefLabel>
+    <skos:narrower rdf:resource="http://localhost:8000/1e3f690a-168e-4c89-bfe3-b02849a641fa"/>
+    <skos:narrower rdf:resource="http://localhost:8000/570b96b8-5040-4121-bfb9-b3d59a5cfd0c"/>
     <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/484c9216-bf74-4f34-bdc8-963fd25b7c17">
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
@@ -39046,6 +39070,7 @@
   <skos:Concept rdf:about="http://localhost:8000/5401f2f7-a5ee-4e15-b361-4d4a93fa8af2">
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
     <skos:prefLabel xml:lang="en">{"id": "859f4bfd-3acd-4ba4-a1ae-fc4bfda80fb6", "value": "Map reference ID"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">{"id": "4e5a83db-46ae-49e3-b8ab-144b2e05e0c8", "value": "Identifiant de carte de référence"}</skos:prefLabel>
     <dcterms:identifier xml:lang="en">{"id": "3bef224b-b726-4c58-858f-3c88b96a9a58", "value": "http://localhost:8000/5401f2f7-a5ee-4e15-b361-4d4a93fa8af2"}</dcterms:identifier>
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/06be7ae9-699e-4cf7-af67-44d117435982">
@@ -39545,7 +39570,7 @@
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
         <dcterms:identifier xml:lang="en">{"id": "38e53dde-6c94-4021-b9e2-fbd2a3a7d220", "value": "http://localhost:8000/54735d1b-026a-41f4-8afc-c6ee6beb23cc"}</dcterms:identifier>
         <skos:prefLabel xml:lang="en">{"id": "2dd3fa67-54e2-4b44-b1a4-331caea13525", "value": "Former"}</skos:prefLabel>
-        <skos:scopeNote xml:lang="en">{"id": "1bc5304a-5098-45a7-b6dd-9d29243d7ec9", "value": "{\"id\": \"6c05324f-295f-45d9-8b13-f6e14c9fb57e\", \"value\": \"it is a location registered in legacy or other records that has been verified and has been found less accurate than the one entered in Arches (i.e. \"Former\")\"}"}</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">{"id": "1bc5304a-5098-45a7-b6dd-9d29243d7ec9", "value": "A location registered in legacy or other records that has been verified and found less accurate than the one entered in Arches."}</skos:scopeNote>
       </skos:Concept>
     </skos:narrower>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
@@ -43397,5 +43422,82 @@
     <skos:scopeNote xml:lang="ar">{"id": "4871ba5c-b1e5-4b05-9542-779c596d1112", "value": "\u0623\u062f\u062e\u0644 \u0627\u0644\u0645\u062d\u0642\u0642 \"\u063a\u064a\u0631 \u0645\u0631\u0626\u064a/ \u0645\u0639\u0631\u0648\u0641\"\u060c \u0623\u0648 \"\u063a\u064a\u0631 \u0645\u0639\u0631\u0648\u0641\" \u0648\"\u0645\u062f\u0649 \u0627\u0644\u062a\u0623\u0643\u062f \u063a\u064a\u0631 \u0642\u0627\u0628\u0644 \u0644\u0644\u062a\u0637\u0628\u064a\u0642\""}</skos:scopeNote>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
     <dcterms:identifier xml:lang="en">{"id": "74e7157d-75a5-48c2-8776-3a730f973d0e", "value": "http://localhost:8000/bea40ef2-f3de-4320-bd29-72988913fd58"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/f249d473-2f38-4896-b82e-ad32eba7a2f7">
+    <skos:prefLabel xml:lang="en">{"id": "dee1de66-8518-41e1-92b5-4ddf31a3a1e4", "value": "Unknown"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "dc08833a-c0b8-4970-83a3-fe39f7aa820a", "value": "The actual value is not known or has not been recorded."}</skos:scopeNote>
+    <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+    <dcterms:identifier xml:lang="en">{"id": "60ddc2f7-2e10-40b4-aa02-f81d136d39e0", "value": "http://localhost:8000/f249d473-2f38-4896-b82e-ad32eba7a2f7"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/1e3f690a-168e-4c89-bfe3-b02849a641fa">
+    <skos:prefLabel xml:lang="en">{"id": "ee685076-613b-429d-9e9c-204c0723dca7", "value": "Cultural landscape"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">{"id": "8349e8fe-5bdd-4fda-a9c9-b19fa7d54622", "value": "Paysage culturel"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+    <dcterms:identifier xml:lang="en">{"id": "9ad58290-6c01-47b7-9daa-2cdc3d4f492b", "value": "http://localhost:8000/1e3f690a-168e-4c89-bfe3-b02849a641fa"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/570b96b8-5040-4121-bfb9-b3d59a5cfd0c">
+    <skos:prefLabel xml:lang="en">{"id": "017e274e-5e83-42cc-b118-446201e3f03e", "value": "Monument"}</skos:prefLabel>
+    <skos:narrower rdf:resource="http://localhost:8000/7d83019c-05b6-4640-9888-b6cdec6c7c3a"/>
+    <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+    <dcterms:identifier xml:lang="en">{"id": "2aa6d17d-b606-4490-b603-79f0879c5d04", "value": "http://localhost:8000/570b96b8-5040-4121-bfb9-b3d59a5cfd0c"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/7d83019c-05b6-4640-9888-b6cdec6c7c3a">
+    <skos:prefLabel xml:lang="en">{"id": "3772d6c1-6a2b-4396-abcc-6a81f1ca6150", "value": "Historical monument"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+    <dcterms:identifier xml:lang="en">{"id": "efd670c2-0d6f-4516-bff4-602bfe610f76", "value": "http://localhost:8000/7d83019c-05b6-4640-9888-b6cdec6c7c3a"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/d150a4ac-0d98-49cf-bdf4-67ee77ee66af">
+    <skos:prefLabel xml:lang="en">{"id": "4d5b8d92-833e-41b9-9786-355cd0beaf7a", "value": "Ceramic"}</skos:prefLabel>
+    <skos:altLabel xml:lang="en">{"id": "8ba21735-7e34-41cb-9850-6836656ad3b4", "value": "Ceramics"}</skos:altLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+    <dcterms:identifier xml:lang="en">{"id": "5690381e-b12d-4b34-b769-acd5e8d922ea", "value": "http://localhost:8000/d150a4ac-0d98-49cf-bdf4-67ee77ee66af"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/4e8f6fff-9c33-44b3-b90e-325f18a70060">
+    <skos:prefLabel xml:lang="en">{"id": "adcb5244-4e5f-44ee-860b-1f52265bf9b6", "value": "Furniture"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+    <dcterms:identifier xml:lang="en">{"id": "6f554fd4-ecae-4a0f-9e81-ee9739178867", "value": "http://localhost:8000/4e8f6fff-9c33-44b3-b90e-325f18a70060"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/e34710a6-6c68-47ae-b48c-924254f3b758">
+    <skos:prefLabel xml:lang="en">{"id": "f1f17d92-7b8c-42a6-847d-605b8d326321", "value": "Other"}</skos:prefLabel>
+    <skos:altLabel xml:lang="en">{"id": "53d4055d-3c77-4776-acea-7068cdcc15e6", "value": "Others"}</skos:altLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+    <dcterms:identifier xml:lang="en">{"id": "f467aed8-95f0-4f66-be22-f45118003fc6", "value": "http://localhost:8000/e34710a6-6c68-47ae-b48c-924254f3b758"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/9bcaaaf8-4bab-4ec6-88bd-6f60894a67ab">
+    <skos:prefLabel xml:lang="en">{"id": "3cfac940-644e-4fec-a7df-9f768d1527ec", "value": "Point"}</skos:prefLabel>
+    <skos:altLabel xml:lang="en">{"id": "c1b1898a-bde2-46d5-a08a-0b217e2c6f90", "value": "Points"}</skos:altLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+    <dcterms:identifier xml:lang="en">{"id": "48c6def4-8c11-4e06-8445-9a812f9a0864", "value": "http://localhost:8000/9bcaaaf8-4bab-4ec6-88bd-6f60894a67ab"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/7557a8b2-abfa-4ef2-8bbe-ea8d2e61bd0c">
+    <skos:prefLabel xml:lang="en">{"id": "82311f1c-3070-4e54-a875-3983f6be4b7e", "value": "Textile"}</skos:prefLabel>
+    <skos:altLabel xml:lang="en">{"id": "736b2ed9-aa67-47c5-bbbc-694914e3a88d", "value": "Textiles"}</skos:altLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+    <dcterms:identifier xml:lang="en">{"id": "7ad85771-dff6-463f-bb98-2309117e06d9", "value": "http://localhost:8000/7557a8b2-abfa-4ef2-8bbe-ea8d2e61bd0c"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/2d053fc4-0919-4f82-ab91-89fc10a8fc06">
+    <skos:prefLabel xml:lang="en">{"id": "643a0a02-7fc7-48eb-ab10-f1953ddee97b", "value": "Unknown"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "4bf75b69-b9b6-4678-a82d-37dd3a03c467", "value": "The actual value is not known or has not been recorded."}</skos:scopeNote>
+    <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+    <dcterms:identifier xml:lang="en">{"id": "7a7acba6-c272-4ac6-acf8-4f181801fd3d", "value": "http://localhost:8000/2d053fc4-0919-4f82-ab91-89fc10a8fc06"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/03d136fa-dae9-4a57-ba21-855f724cb589">
+    <skos:prefLabel xml:lang="en">{"id": "bae27a98-7013-4df7-b262-1fe083c009ad", "value": "Unknown"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "de622548-3dd4-4271-9de6-92bea566f654", "value": "The actual value is not known or has not been recorded."}</skos:scopeNote>
+    <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+    <dcterms:identifier xml:lang="en">{"id": "6af0c8cf-34ea-4cbf-9049-237d6d577af3", "value": "http://localhost:8000/03d136fa-dae9-4a57-ba21-855f724cb589"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/0cf468fa-b52f-4f7a-ad72-717b8158c1b7">
+    <skos:prefLabel xml:lang="en">{"id": "8f42bb4a-6ffc-4262-a68d-34c54b8c75c4", "value": "High"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">{"id": "1f2e130e-86b9-4ac1-b9eb-2d2886602fca", "value": "\u00c9lev\u00e9"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "9c98aa22-e07f-4d4a-b418-675439ad7bd3", "value": "Greater than 80%"}</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">{"id": "e6f43799-e11d-42d4-acf7-f456fd2d6e8c", "value": "Sup\u00e9rieur \u00e0 80 %."}</skos:scopeNote>
+    <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+    <dcterms:identifier xml:lang="en">{"id": "d92d7691-178c-49d8-b7e7-a52d90ad7433", "value": "http://localhost:8000/0cf468fa-b52f-4f7a-ad72-717b8158c1b7"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/9a81330b-416d-45ef-932e-58b80ee4d413">
+    <skos:prefLabel xml:lang="en">{"id": "b09d18f4-6b56-4666-9fa5-9c87643ea29c", "value": "Clay"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+    <dcterms:identifier xml:lang="en">{"id": "a417057c-33d6-424f-8d3b-472efc820e8a", "value": "http://localhost:8000/9a81330b-416d-45ef-932e-58b80ee4d413"}</dcterms:identifier>
   </skos:Concept>
 </rdf:RDF>

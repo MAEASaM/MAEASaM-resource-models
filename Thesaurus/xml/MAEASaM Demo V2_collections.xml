@@ -406,7 +406,7 @@
     <skos:member>
       <skos:Concept rdf:about="http://localhost:8000/f6000d5e-29e2-474d-b0f2-70659fd834d3"/>
     </skos:member>
-    <skos:prefLabel xml:lang="en">{"id": "54fc5d1f-fbe7-4de4-82ec-d518925122eb", "value": "Materialobject type"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">{"id": "54fc5d1f-fbe7-4de4-82ec-d518925122eb", "value": "Material/object type"}</skos:prefLabel>
     <skos:member>
       <skos:Concept rdf:about="http://localhost:8000/1a525a0b-7f3c-47d1-b04a-33f0e88101d3"/>
     </skos:member>
@@ -8371,6 +8371,24 @@
     <skos:member>
       <skos:Concept rdf:about="http://localhost:8000/376fcf3c-750a-4c4b-ae84-16fa37ac3c75"/>
     </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/d150a4ac-0d98-49cf-bdf4-67ee77ee66af"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/4e8f6fff-9c33-44b3-b90e-325f18a70060"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/e34710a6-6c68-47ae-b48c-924254f3b758"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/9bcaaaf8-4bab-4ec6-88bd-6f60894a67ab"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/7557a8b2-abfa-4ef2-8bbe-ea8d2e61bd0c"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/2d053fc4-0919-4f82-ab91-89fc10a8fc06"/>
+    </skos:member>
   </skos:Collection>
   <skos:Collection rdf:about="http://localhost:8000/5057f90d-1469-4017-9b95-8d31c50ded12">
     <skos:member>
@@ -10339,6 +10357,9 @@
     <skos:member>
       <skos:Concept rdf:about="http://localhost:8000/346e2d26-c915-4d75-a5a2-375fa8988287"/>
     </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/03d136fa-dae9-4a57-ba21-855f724cb589"/>
+    </skos:member>
   </skos:Collection>
   <skos:Collection rdf:about="http://localhost:8000/937b5666-258d-49f5-9273-4575d0493435">
     <skos:member>
@@ -10547,6 +10568,9 @@
     </skos:member>
     <skos:member>
       <skos:Concept rdf:about="http://localhost:8000/a4affadf-b0c1-4d53-b5bc-47b88c90ffa2"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/f249d473-2f38-4896-b82e-ad32eba7a2f7"/>
     </skos:member>
   </skos:Collection>
   <skos:Collection rdf:about="http://localhost:8000/9a190db0-73f9-4980-b954-aaa6c607eac4">
@@ -12265,6 +12289,9 @@
     </skos:member>
     <skos:member>
       <skos:Concept rdf:about="http://localhost:8000/bfd907ae-5d39-4528-881f-69846e2fa90c"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/0cf468fa-b52f-4f7a-ad72-717b8158c1b7"/>
     </skos:member>
   </skos:Collection>
   <skos:Collection rdf:about="http://localhost:8000/1970d1e2-274e-4099-9da9-7962a91c47e0">

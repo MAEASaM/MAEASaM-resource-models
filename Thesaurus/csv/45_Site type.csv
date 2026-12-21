@@ -1,0 +1,12 @@
+Term ID,Parent Term ID,Term (En),Term (Fr),Term (Ar),Term (Pt),Alt Label(s) (En),Definition (En),Definition (Fr),Definition (Ar),Definition (Pt),Source (En),Status
+08acf78f-d779-4856-9295-58be4d8b86fc,,Cultural heritage site,,,,,,,,,,
+5625ad25-7cea-4c1e-9ed3-fbf3a2b7cc7c,08acf78f-d779-4856-9295-58be4d8b86fc,Archaeological site,,,,,,,,,,
+484c9216-bf74-4f34-bdc8-963fd25b7c17,08acf78f-d779-4856-9295-58be4d8b86fc,Built heritage,,,,,,,,,,
+1e3f690a-168e-4c89-bfe3-b02849a641fa,08acf78f-d779-4856-9295-58be4d8b86fc,Cultural landscape,Paysage culturel,,,,,,,,,
+570b96b8-5040-4121-bfb9-b3d59a5cfd0c,08acf78f-d779-4856-9295-58be4d8b86fc,Monument,,,,,,,,,,
+7d83019c-05b6-4640-9888-b6cdec6c7c3a,570b96b8-5040-4121-bfb9-b3d59a5cfd0c,Historical monument,,,,,,,,,,
+342bec58-9ae0-445e-9067-e83e23358699,08acf78f-d779-4856-9295-58be4d8b86fc,Rock art site,,,,,,,,,,
+cdff0c12-c8ed-459d-96fd-862c5fea0555,,Natural heritage site,,,,,,,,,,
+cdf2841b-4d06-4f10-8248-2836fa58b50f,cdff0c12-c8ed-459d-96fd-862c5fea0555,Natural feature,,,,,,,,,,
+e7102e81-8005-475a-a349-4944e598d328,cdff0c12-c8ed-459d-96fd-862c5fea0555,Natural landscape,,,,,,,,,,
+224bce3d-38b8-4031-b4d0-c51a3a3a3a55,,Mixed heritage site,,,,,,,,,,

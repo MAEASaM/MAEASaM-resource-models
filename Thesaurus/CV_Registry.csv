@@ -40,20 +40,20 @@ CV ID,Vocab name,Arches collection name,Arches collection id,xlsx sheet (before 
 39,Extent of impact,Extent of impact,7c3b4ecf-9386-4de3-8f04-ade5afded70e,Extent of impact,39_Extent of impact,39_Extent of impact.csv,RS: Extent of impact; Site: Extent of impact,
 40,Severity of impact,Severity of impact,021ac262-9116-4567-a0ea-b60f08abb04c,Severity of impact,40_Severity of impact,40_Severity of impact.csv,RS: Severity of impact; RS: Threat severity; Site: Severity of impact; Site: Threat severity,
 41,Threat probability,Threat probability,7d7227a1-5550-4c9d-b64b-a34ca977d2a0,Threat probabilities,41_Threat probability,41_Threat probability.csv,RS: Probability of threat affecting site; Site: Probability of threat affecting site,Singular name (PI decision 2026-12-10, applied 2026-12-11). Arches collection renamed 'Probability of threat affecting' -> 'Threat probabilities' in the xml 2026-12-09.
-42,Name currency,Name currency,b80465a7-13a7-4a57-a066-0f8484bd5009,Name currencies,42_Name currency,,Site: Name currency,Singular name (PI decision 2026-12-10, applied 2026-12-11).
-43,Associated ID type,Associated ID type,93f379fd-0142-46bf-a414-b5738fde4938,Associated ID type,43_Associated ID type,,Site: Associated ID type,
-44,Designation,Designation,265eba0e-f430-4c6e-9d88-3c3351c8944e,Designation,44_Designation,,Site: Designation,
-45,Site type,Site type,25ce3f5a-e6ab-4565-b604-efc0b0cdcf42,Site types,45_Site type,,Site: Site type,Singular name (PI decision 2026-12-10, applied 2026-12-11).
-46,Material/object type,Materialobject type,f9654361-5f3e-4894-8bd3-47dbcb40c63b,Materialobject types,46_Materialobject type,,Site: Summary materials/finds; Site: Material type; Site: Dated find type,Singular name (PI decision 2026-12-10, applied 2026-12-11).
-47,Geometry status,Geometry status,a014b729-4156-4623-8f25-26b0f097e9c2,Geometry status,47_Geometry status,,Site: Geometry status,
-48,Coordinate system,Coordinate system,7e155165-ab20-4d7e-86a8-3ba20fe0f951,Coordinate system,48_Coordinate system,,Site: Coordinate system,
-49,EPSG,EPSG,27c0420a-e881-488a-b17b-aed828c316de,EPSG,49_EPSG,,Site: EPSG,
-50,Ownership type,Ownership type,219c828f-19a0-40c3-b346-9b6ebaf9e1bc,Ownership type,50_Ownership type,,Site: Ownership type,
-51,Density of materials,Density of materials,4dc22ee5-0aef-4197-9dea-60db75241f8e,Density of materials,51_Density of materials,,Site: Density of materials,Singular name (PI decision 2026-12-10, applied 2026-12-11).
-52,Absolute dating method,Absolute dating method,458b579a-9700-42a7-9f9b-36cb7e0f7b2a,Absolute dating method,52_Absolute dating method,,Site: Dating method,
-53,Geomorphology,Geomorphology,ed590f7d-ac61-46ac-b348-7424c6a9f4cc,Geomorphology,53_Geomorphology,,Site: Geomorphology,
-54,Geology,Geology,cecb849b-3b4e-491b-a709-f7b4e9758a48,30. Geology,54_Geology,,Site: Geology,
-55,Soil type,Soil type,fcf1e11f-1700-46a4-80ab-d5b3fe677f55,Soil type,55_Soil type,,Site: Soil type,
+42,Name currency,Name currency,b80465a7-13a7-4a57-a066-0f8484bd5009,Name currencies,42_Name currency,42_Name currency.csv,Site: Name currency,Singular name (PI decision 2026-12-10, applied 2026-12-11).
+43,Associated ID type,Associated ID type,93f379fd-0142-46bf-a414-b5738fde4938,Associated ID type,43_Associated ID type,43_Associated ID type.csv,Site: Associated ID type,
+44,Designation,Designation,265eba0e-f430-4c6e-9d88-3c3351c8944e,Designation,44_Designation,44_Designation.csv,Site: Designation,
+45,Site type,Site type,25ce3f5a-e6ab-4565-b604-efc0b0cdcf42,Site types,45_Site type,45_Site type.csv,Site: Site type,Singular name (PI decision 2026-12-10, applied 2026-12-11).
+46,Material/object type,Material/object type,f9654361-5f3e-4894-8bd3-47dbcb40c63b,Materialobject types,46_Materialobject type,46_Materialobject type.csv,Site: Summary materials/finds; Site: Material type; Site: Dated find type,Singular name (PI decision 2026-12-10, applied 2026-12-11).
+47,Geometry status,Geometry status,a014b729-4156-4623-8f25-26b0f097e9c2,Geometry status,47_Geometry status,47_Geometry status.csv,Site: Geometry status,
+48,Coordinate system,Coordinate system,7e155165-ab20-4d7e-86a8-3ba20fe0f951,Coordinate system,48_Coordinate system,48_Coordinate system.csv,Site: Coordinate system,
+49,EPSG,EPSG,27c0420a-e881-488a-b17b-aed828c316de,EPSG,49_EPSG,49_EPSG.csv,Site: EPSG,
+50,Ownership type,Ownership type,219c828f-19a0-40c3-b346-9b6ebaf9e1bc,Ownership type,50_Ownership type,50_Ownership type.csv,Site: Ownership type,
+51,Density of materials,Density of materials,4dc22ee5-0aef-4197-9dea-60db75241f8e,Density of materials,51_Density of materials,51_Density of materials.csv,Site: Density of materials,Singular name (PI decision 2026-12-10, applied 2026-12-11).
+52,Absolute dating method,Absolute dating method,458b579a-9700-42a7-9f9b-36cb7e0f7b2a,Absolute dating method,52_Absolute dating method,52_Absolute dating method.csv,Site: Dating method,
+53,Geomorphology,Geomorphology,ed590f7d-ac61-46ac-b348-7424c6a9f4cc,Geomorphology,53_Geomorphology,53_Geomorphology.csv,Site: Geomorphology,
+54,Geology,Geology,cecb849b-3b4e-491b-a709-f7b4e9758a48,30. Geology,54_Geology,54_Geology.csv,Site: Geology,
+55,Soil type,Soil type,fcf1e11f-1700-46a4-80ab-d5b3fe677f55,Soil type,55_Soil type,55_Soil type.csv,Site: Soil type,
 56,Activity,Activity,a56f8fa1-d0e9-4bfb-ba97-de7ea259d5b5,,,,,2026-12-09: its whole tree (Intrusive / Non-intrusive event) now sits under 22 Activity types > Site related activity/event; this collection is unused and kept until a removal decision.
 57,Resource format and material,Resource format and material,32f0a3ea-ddc2-430f-ae29-2e852c6c6600,Resource format and material,57_Resource format and material,,,
 58,Resource To Resource Relationship Types,Resource To Resource Relationship Types,00000000-0000-0000-0000-000000000005,,,,,

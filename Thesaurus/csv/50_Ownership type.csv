@@ -1,0 +1,12 @@
+Term ID,Parent Term ID,Term (En),Term (Fr),Term (Ar),Term (Pt),Alt Label(s) (En),Definition (En),Definition (Fr),Definition (Ar),Definition (Pt),Source (En),Status
+1c6af263-af55-4f74-8d61-d468fa4d49e3,,Community land,,,,,,,,,,
+57a54ca5-4d65-46d9-a2b3-9647be529a5a,,Indigenous territory,,,,,,,,,,
+7a00f2f6-a801-4fef-ae6d-9569a5472b71,,Not-for-profit,,,,Non-for-profit; Non profit,,,,,,
+c65448b6-7e2c-4cb4-8a3f-0a5156e4b0e5,,Private,,,,Freehold,,,,,,
+467c2817-2e24-4f57-8a8b-468f845a6518,c65448b6-7e2c-4cb4-8a3f-0a5156e4b0e5,Titled,,,,,,,,,,
+5e62651e-39fc-4972-accc-2978eda22481,c65448b6-7e2c-4cb4-8a3f-0a5156e4b0e5,Untitled,,,,,,,,,,
+4c428d15-7afc-4f11-987f-885c0cb3b38c,,Public,,,,State,,,,,,
+388bf535-ec55-4686-baec-56ce52f0e642,4c428d15-7afc-4f11-987f-885c0cb3b38c,Public (local),,,,State (local),,,,,,
+92c1ac09-9741-4400-a5ab-0341a509652a,4c428d15-7afc-4f11-987f-885c0cb3b38c,Public (national),,,,State (national),,,,,,
+3f365807-bd42-4a37-ba60-def456c7b1b1,4c428d15-7afc-4f11-987f-885c0cb3b38c,Public (regional),,,,State (regional),,,,,,
+049c4fd9-d4df-48b3-a7a0-e8dc61f5f0a1,,Native land,,,,Tribal land,,,,,,

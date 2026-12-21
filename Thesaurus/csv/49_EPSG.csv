@@ -1,0 +1,17 @@
+Term ID,Parent Term ID,Term (En),Term (Fr),Term (Ar),Term (Pt),Alt Label(s) (En),Definition (En),Definition (Fr),Definition (Ar),Definition (Pt),Source (En),Status
+b4a53e67-f1a6-4842-885b-e9a86e7aa172,,4326,,,,,A global geographic coordinate reference system using latitude and longitude on the WGS 84 ellipsoid (the standard for GPS)  https://epsg.io/4326,,,,,
+b63c26bf-4984-4c38-9710-932b5da23f18,,7012,,,,,"Clarke 1880 (RGS) Ellipsoid An ellipsoid definition based on the 1880 Clarke model, using the Royal Geographic Society values—common in older regional datums https://epsg.io/20935",,,,,
+978b694b-86c5-453d-9302-a89408885c32,,7013,,,,,"Another variant of the Clarke 1880 ellipsoid, used primarily in Arc-based mapping systems. https://epsg.io/20935?utm_source",,,,,
+016ca228-d60b-4083-b0db-d59be8b2f0cc,,20935,,,,,"EPSG:20935 — Arc 1950 / UTM zone 35S
+A projected coordinate system using the Arc 1950 datum and UTM Zone 35 South—employed in southern Africa (Botswana, Zambia, Zimbabwe).",,,,,
+e2684822-bec3-429b-bba3-7b36f5f579a2,,21036,,,,,"Arc 1960 / UTM zone 36S
+Based on the Arc 1960 datum with UTM Zone 36 South—covering parts of Kenya, Tanzania, and Uganda.
+https://epsg.io/21036?utm_source",,,,,
+b766ddcc-7a62-4f1d-81af-3863c47e3a63,,32628,,,,,"WGS 84 / UTM zone 28N
+A UTM projection for the northern hemisphere Zone 28N, covering west Africa from 18°W to 12°W, including Morocco, Senegal, and others.https://epsg.io/32628?utm_source",,,,,
+5412a6b8-393d-4a1f-9697-a383012f4aa6,,32736,,,,,"WGS 84 / UTM zone 36S
+A UTM projection for the southern hemisphere Zone 36S, used in East and Southern Africa (e.g., Kenya. Malawi. Mozambique. Rwanda. South Africa. Tanzania. Uganda. Zambia. Zimbabwe) https://epsg.io/32736?utm_source",,,,,
+89da338a-5ecd-46ff-8955-c01cf16d7f97,,27701,,,,,"WGS 84 / Equi7 Africa
+A continent-wide azimuthal equidistant projection designed for raster/mapping across Africa and the Arabian Peninsula https://epsg.io/27701",,,,,
+346e2d26-c915-4d75-a5a2-375fa8988287,,32734,,,,,"Area of use: Between 18°E and 24°E, southern hemisphere between 80°S and equator, onshore and offshore. Angola. Botswana. Democratic Republic of the Congo (Zaire). Namibia. South Africa. Zambia. https://epsg.io/?q=32734",,,,,
+03d136fa-dae9-4a57-ba21-855f724cb589,,Unknown,,,,,The actual value is not known or has not been recorded.,,,,,
