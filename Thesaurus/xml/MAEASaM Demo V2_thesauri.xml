@@ -35591,6 +35591,60 @@
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/349425ee-0128-408a-a3a0-2e485b16787d">
     <skos:narrower>
+      <skos:Concept rdf:about="http://localhost:8000/e0adab87-509d-45b2-b434-4bca6658fc45">
+        <dcterms:identifier xml:lang="en">{"id": "e6cc18f7-2886-4561-8eb4-41d1da2f5b10", "value": "http://localhost:8000/e0adab87-509d-45b2-b434-4bca6658fc45"}</dcterms:identifier>
+        <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+        <skos:altLabel xml:lang="en">{"id": "bf7766b0-c4ac-4291-ae25-9c5edb1da2d6", "value": "CC BY-IGO"}</skos:altLabel>
+        <skos:altLabel xml:lang="en">{"id": "d494687c-7adc-48e1-b530-7d8d7047d014", "value": "Attribution 3.0 IGO"}</skos:altLabel>
+        <skos:prefLabel xml:lang="en">{"id": "4b220da1-211c-4cb2-a69e-18f6ccb5d312", "value": "CC BY 3.0 IGO"}</skos:prefLabel>
+      </skos:Concept>
+    </skos:narrower>
+    <skos:narrower>
+      <skos:Concept rdf:about="http://localhost:8000/0c4d7e61-d104-4a9a-8499-32f92bd22bc7">
+        <dcterms:identifier xml:lang="en">{"id": "5073a9c4-9344-4edc-913a-94223c0b973c", "value": "http://localhost:8000/0c4d7e61-d104-4a9a-8499-32f92bd22bc7"}</dcterms:identifier>
+        <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+        <skos:altLabel xml:lang="en">{"id": "297c6293-04b4-45a5-91f2-53ca34fd6d17", "value": "CC BY-NC-IGO"}</skos:altLabel>
+        <skos:altLabel xml:lang="en">{"id": "c45a83d9-fa7d-4f34-9ec3-70332ab4d23d", "value": "Attribution-NonCommercial 3.0 IGO"}</skos:altLabel>
+        <skos:prefLabel xml:lang="en">{"id": "64efd4ea-704e-4a95-a262-98fe48428326", "value": "CC BY-NC 3.0 IGO"}</skos:prefLabel>
+      </skos:Concept>
+    </skos:narrower>
+    <skos:narrower>
+      <skos:Concept rdf:about="http://localhost:8000/846c2573-fa12-463d-adc7-b69592fd3ec8">
+        <dcterms:identifier xml:lang="en">{"id": "0f4262b2-dccd-41e0-a427-29c32b6b10c1", "value": "http://localhost:8000/846c2573-fa12-463d-adc7-b69592fd3ec8"}</dcterms:identifier>
+        <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+        <skos:altLabel xml:lang="en">{"id": "65d928b5-e11b-46bc-b6a8-611cd52fdee3", "value": "CC BY-NC-ND-IGO"}</skos:altLabel>
+        <skos:altLabel xml:lang="en">{"id": "cd473e8e-58da-4091-8ac4-34683b694454", "value": "Attribution-NonCommercial-NoDerivs 3.0 IGO"}</skos:altLabel>
+        <skos:prefLabel xml:lang="en">{"id": "cea509a5-8c16-4e65-ad79-5e2a2435e8a7", "value": "CC BY-NC-ND 3.0 IGO"}</skos:prefLabel>
+      </skos:Concept>
+    </skos:narrower>
+    <skos:narrower>
+      <skos:Concept rdf:about="http://localhost:8000/3043f4d5-39d4-4952-b46c-c2fa0877a412">
+        <dcterms:identifier xml:lang="en">{"id": "8330ea3b-d928-4680-8f1a-df02a491ce8b", "value": "http://localhost:8000/3043f4d5-39d4-4952-b46c-c2fa0877a412"}</dcterms:identifier>
+        <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+        <skos:altLabel xml:lang="en">{"id": "8165cea9-53d0-4652-ae4d-4e86ae86e025", "value": "CC BY-NC-SA-IGO"}</skos:altLabel>
+        <skos:altLabel xml:lang="en">{"id": "2ed1390f-596b-4de2-9355-06ffd796abb3", "value": "Attribution-NonCommercial-ShareAlike 3.0 IGO"}</skos:altLabel>
+        <skos:prefLabel xml:lang="en">{"id": "ea6bd084-df9d-43c3-8c32-101030f21487", "value": "CC BY-NC-SA 3.0 IGO"}</skos:prefLabel>
+      </skos:Concept>
+    </skos:narrower>
+    <skos:narrower>
+      <skos:Concept rdf:about="http://localhost:8000/85c0c5a4-0990-463c-9275-0aeeec544822">
+        <dcterms:identifier xml:lang="en">{"id": "30a3eb66-ee2d-417b-90e4-cd6982ef713d", "value": "http://localhost:8000/85c0c5a4-0990-463c-9275-0aeeec544822"}</dcterms:identifier>
+        <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+        <skos:altLabel xml:lang="en">{"id": "7bafef8d-dc4c-4a74-b3db-df08147a8d7b", "value": "CC BY-ND-IGO"}</skos:altLabel>
+        <skos:altLabel xml:lang="en">{"id": "da4e9186-e44a-45ba-85b5-53a2ce43d966", "value": "Attribution-NoDerivs 3.0 IGO"}</skos:altLabel>
+        <skos:prefLabel xml:lang="en">{"id": "b4e01747-042b-406f-b525-cbbfa20915c7", "value": "CC BY-ND 3.0 IGO"}</skos:prefLabel>
+      </skos:Concept>
+    </skos:narrower>
+    <skos:narrower>
+      <skos:Concept rdf:about="http://localhost:8000/2eb7437e-8c5b-43d0-b9e2-2dc3a5f872cc">
+        <dcterms:identifier xml:lang="en">{"id": "16f23945-1398-4bea-89d0-57c6459c5396", "value": "http://localhost:8000/2eb7437e-8c5b-43d0-b9e2-2dc3a5f872cc"}</dcterms:identifier>
+        <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+        <skos:altLabel xml:lang="en">{"id": "c569dc5f-cb0c-4ea2-9f9e-807d298c1ebf", "value": "CC BY-SA-IGO"}</skos:altLabel>
+        <skos:altLabel xml:lang="en">{"id": "dae3dfcf-65e2-43c8-bd20-588696a49273", "value": "Attribution-ShareAlike 3.0 IGO"}</skos:altLabel>
+        <skos:prefLabel xml:lang="en">{"id": "f1e32bd5-a399-498b-b911-371fd70742b2", "value": "CC BY-SA 3.0 IGO"}</skos:prefLabel>
+      </skos:Concept>
+    </skos:narrower>
+    <skos:narrower>
       <skos:Concept rdf:about="http://localhost:8000/7133a35c-7c51-44eb-a444-57155fe8d4f6">
         <dcterms:identifier xml:lang="en">{"id": "c731f418-ef86-47d3-bb73-156ebce80d6b", "value": "http://localhost:8000/7133a35c-7c51-44eb-a444-57155fe8d4f6"}</dcterms:identifier>
         <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>

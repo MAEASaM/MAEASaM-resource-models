@@ -4,7 +4,7 @@ How media files (photos, drawings, plans, documents, video) get into Arches as *
 
 ## Decisions this workflow rests on (user, 2026-12-01)
 
-- Media are records of their own model (`Resource Models/Media.json`, template `Metadata Templates/Media_MetadataTemplate.csv`), not file fields inside each model, so every file has its own Title, Description, Licence, Access level and Rights holder, and one file can be linked to many records.
+- Media are records of their own model (`Resource Models/05_Media.json`, template `Metadata Templates/05_Media_MetadataTemplate.csv`), not file fields inside each model, so every file has its own Title, Description, Licence, Access level and Rights holder, and one file can be linked to many records.
 - **One file per Media record.** MAEASaM ID format `MED-[3-letter country code]-5-digit number`, e.g. `MED-SEN-00001`; numbering runs per country, so each country has its own unique series.
 - **The file is named after its MAEASaM ID**: `MED-SEN-00001.jpg`, `MED-KEN-00002.pdf` (decided 2026-12-01). One identifier for record and file; the `File` column can be generated from the ID.
 - Links go **from the other model to Media** (Remote Sensing 'Related media', Site 'Related media' after the Site rebuild). Media has no back-link fields (see Task_List #133).

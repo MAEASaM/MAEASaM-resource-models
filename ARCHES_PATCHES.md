@@ -85,7 +85,7 @@ no need to load it again. Patch, then re-index only that model:
 ```
 python manage.py es index_resources_by_type -rt <Administrative graphid>
 ```
-The graphid is the `graphid` value in `Resource Models/Administrative.json`.
+The graphid is the `graphid` value in `Resource Models/03_Admin.json`.
 
 ## Setup notes (not patches)
 
