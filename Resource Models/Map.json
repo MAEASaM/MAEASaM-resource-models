@@ -1549,6 +1549,28 @@
                     "source_identifier_id": null,
                     "visible": true,
                     "widget_id": "ff3c400a-76ec-11e7-a793-784f435179ea"
+                },
+                {
+                    "card_id": "f1b084df-884a-4597-8b60-9e2f2a543e21",
+                    "config": {
+                        "defaultResourceInstance": [],
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Related media",
+                        "placeholder": {
+                            "en": ""
+                        }
+                    },
+                    "id": "b1678504-83be-5b14-91a2-d503fada133f",
+                    "label": {
+                        "en": "Related media"
+                    },
+                    "node_id": "bfbcf5fa-a7d2-57d9-bcd5-1c70d31f2d8d",
+                    "sortorder": 3,
+                    "source_identifier_id": null,
+                    "visible": true,
+                    "widget_id": "ff3c400a-76ec-11e7-a793-784f435179ea"
                 }
             ],
             "color": "rgba(50,130,184,1)",
@@ -2227,6 +2249,16 @@
                     "name": null,
                     "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P94i_was_created_by",
                     "rangenode_id": "ef9ab1f7-f6be-4ebe-8013-6a87050b6f94",
+                    "source_identifier_id": null
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "9421c886-128d-473f-859e-7e6ee05de697",
+                    "edgeid": "151aa551-5913-5b69-931f-36eec0db2aa4",
+                    "graph_id": "c67b8d78-648b-46f5-9d49-0f7733f716fb",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P67_refers_to",
+                    "rangenode_id": "bfbcf5fa-a7d2-57d9-bcd5-1c70d31f2d8d",
                     "source_identifier_id": null
                 }
             ],
@@ -4132,6 +4164,42 @@
                     "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E65_Creation",
                     "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P94i_was_created_by",
                     "sortorder": 0,
+                    "source_identifier_id": null,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "related_media",
+                    "config": {
+                        "graphs": [
+                            {
+                                "graphid": "b132471a-9d7a-49bb-91cf-e1a00ebdfbb8",
+                                "inverseRelationshipConcept": "ac41d9be-79db-4256-b368-2f4559cfbe55",
+                                "name": "Media",
+                                "relationshipCollection": "00000000-0000-0000-0000-000000000005",
+                                "relationshipConcept": "ac41d9be-79db-4256-b368-2f4559cfbe55",
+                                "useOntologyRelationship": false
+                            }
+                        ],
+                        "searchDsl": "",
+                        "searchString": ""
+                    },
+                    "datatype": "resource-instance-list",
+                    "description": "The media records that hold the digital files of the map, e.g. its scanned image.",
+                    "exportable": true,
+                    "fieldname": null,
+                    "graph_id": "c67b8d78-648b-46f5-9d49-0f7733f716fb",
+                    "hascustomalias": false,
+                    "is_collector": false,
+                    "is_immutable": false,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Related media",
+                    "nodegroup_id": "9421c886-128d-473f-859e-7e6ee05de697",
+                    "nodeid": "bfbcf5fa-a7d2-57d9-bcd5-1c70d31f2d8d",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E73_Information_Object",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P67_refers_to",
+                    "sortorder": 3,
                     "source_identifier_id": null,
                     "sourcebranchpublication_id": null
                 }

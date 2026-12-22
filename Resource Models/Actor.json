@@ -26,7 +26,7 @@
                         "en": "Uploading details"
                     },
                     "nodegroup_id": "9384bb3e-b52a-42a6-b31a-43e3df4fdf2d",
-                    "sortorder": 6,
+                    "sortorder": 7,
                     "source_identifier_id": null,
                     "visible": true
                 },
@@ -191,7 +191,34 @@
                         "en": "Recording details"
                     },
                     "nodegroup_id": "7d3928db-85bc-4512-85a6-64e43131ce89",
+                    "sortorder": 6,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "d7b35c1a-49f5-58c0-92ca-d06ed226ef1e",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": "",
+                    "graph_id": "e5f7355e-b5d7-4cc1-b2a6-b333820d2054",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "name": {
+                        "en": "Copyright/Access"
+                    },
+                    "nodegroup_id": "c9ed0bdc-1684-5b1b-88ed-95a29b4a37e8",
                     "sortorder": 5,
+                    "source_identifier_id": null,
                     "visible": true
                 }
             ],
@@ -406,6 +433,29 @@
                     "source_identifier_id": null,
                     "visible": true,
                     "widget_id": "10000000-0000-0000-0000-000000000001"
+                },
+                {
+                    "card_id": "d7b35c1a-49f5-58c0-92ca-d06ed226ef1e",
+                    "config": {
+                        "defaultValue": "",
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Access level",
+                        "options": [],
+                        "placeholder": {
+                            "en": "Select an option"
+                        }
+                    },
+                    "id": "81170789-714d-5d09-874c-49de8a0969b5",
+                    "label": {
+                        "en": "Access level"
+                    },
+                    "node_id": "58df797d-cbb3-5a80-a2c9-1828a81b7b78",
+                    "sortorder": 0,
+                    "source_identifier_id": null,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000012"
                 }
             ],
             "color": "rgba(231,68,37,1)",
@@ -665,6 +715,26 @@
                     "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P3_has_note",
                     "rangenode_id": "76496f44-eb65-11ee-863e-21b2c24047e5",
                     "source_identifier_id": null
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "e832d6fa-ca67-11ee-9b1a-c753c4d77ff1",
+                    "edgeid": "d2d9fb09-9568-5800-bbcc-06fe169f32f0",
+                    "graph_id": "e5f7355e-b5d7-4cc1-b2a6-b333820d2054",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P67i_is_referred_to_by",
+                    "rangenode_id": "c9ed0bdc-1684-5b1b-88ed-95a29b4a37e8",
+                    "source_identifier_id": null
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "c9ed0bdc-1684-5b1b-88ed-95a29b4a37e8",
+                    "edgeid": "1cb6d2cb-0498-5c54-b149-5a9dc05b65f6",
+                    "graph_id": "e5f7355e-b5d7-4cc1-b2a6-b333820d2054",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "rangenode_id": "58df797d-cbb3-5a80-a2c9-1828a81b7b78",
+                    "source_identifier_id": null
                 }
             ],
             "functions_x_graphs": [
@@ -749,6 +819,13 @@
                     "cardinality": "1",
                     "legacygroupid": null,
                     "nodegroupid": "7d3928db-85bc-4512-85a6-64e43131ce89",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "1",
+                    "grouping_node_id": "c9ed0bdc-1684-5b1b-88ed-95a29b4a37e8",
+                    "legacygroupid": null,
+                    "nodegroupid": "c9ed0bdc-1684-5b1b-88ed-95a29b4a37e8",
                     "parentnodegroup_id": null
                 }
             ],
@@ -1457,6 +1534,56 @@
                     "nodeid": "803b9b37-561a-49ef-8305-aecbbd8f193d",
                     "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E52_Time-Span",
                     "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P4_has_time-span",
+                    "sortorder": 0,
+                    "source_identifier_id": null,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "copyright_access",
+                    "config": {
+                        "en": ""
+                    },
+                    "datatype": "semantic",
+                    "description": "",
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "e5f7355e-b5d7-4cc1-b2a6-b333820d2054",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "is_immutable": false,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Copyright/Access",
+                    "nodegroup_id": "c9ed0bdc-1684-5b1b-88ed-95a29b4a37e8",
+                    "nodeid": "c9ed0bdc-1684-5b1b-88ed-95a29b4a37e8",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E30_Right",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P67i_is_referred_to_by",
+                    "sortorder": 0,
+                    "source_identifier_id": null,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "access_level",
+                    "config": {
+                        "rdmCollection": "da2fcae9-4e3c-4cc1-96e5-fff65cb66a1d"
+                    },
+                    "datatype": "concept-list",
+                    "description": "The level of access permitted for the digital resource.",
+                    "exportable": true,
+                    "fieldname": null,
+                    "graph_id": "e5f7355e-b5d7-4cc1-b2a6-b333820d2054",
+                    "hascustomalias": false,
+                    "is_collector": false,
+                    "is_immutable": false,
+                    "isrequired": true,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Access level",
+                    "nodegroup_id": "c9ed0bdc-1684-5b1b-88ed-95a29b4a37e8",
+                    "nodeid": "58df797d-cbb3-5a80-a2c9-1828a81b7b78",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
                     "sortorder": 0,
                     "source_identifier_id": null,
                     "sourcebranchpublication_id": null

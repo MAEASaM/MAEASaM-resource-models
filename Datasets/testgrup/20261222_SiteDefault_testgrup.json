@@ -1,0 +1,1533 @@
+{
+ "business_data": {
+  "resources": [
+   {
+    "resourceinstance": {
+     "graph_id": "1f714ffb-809f-48eb-a4c5-d214369619ce",
+     "resourceinstanceid": "f1436ffc-4721-5719-866f-e91d30034f87",
+     "legacyid": "SITE-ZWE-99000001"
+    },
+    "tiles": [
+     {
+      "tileid": "6a93f773-9564-5e94-ab12-2a6e83ba76af",
+      "resourceinstance_id": "f1436ffc-4721-5719-866f-e91d30034f87",
+      "nodegroup_id": "1e91418d-77df-5adb-9618-dfff98e7cd4b",
+      "parenttile_id": null,
+      "sortorder": 0,
+      "provisionaledits": null,
+      "data": {
+       "6072d865-10d9-51c5-b612-24a041543e07": {
+        "en": {
+         "value": "SITE-ZWE-99000001",
+         "direction": "ltr"
+        }
+       },
+       "04558864-1172-5eee-a0aa-32174e846ca3": null
+      }
+     },
+     {
+      "tileid": "59c79e48-3c9c-5648-9062-535f0331a175",
+      "resourceinstance_id": "f1436ffc-4721-5719-866f-e91d30034f87",
+      "nodegroup_id": "9c8b1bf9-b70b-545a-8885-8620447d355c",
+      "parenttile_id": "6a93f773-9564-5e94-ab12-2a6e83ba76af",
+      "sortorder": 0,
+      "provisionaledits": null,
+      "data": {
+       "97437ae8-b3ac-5f52-94cf-78eeaea40c50": {
+        "en": {
+         "value": "TEST site 1 - required fields only",
+         "direction": "ltr"
+        }
+       },
+       "43281b7e-1a2d-5250-a653-1a63d8429580": [
+        "b91b0491-8273-4b22-9fcf-b1b378cf15f5"
+       ],
+       "df5a697c-0024-52e9-baa8-9f4dcf03476d": null
+      }
+     },
+     {
+      "tileid": "37530028-f2ec-5c92-b7be-3e7b05fcc29c",
+      "resourceinstance_id": "f1436ffc-4721-5719-866f-e91d30034f87",
+      "nodegroup_id": "6347d747-882d-5120-9a89-4ef46a0e2c1c",
+      "parenttile_id": null,
+      "sortorder": 0,
+      "provisionaledits": null,
+      "data": {
+       "0445b42b-2373-5ce7-a02e-4322ba221e06": [
+        "976a1b59-0373-46f5-a467-a3407f539484"
+       ],
+       "4c0fcfd4-0154-5299-8786-47cab87f2e71": [
+        "a1cc3d7c-71fa-411c-9a03-fbaa4a08d78d"
+       ],
+       "7f6534ee-6486-5179-a4f9-a5d253f1e157": null,
+       "81ea2e2c-29b7-5858-8fe8-027762d3a4cd": null,
+       "262b189a-f02a-5619-8c92-4adf859e8c5d": null,
+       "9887da8d-f91b-5bc6-ab70-46b141c43eaf": [
+        "82c193d2-26a5-4a47-9279-6aa0cdab7771"
+       ],
+       "50f104a5-248d-55d1-b5cb-b6dd8dd196f2": [
+        "54197b2f-0235-407d-8860-533d46caed23"
+       ],
+       "efe60b10-9880-5c85-8ed9-db24068bf2f9": [
+        "cebfc7c0-a199-4170-9ca6-8650b1bb8b25"
+       ],
+       "fefa3d6f-a8f5-5ff5-9dfc-6825ab03147d": [
+        "b586bfd6-7aed-4ea8-b509-b2e178f502a2"
+       ]
+      }
+     },
+     {
+      "tileid": "45591032-84fc-5ec6-b926-6b214bf0a827",
+      "resourceinstance_id": "f1436ffc-4721-5719-866f-e91d30034f87",
+      "nodegroup_id": "c16fded9-54c6-54e2-9fdc-cf11c4c2a821",
+      "parenttile_id": null,
+      "sortorder": 0,
+      "provisionaledits": null,
+      "data": {
+       "50053192-b381-5728-bc5f-e8ead741f130": [
+        "34e89d9b-0095-4e3c-8979-9431b6c10a11"
+       ],
+       "56e396cc-fb87-5793-a005-658b712f30bc": {
+        "type": "FeatureCollection",
+        "properties": {},
+        "features": [
+         {
+          "type": "Feature",
+          "id": "50f01fe4-e984-54c2-b646-044248580fee",
+          "properties": {},
+          "geometry": {
+           "type": "Point",
+           "coordinates": [
+            31.0,
+            -18.0
+           ]
+          }
+         }
+        ]
+       },
+       "666d57fa-3685-5f09-9b1d-7652587240ca": [
+        "dff7ee33-f650-4851-af31-d2115e36890d"
+       ],
+       "8d0e4ab4-8ac6-5c15-9b33-4222225c1ea8": {
+        "en": {
+         "value": "-18.0",
+         "direction": "ltr"
+        }
+       },
+       "1af8e942-7d7e-51cd-ac4b-3e9e4cc2aef1": {
+        "en": {
+         "value": "31.0",
+         "direction": "ltr"
+        }
+       },
+       "d4f77685-8d82-563e-aab0-ccc8a97c23f4": [
+        "4ae85fc5-4832-42a4-9bce-9468fbeb9424"
+       ],
+       "1f9312de-6ebd-5d0d-a405-b2e46741af97": [
+        "84f858ff-81ff-4560-9fd5-c97e35042050"
+       ],
+       "328d7ca5-b7c7-5ac7-8b4f-996590838482": [
+        "283237e7-f081-4bc0-a7b2-c568983ecbb4"
+       ],
+       "e03ef5e1-ce48-54a4-8af4-6ba4f1eced73": [
+        "b4f4a06b-64c6-420c-bc48-8353abddb6fb"
+       ],
+       "2d3f68d3-f90e-530a-b839-6c2e9a3bd133": [
+        "cd71107a-3a5e-430f-a458-4844ba62b485"
+       ],
+       "7dd51a02-610e-5060-8f58-1669014a3c0e": null,
+       "fd9f8a0f-2807-5c81-affd-f2229fd4a9dd": null,
+       "2057263e-9f40-5801-af05-7ab2bb4d398b": [
+        "8ec52c31-a8e8-4793-ad47-41508142c3a0"
+       ],
+       "338c6543-958b-59e0-8885-5e0bc86dfe6b": [
+        "8ec52c31-a8e8-4793-ad47-41508142c3a0"
+       ],
+       "311cdc46-eda9-5ab3-9fdb-8c876ec0c6fd": null
+      }
+     },
+     {
+      "tileid": "7c32f15b-727b-5ecc-ae9e-df3947a1f667",
+      "resourceinstance_id": "f1436ffc-4721-5719-866f-e91d30034f87",
+      "nodegroup_id": "82d752af-5d4a-58f1-8861-07403cd01fca",
+      "parenttile_id": null,
+      "sortorder": 0,
+      "provisionaledits": null,
+      "data": {
+       "b6fab2ca-6f75-5ec2-aed7-417d522c7d22": [
+        "a2ee9bfa-0b43-451e-97a6-bf4604857d30"
+       ],
+       "655e9198-45e2-5cb6-8fe0-163368d9d25e": [
+        "71cdb65e-90e4-41e0-86bd-ab44eee3f8b3"
+       ],
+       "c9797753-a24d-5558-91d0-c1017c3b05a8": [
+        {
+         "resourceId": "c87930be-4d82-4353-a80e-abfe6d354327",
+         "ontologyProperty": "",
+         "resourceXresourceId": "",
+         "inverseOntologyProperty": ""
+        }
+       ],
+       "6a722222-454b-5bdc-b23f-37306bfa979f": null,
+       "5dbdbaf4-84ce-50e7-9956-95ee145b132c": {
+        "en": {
+         "value": "TEST record, not real data.",
+         "direction": "ltr"
+        }
+       }
+      }
+     },
+     {
+      "tileid": "22be051b-2e80-59d1-9ff4-021ba296ab16",
+      "resourceinstance_id": "f1436ffc-4721-5719-866f-e91d30034f87",
+      "nodegroup_id": "907a339b-f687-5f11-a209-e805f3fd056a",
+      "parenttile_id": null,
+      "sortorder": 0,
+      "provisionaledits": null,
+      "data": {
+       "9531ab86-b39c-5ac5-bfca-0eca22ad2984": [
+        {
+         "resourceId": "c87930be-4d82-4353-a80e-abfe6d354327",
+         "ontologyProperty": "",
+         "resourceXresourceId": "",
+         "inverseOntologyProperty": ""
+        }
+       ],
+       "c66b80c7-173c-5595-8da9-986cf36418f4": null,
+       "c332add7-3bee-5a73-a19d-5f521e74f835": "2026-12-22"
+      }
+     },
+     {
+      "tileid": "767b0ca1-e329-5e41-a625-0f39a49d26fb",
+      "resourceinstance_id": "f1436ffc-4721-5719-866f-e91d30034f87",
+      "nodegroup_id": "7ef66543-8d36-5fec-b984-b62fb9dd41dd",
+      "parenttile_id": null,
+      "sortorder": 0,
+      "provisionaledits": null,
+      "data": {
+       "239260bd-965c-5ead-b354-a2daacd11a67": [
+        {
+         "resourceId": "c87930be-4d82-4353-a80e-abfe6d354327",
+         "ontologyProperty": "",
+         "resourceXresourceId": "",
+         "inverseOntologyProperty": ""
+        }
+       ],
+       "cb50fc26-fefe-5e03-9c1b-af1eab91b6c9": null,
+       "3bedad66-4060-5571-8bee-ce5d08d87fa1": null
+      }
+     }
+    ]
+   },
+   {
+    "resourceinstance": {
+     "graph_id": "1f714ffb-809f-48eb-a4c5-d214369619ce",
+     "resourceinstanceid": "508f908d-381f-5001-acef-062595d6c279",
+     "legacyid": "SITE-ZWE-99000002"
+    },
+    "tiles": [
+     {
+      "tileid": "7b6e1594-166c-56f7-bb71-19d82a3699d9",
+      "resourceinstance_id": "508f908d-381f-5001-acef-062595d6c279",
+      "nodegroup_id": "1e91418d-77df-5adb-9618-dfff98e7cd4b",
+      "parenttile_id": null,
+      "sortorder": 0,
+      "provisionaledits": null,
+      "data": {
+       "6072d865-10d9-51c5-b612-24a041543e07": {
+        "en": {
+         "value": "SITE-ZWE-99000002",
+         "direction": "ltr"
+        }
+       },
+       "04558864-1172-5eee-a0aa-32174e846ca3": {
+        "en": {
+         "value": "https://example.org/test-site-2",
+         "direction": "ltr"
+        }
+       }
+      }
+     },
+     {
+      "tileid": "f45b4176-dae8-565b-aa77-943e72f5a937",
+      "resourceinstance_id": "508f908d-381f-5001-acef-062595d6c279",
+      "nodegroup_id": "9c8b1bf9-b70b-545a-8885-8620447d355c",
+      "parenttile_id": "7b6e1594-166c-56f7-bb71-19d82a3699d9",
+      "sortorder": 0,
+      "provisionaledits": null,
+      "data": {
+       "97437ae8-b3ac-5f52-94cf-78eeaea40c50": {
+        "en": {
+         "value": "TEST site 2 - all fields",
+         "direction": "ltr"
+        }
+       },
+       "43281b7e-1a2d-5250-a653-1a63d8429580": [
+        "b91b0491-8273-4b22-9fcf-b1b378cf15f5"
+       ],
+       "df5a697c-0024-52e9-baa8-9f4dcf03476d": [
+        "2e8ee2cc-f1c0-480d-9384-fa9027610fcf"
+       ]
+      }
+     },
+     {
+      "tileid": "5393eef0-ca18-50fd-a150-dc424a93061e",
+      "resourceinstance_id": "508f908d-381f-5001-acef-062595d6c279",
+      "nodegroup_id": "2d675f6f-52b7-56d6-aaf7-a8af66a2034c",
+      "parenttile_id": "7b6e1594-166c-56f7-bb71-19d82a3699d9",
+      "sortorder": 0,
+      "provisionaledits": null,
+      "data": {
+       "2bde11d2-0680-5d96-83ce-d52cd556cb8b": {
+        "en": {
+         "value": "1720",
+         "direction": "ltr"
+        }
+       },
+       "552e83b4-3694-5cb9-bead-a04af763bd2f": [
+        "3effcf07-b7d0-4a26-a83b-1453a8aea386"
+       ]
+      }
+     },
+     {
+      "tileid": "d18fa2a6-7d1f-54db-89b1-bd4fcf36f8f0",
+      "resourceinstance_id": "508f908d-381f-5001-acef-062595d6c279",
+      "nodegroup_id": "a0d904f3-07ca-52bc-9361-229148120699",
+      "parenttile_id": null,
+      "sortorder": 0,
+      "provisionaledits": null,
+      "data": {
+       "ab3c4362-be2e-5dba-8a8a-50d831a60e82": [
+        "0bf59431-f551-454f-b44d-34d707ac0b60"
+       ],
+       "ae73096a-2eff-5969-9cda-cf536b6249e7": "2024-01-08",
+       "eb110ef4-6081-58a0-a4e2-8ae141115474": "2025-01-08"
+      }
+     },
+     {
+      "tileid": "425a9782-3a9b-548a-8f10-496f643a515c",
+      "resourceinstance_id": "508f908d-381f-5001-acef-062595d6c279",
+      "nodegroup_id": "6347d747-882d-5120-9a89-4ef46a0e2c1c",
+      "parenttile_id": null,
+      "sortorder": 0,
+      "provisionaledits": null,
+      "data": {
+       "0445b42b-2373-5ce7-a02e-4322ba221e06": [
+        "976a1b59-0373-46f5-a467-a3407f539484"
+       ],
+       "4c0fcfd4-0154-5299-8786-47cab87f2e71": [
+        "a1cc3d7c-71fa-411c-9a03-fbaa4a08d78d"
+       ],
+       "7f6534ee-6486-5179-a4f9-a5d253f1e157": {
+        "en": {
+         "value": "TEST site 2 - every field filled in once.",
+         "direction": "ltr"
+        }
+       },
+       "81ea2e2c-29b7-5858-8fe8-027762d3a4cd": null,
+       "262b189a-f02a-5619-8c92-4adf859e8c5d": null,
+       "9887da8d-f91b-5bc6-ab70-46b141c43eaf": [
+        "81d43065-9629-4548-b2a3-926a9521868c"
+       ],
+       "50f104a5-248d-55d1-b5cb-b6dd8dd196f2": [
+        "54197b2f-0235-407d-8860-533d46caed23"
+       ],
+       "efe60b10-9880-5c85-8ed9-db24068bf2f9": [
+        "2789e92b-ed15-4be6-a3df-864548f8bbe1"
+       ],
+       "fefa3d6f-a8f5-5ff5-9dfc-6825ab03147d": [
+        "69749742-cbf3-4226-9a7d-516bdec2dd70"
+       ]
+      }
+     },
+     {
+      "tileid": "02781e2f-e78c-5c21-8ab3-e203755391db",
+      "resourceinstance_id": "508f908d-381f-5001-acef-062595d6c279",
+      "nodegroup_id": "c16fded9-54c6-54e2-9fdc-cf11c4c2a821",
+      "parenttile_id": null,
+      "sortorder": 0,
+      "provisionaledits": null,
+      "data": {
+       "50053192-b381-5728-bc5f-e8ead741f130": [
+        "34e89d9b-0095-4e3c-8979-9431b6c10a11"
+       ],
+       "56e396cc-fb87-5793-a005-658b712f30bc": {
+        "type": "FeatureCollection",
+        "properties": {},
+        "features": [
+         {
+          "type": "Feature",
+          "id": "a1b2c88c-e65f-510f-9a6a-a8dc7ac67031",
+          "properties": {},
+          "geometry": {
+           "type": "Point",
+           "coordinates": [
+            31.05,
+            -18.05
+           ]
+          }
+         }
+        ]
+       },
+       "666d57fa-3685-5f09-9b1d-7652587240ca": [
+        "dff7ee33-f650-4851-af31-d2115e36890d"
+       ],
+       "8d0e4ab4-8ac6-5c15-9b33-4222225c1ea8": {
+        "en": {
+         "value": "-18.05",
+         "direction": "ltr"
+        }
+       },
+       "1af8e942-7d7e-51cd-ac4b-3e9e4cc2aef1": {
+        "en": {
+         "value": "31.05",
+         "direction": "ltr"
+        }
+       },
+       "d4f77685-8d82-563e-aab0-ccc8a97c23f4": [
+        "4ae85fc5-4832-42a4-9bce-9468fbeb9424"
+       ],
+       "1f9312de-6ebd-5d0d-a405-b2e46741af97": [
+        "84f858ff-81ff-4560-9fd5-c97e35042050"
+       ],
+       "328d7ca5-b7c7-5ac7-8b4f-996590838482": [
+        "283237e7-f081-4bc0-a7b2-c568983ecbb4"
+       ],
+       "e03ef5e1-ce48-54a4-8af4-6ba4f1eced73": [
+        "b4f4a06b-64c6-420c-bc48-8353abddb6fb"
+       ],
+       "2d3f68d3-f90e-530a-b839-6c2e9a3bd133": [
+        "b791eefa-bd45-4404-83a2-b686aee02eaf"
+       ],
+       "7dd51a02-610e-5060-8f58-1669014a3c0e": [
+        {
+         "resourceId": "1367ecea-5e37-4597-9491-b6adb6f6b17b",
+         "ontologyProperty": "",
+         "resourceXresourceId": "",
+         "inverseOntologyProperty": ""
+        }
+       ],
+       "fd9f8a0f-2807-5c81-affd-f2229fd4a9dd": true,
+       "2057263e-9f40-5801-af05-7ab2bb4d398b": [
+        "21eda96c-6d5d-4981-b2e1-64cbc8339822"
+       ],
+       "338c6543-958b-59e0-8885-5e0bc86dfe6b": [
+        "21eda96c-6d5d-4981-b2e1-64cbc8339822"
+       ],
+       "311cdc46-eda9-5ab3-9fdb-8c876ec0c6fd": {
+        "en": {
+         "value": "The coordinates were obtained from Google Earth Pro after searching and confirming the site location.",
+         "direction": "ltr"
+        }
+       }
+      }
+     },
+     {
+      "tileid": "a0ec138f-dd9e-5aca-8664-2a2304b6ee5c",
+      "resourceinstance_id": "508f908d-381f-5001-acef-062595d6c279",
+      "nodegroup_id": "e2419f18-22d8-5857-97eb-d7983181c85f",
+      "parenttile_id": null,
+      "sortorder": 0,
+      "provisionaledits": null,
+      "data": {
+       "a29077f8-b55b-57ed-88e0-2d33fe388c68": {
+        "en": {
+         "value": "TEST address",
+         "direction": "ltr"
+        }
+       },
+       "8f9530e2-5a42-5d25-bbaf-6765088e9f77": null,
+       "633b9cdb-ef5a-5b2d-9149-77d91fdd9656": {
+        "en": {
+         "value": "Mafuluto",
+         "direction": "ltr"
+        }
+       },
+       "0515e12c-0960-5452-8f02-69dab6061f9a": {
+        "en": {
+         "value": "West of Mombasa across Likoni creek although about 23 KM by road",
+         "direction": "ltr"
+        }
+       }
+      }
+     },
+     {
+      "tileid": "906c57ec-7aa5-51ee-bf3b-cafb3ae0c31e",
+      "resourceinstance_id": "508f908d-381f-5001-acef-062595d6c279",
+      "nodegroup_id": "e7750c4a-0c91-5686-a6d6-609c329586e4",
+      "parenttile_id": null,
+      "sortorder": 0,
+      "provisionaledits": null,
+      "data": {
+       "bc9384f0-30f4-5579-a0d9-9762fc6ef3c3": [
+        "8e71f6b5-4b69-4d4a-849d-3502b4e6e2aa"
+       ],
+       "28d1221c-151d-5877-8ae7-4fcb387de2a7": {
+        "en": {
+         "value": "TEST contact",
+         "direction": "ltr"
+        }
+       },
+       "e9f98648-6b94-5a89-a791-5b51d8eaf921": {
+        "en": {
+         "value": "TEST landowner",
+         "direction": "ltr"
+        }
+       },
+       "8059d620-0f2f-57eb-958c-9033f06e0229": "2024-01-08",
+       "e54ba046-3e07-59f2-9efe-335ba0df7426": "2026-01-08"
+      }
+     },
+     {
+      "tileid": "9ce5e4dd-6328-526e-bead-16800351ed34",
+      "resourceinstance_id": "508f908d-381f-5001-acef-062595d6c279",
+      "nodegroup_id": "1f936029-e5f8-500d-8d64-3d43770f44d4",
+      "parenttile_id": null,
+      "sortorder": 0,
+      "provisionaledits": null,
+      "data": {
+       "f6857f0f-e912-5766-9722-f980b40536d7": {
+        "en": {
+         "value": "A stone-walled enclosure complex of about 2 ha on a granite hilltop, with at least six circular hut platforms, a central cattle byre, and pottery and grindstones scattered on the surface.",
+         "direction": "ltr"
+        }
+       },
+       "1fc12c0d-ec6c-5f57-a099-0b74f89c94ad": [
+        "cebfc7c0-a199-4170-9ca6-8650b1bb8b25"
+       ],
+       "df0e7cd6-dada-53c6-816f-4bcb490db520": [
+        "1b04f271-e7c4-446e-88ce-85208ce7cdc8"
+       ],
+       "a7ada1b2-0300-5349-a820-724663e9321e": [
+        "8ec52c31-a8e8-4793-ad47-41508142c3a0"
+       ]
+      }
+     },
+     {
+      "tileid": "d4c62edf-1cea-5d62-8f13-bbe1fc4e01cf",
+      "resourceinstance_id": "508f908d-381f-5001-acef-062595d6c279",
+      "nodegroup_id": "d5826bc5-34f4-523d-a085-5cf3dce4f867",
+      "parenttile_id": null,
+      "sortorder": 0,
+      "provisionaledits": null,
+      "data": {
+       "3de896e7-120d-57b1-968a-3d5c4e38228e": [
+        "ae0a62aa-b2b6-467a-9222-a8120fca8e4c"
+       ],
+       "8a918a2e-a23d-5207-ad5f-9a2a55aabc4a": [
+        "4d5b8d92-833e-41b9-9786-355cd0beaf7a"
+       ],
+       "2a15ebda-5562-5e23-96db-4df898754665": [
+        "178f6708-7b60-46d5-945d-9fba822f755f"
+       ],
+       "bfd2d567-0d20-5d01-bd81-27fec408160d": [
+        "b7452759-5142-4481-bd29-d3fdc70a7a14"
+       ],
+       "9d968037-56d0-5899-83a7-002b56c50fa6": 3,
+       "095cb07f-f5d5-5c1d-9969-5b2f86bb2e1b": {
+        "en": {
+         "value": "Department of National Museum and Monuments, Botswana",
+         "direction": "ltr"
+        }
+       },
+       "ee842623-31c7-526a-88ba-852586566997": {
+        "en": {
+         "value": "KNM 3827",
+         "direction": "ltr"
+        }
+       },
+       "dfa0dd09-a66f-5497-8255-7d3fd88afb10": {
+        "en": {
+         "value": "TEST provenance",
+         "direction": "ltr"
+        }
+       }
+      }
+     },
+     {
+      "tileid": "05c4e4bb-258d-581b-9925-cbbbe26f1b4a",
+      "resourceinstance_id": "508f908d-381f-5001-acef-062595d6c279",
+      "nodegroup_id": "c43813e1-775c-503e-8ac3-ea48f94a434d",
+      "parenttile_id": null,
+      "sortorder": 0,
+      "provisionaledits": null,
+      "data": {
+       "5d3d03e9-11ce-5c1a-b781-c41ca4870718": [
+        "35af886a-742e-45c8-847d-ffde8e5d12ae"
+       ],
+       "f4f818c8-cda8-5926-9553-7d35c1ef4ef9": [
+        "bdc3b6ea-1851-42f2-8d20-12def8c07968"
+       ],
+       "d552544c-17b4-57fb-b9ac-1d73618bfc79": [
+        "30b342ef-f5cd-48c7-be94-75098f2166ef"
+       ],
+       "8a4c73e1-f6ea-5a86-a4c9-2ced548a404c": 145.811,
+       "7eaff628-a6b6-5e3b-af3a-76aa124e55a0": null
+      }
+     },
+     {
+      "tileid": "e23b47ca-7c9e-574d-8397-92564b91ba6f",
+      "resourceinstance_id": "508f908d-381f-5001-acef-062595d6c279",
+      "nodegroup_id": "4dbb24ec-8a64-58e7-864d-2177ee67aafa",
+      "parenttile_id": null,
+      "sortorder": 0,
+      "provisionaledits": null,
+      "data": {
+       "12309c18-9ed6-5821-b7e1-0e0f10b18f65": [
+        "54356ffa-739b-44cb-b6a9-80d052e8a0d3"
+       ],
+       "e59814d2-1fc5-5416-9808-a5b8b8dcbd09": [
+        {
+         "resourceId": "f1436ffc-4721-5719-866f-e91d30034f87",
+         "ontologyProperty": "",
+         "resourceXresourceId": "",
+         "inverseOntologyProperty": ""
+        }
+       ]
+      }
+     },
+     {
+      "tileid": "e421c9bf-2a5c-530b-ad91-78f994e4dcf1",
+      "resourceinstance_id": "508f908d-381f-5001-acef-062595d6c279",
+      "nodegroup_id": "fc8cd176-ef4f-5f7a-8cd6-501c26685a69",
+      "parenttile_id": null,
+      "sortorder": 0,
+      "provisionaledits": null,
+      "data": {
+       "bfde6737-479a-5874-bcc8-95245aec5919": [
+        {
+         "resourceId": "1d4e56e7-2b97-4ab3-a663-cda356346f34",
+         "ontologyProperty": "",
+         "resourceXresourceId": "",
+         "inverseOntologyProperty": ""
+        }
+       ],
+       "34ba9ecd-856a-5783-94f0-fc983057c326": [
+        "8ec52c31-a8e8-4793-ad47-41508142c3a0"
+       ],
+       "fe0b37b7-8be5-5e5b-9578-747089cc2f46": [
+        "6972da5e-166b-4110-abb3-45da922c63a6"
+       ],
+       "91b2cf93-bccf-5887-8bfc-6e210e627122": "1220",
+       "5362b684-92d0-5caa-83aa-c3e4ca355137": "1250",
+       "51a430cf-a603-5111-88b5-c461920100d0": {
+        "en": {
+         "value": "TEST comment on chronology",
+         "direction": "ltr"
+        }
+       }
+      }
+     },
+     {
+      "tileid": "6ac3b67b-367a-5a24-aa37-2b558327f0e2",
+      "resourceinstance_id": "508f908d-381f-5001-acef-062595d6c279",
+      "nodegroup_id": "80b03604-81c3-5dee-aea6-ed5c5310d72e",
+      "parenttile_id": null,
+      "sortorder": 0,
+      "provisionaledits": null,
+      "data": {
+       "5f95c30c-0bd5-5575-a05d-a24a4f409be1": {
+        "en": {
+         "value": "TEST-FIND-1",
+         "direction": "ltr"
+        }
+       },
+       "2d577ead-30b0-5db0-a947-fde6d8b5f423": [
+        "9fd08536-7db3-4af5-b53a-40046656ce50"
+       ],
+       "055bad34-825b-50aa-99c9-e41c1977f1d8": {
+        "en": {
+         "value": "TEST find description",
+         "direction": "ltr"
+        }
+       },
+       "1a29abda-5a8a-5a0d-b94c-e324c1f8472f": [
+        "abbc4e2a-a633-47b3-a250-a9f44aca5119"
+       ],
+       "0b33f032-ea2e-59e2-9b20-9a1efd333f10": {
+        "en": {
+         "value": "1980",
+         "direction": "ltr"
+        }
+       },
+       "fb8b48d9-0abd-5fd8-85f6-788cb4f421f5": {
+        "en": {
+         "value": "60",
+         "direction": "ltr"
+        }
+       },
+       "8f83e9af-7c69-54b4-adc6-b69fab2bab00": {
+        "en": {
+         "value": "Pta-1853",
+         "direction": "ltr"
+        }
+       },
+       "edc86b27-14c9-5bd0-949e-4b03a6fd8527": {
+        "en": {
+         "value": "Trench A, Level 1.b",
+         "direction": "ltr"
+        }
+       },
+       "60c14735-e553-53dc-bb89-57b735c941f8": {
+        "en": {
+         "value": "TEST calibration",
+         "direction": "ltr"
+        }
+       },
+       "9dde32ff-2c10-5c9d-83f5-e6edeb3d3b4f": {
+        "en": {
+         "value": "TEST range",
+         "direction": "ltr"
+        }
+       },
+       "f54d9cfd-4ba0-57e2-bb69-0dc6994fbe23": "1220",
+       "8cee9af4-bc19-5e30-aa95-0c32a1f91343": "1250",
+       "b1be1a85-b086-5cb5-ab67-395ed97a320e": {
+        "en": {
+         "value": "TEST comment on find",
+         "direction": "ltr"
+        }
+       }
+      }
+     },
+     {
+      "tileid": "30191b2e-d9c4-5165-a8f8-8cac8be08428",
+      "resourceinstance_id": "508f908d-381f-5001-acef-062595d6c279",
+      "nodegroup_id": "b5f4f758-a3b8-5cc5-bb64-622045f87a5e",
+      "parenttile_id": null,
+      "sortorder": 0,
+      "provisionaledits": null,
+      "data": {
+       "dfae82c1-6df1-5d12-ab85-d6ad75a45ef2": [
+        "498e099a-4a4f-4152-8191-f2d96794ff95"
+       ],
+       "bd2b843f-f212-59f3-9023-9155884d283d": [
+        "e5dd6fd9-a3d7-44dd-85df-3bdc352c6bd8"
+       ],
+       "bc7d2461-c94e-5519-9b55-d9cae3bd1ded": [
+        "068ea9a4-d888-413f-b2ce-15580651dbdf"
+       ],
+       "41ebe44b-2df2-5d82-8b8d-a2b592a89c86": {
+        "en": {
+         "value": "Mangrove",
+         "direction": "ltr"
+        }
+       },
+       "41efbbf0-9c5f-5989-86a4-7c1aa32fffc3": [
+        "7933dbee-af69-4201-afb2-a5927ce7e7b1"
+       ],
+       "8435f62d-65dd-5892-b86c-2c7c98667ceb": "2025",
+       "3eb32dcd-fb7a-58dc-96e8-6edfb3981dfe": {
+        "en": {
+         "value": "Situated within the Arabuko-Sokoke coastal forest reserve, the largest remaining coastal forest in EA.",
+         "direction": "ltr"
+        }
+       }
+      }
+     },
+     {
+      "tileid": "7fb2b814-1c66-5796-8336-00c9a98c9b2e",
+      "resourceinstance_id": "508f908d-381f-5001-acef-062595d6c279",
+      "nodegroup_id": "49f07105-65bb-53b2-8af2-9544c3e86a28",
+      "parenttile_id": null,
+      "sortorder": 0,
+      "provisionaledits": null,
+      "data": {
+       "46f410c3-eba3-5df2-b9ec-89acb03922a7": "2025-07-11",
+       "341baf63-50dd-513b-931e-7870ef551b60": "2013",
+       "029fd3a3-f23c-56bd-997c-f012a1a0222e": [
+        {
+         "resourceId": "3e7a4db0-f681-44c9-a838-71bb516d9d1c",
+         "ontologyProperty": "",
+         "resourceXresourceId": "",
+         "inverseOntologyProperty": ""
+        }
+       ],
+       "52f5f2e0-6f43-54f9-8e86-c14218793ba3": [
+        "35af886a-742e-45c8-847d-ffde8e5d12ae"
+       ],
+       "f695f69a-1fd5-5995-96e8-53cc02459a8d": [
+        "8583e330-e4d3-49d3-9e87-6d3b29121029"
+       ],
+       "5debeb2b-e29c-5a67-a080-9be4455a63a3": [
+        "66ec4512-d295-41e4-a4e1-6ee14e8ec520"
+       ],
+       "b8b8502e-d2f0-5e1e-850a-c4471d08ca5a": [
+        "d539b680-7239-4741-b193-20696c817629"
+       ],
+       "e65b1b55-e3f6-5aba-975c-66d8a93dbe44": [
+        "e234c066-39dd-4e5d-a453-a63b3229931e"
+       ],
+       "f6584dcb-3b31-50fe-85ed-64e0c50c06c0": [
+        "b8345414-c951-4ce2-ae63-f9f571978b4a"
+       ],
+       "ff2f7c58-a1ae-5da4-ba41-acb1974e066d": [
+        "95f0ec1c-42ec-4ec3-a208-f8f18b4b7bbc"
+       ],
+       "bee455cd-bbda-5c5a-aadf-fbc863f6a5d5": {
+        "en": {
+         "value": "Consult with local communities regarding initiatives that can help them to protect the site.",
+         "direction": "ltr"
+        }
+       },
+       "dd1d32f5-8712-5a15-a230-b669b005ae8c": {
+        "en": {
+         "value": "Create fire breaks which serve to limit spread of fire from one area to another.",
+         "direction": "ltr"
+        }
+       }
+      }
+     },
+     {
+      "tileid": "a4c1a291-9917-505e-9115-a04cbddd73c0",
+      "resourceinstance_id": "508f908d-381f-5001-acef-062595d6c279",
+      "nodegroup_id": "12249b1e-8342-5952-98a8-384a57544ce7",
+      "parenttile_id": null,
+      "sortorder": 0,
+      "provisionaledits": null,
+      "data": {
+       "b6b4703f-9f1e-53e8-8178-20710ca6a164": "2022-03-24",
+       "056c4b6b-da89-5aae-95a7-7ac7e9cd8c99": "2016-05-26",
+       "595fb1a7-199e-5093-bee4-8d2101563817": [
+        {
+         "resourceId": "3e7a4db0-f681-44c9-a838-71bb516d9d1c",
+         "ontologyProperty": "",
+         "resourceXresourceId": "",
+         "inverseOntologyProperty": ""
+        }
+       ],
+       "c9bc1477-2093-5b60-8e6e-f755587f32bb": [
+        "16f58e36-03ad-4f63-88a1-59ddcd089a89"
+       ],
+       "adb539e6-7c8a-5d49-9453-ac75c7080950": [
+        "5619aa3e-6d3f-4562-a358-9967cb98d7e2"
+       ],
+       "8cccd367-e307-5577-8f1f-5e7fde608c9a": [
+        "48561b13-8284-40a4-8f3b-db6de3bb6299"
+       ],
+       "1cc5985b-b9ab-534c-a024-02b91ed1f64a": [
+        "fd855a75-eb7f-4d04-832f-5705e833ca38"
+       ],
+       "a59f490a-5a49-504d-9a16-6f3c0aa3ea08": {
+        "en": {
+         "value": "These are not all the threats, the others need to be assessed by physical inspection of the site.",
+         "direction": "ltr"
+        }
+       },
+       "ef5afdc5-7b2b-5085-8c90-d2c7d97759de": {
+        "en": {
+         "value": "Consult with local communities regarding initiatives that can help them to protect the site.",
+         "direction": "ltr"
+        }
+       }
+      }
+     },
+     {
+      "tileid": "2059cb6f-2ed3-588b-b961-fa8b5a89d230",
+      "resourceinstance_id": "508f908d-381f-5001-acef-062595d6c279",
+      "nodegroup_id": "0c293182-ea0c-5879-8bc9-4fd246b0b61d",
+      "parenttile_id": null,
+      "sortorder": 0,
+      "provisionaledits": null,
+      "data": {
+       "7b5e3d43-3414-54a8-be13-f0ee2b1f83fc": [
+        "ae0a62aa-b2b6-467a-9222-a8120fca8e4c"
+       ],
+       "d1d68b66-97dc-5a60-a8e8-1db1506336d9": {
+        "en": {
+         "value": "TEST actor",
+         "direction": "ltr"
+        }
+       },
+       "4a345f79-0a07-53eb-b5fe-e562a58c8c0d": "1939"
+      }
+     },
+     {
+      "tileid": "5ba4e5cf-f5b4-54c1-9df7-e73c7fac6f1c",
+      "resourceinstance_id": "508f908d-381f-5001-acef-062595d6c279",
+      "nodegroup_id": "7ae99404-4eaf-5a19-a627-5df67b13f9bc",
+      "parenttile_id": null,
+      "sortorder": 0,
+      "provisionaledits": null,
+      "data": {
+       "4d576e9c-7d99-5745-b539-90dc371199af": {
+        "en": {
+         "value": "Joint reactive monitoring mission with UNESCO, ICOMOS, ICCROM and GACIM.",
+         "direction": "ltr"
+        }
+       },
+       "1eeedabc-0bbd-5160-b953-126ced461208": {
+        "en": {
+         "value": "The engravings are the work of Basarwa.",
+         "direction": "ltr"
+        }
+       },
+       "9126f1cd-9c58-59de-99a8-c64f60942a33": {
+        "en": {
+         "value": "People who attempt to climb Lentswe la Baratani do not come back.",
+         "direction": "ltr"
+        }
+       },
+       "37fd8cf0-62c6-50e3-ab9a-0dafc4877476": {
+        "en": {
+         "value": "TEST informant",
+         "direction": "ltr"
+        }
+       },
+       "5b63673a-36c7-5558-98c1-21264481bf05": "2022-07-27"
+      }
+     },
+     {
+      "tileid": "8b1fbadb-aa7c-505d-8bd0-70a32d2e9ab1",
+      "resourceinstance_id": "508f908d-381f-5001-acef-062595d6c279",
+      "nodegroup_id": "b4931e04-3618-5f9b-b0ef-82c82087a66f",
+      "parenttile_id": null,
+      "sortorder": 0,
+      "provisionaledits": null,
+      "data": {
+       "b4931e04-3618-5f9b-b0ef-82c82087a66f": [
+        {
+         "resourceId": "78040f2d-3e24-4527-be10-73269fe16f01",
+         "ontologyProperty": "",
+         "resourceXresourceId": "",
+         "inverseOntologyProperty": ""
+        }
+       ]
+      }
+     },
+     {
+      "tileid": "1c2ba5cb-4c6c-5f53-919b-9bdb2e4ec865",
+      "resourceinstance_id": "508f908d-381f-5001-acef-062595d6c279",
+      "nodegroup_id": "82d752af-5d4a-58f1-8861-07403cd01fca",
+      "parenttile_id": null,
+      "sortorder": 0,
+      "provisionaledits": null,
+      "data": {
+       "b6fab2ca-6f75-5ec2-aed7-417d522c7d22": [
+        "94177fbd-f59f-4f13-8755-7b749e456a4f"
+       ],
+       "655e9198-45e2-5cb6-8fe0-163368d9d25e": [
+        "71cdb65e-90e4-41e0-86bd-ab44eee3f8b3"
+       ],
+       "c9797753-a24d-5558-91d0-c1017c3b05a8": [
+        {
+         "resourceId": "c87930be-4d82-4353-a80e-abfe6d354327",
+         "ontologyProperty": "",
+         "resourceXresourceId": "",
+         "inverseOntologyProperty": ""
+        }
+       ],
+       "6a722222-454b-5bdc-b23f-37306bfa979f": {
+        "en": {
+         "value": "TEST rights note",
+         "direction": "ltr"
+        }
+       },
+       "5dbdbaf4-84ce-50e7-9956-95ee145b132c": {
+        "en": {
+         "value": "TEST record, not real data.",
+         "direction": "ltr"
+        }
+       }
+      }
+     },
+     {
+      "tileid": "b1e2d0c4-8abf-50d5-ab59-7825c3d4fbba",
+      "resourceinstance_id": "508f908d-381f-5001-acef-062595d6c279",
+      "nodegroup_id": "907a339b-f687-5f11-a209-e805f3fd056a",
+      "parenttile_id": null,
+      "sortorder": 0,
+      "provisionaledits": null,
+      "data": {
+       "9531ab86-b39c-5ac5-bfca-0eca22ad2984": [
+        {
+         "resourceId": "c87930be-4d82-4353-a80e-abfe6d354327",
+         "ontologyProperty": "",
+         "resourceXresourceId": "",
+         "inverseOntologyProperty": ""
+        }
+       ],
+       "c66b80c7-173c-5595-8da9-986cf36418f4": {
+        "en": {
+         "value": "TEST comment",
+         "direction": "ltr"
+        }
+       },
+       "c332add7-3bee-5a73-a19d-5f521e74f835": "2026-12-22"
+      }
+     },
+     {
+      "tileid": "ab164cb5-a2c9-5caa-ad09-717ea4f955f9",
+      "resourceinstance_id": "508f908d-381f-5001-acef-062595d6c279",
+      "nodegroup_id": "7ef66543-8d36-5fec-b984-b62fb9dd41dd",
+      "parenttile_id": null,
+      "sortorder": 0,
+      "provisionaledits": null,
+      "data": {
+       "239260bd-965c-5ead-b354-a2daacd11a67": [
+        {
+         "resourceId": "c87930be-4d82-4353-a80e-abfe6d354327",
+         "ontologyProperty": "",
+         "resourceXresourceId": "",
+         "inverseOntologyProperty": ""
+        }
+       ],
+       "cb50fc26-fefe-5e03-9c1b-af1eab91b6c9": "2026-12-22",
+       "3bedad66-4060-5571-8bee-ce5d08d87fa1": "2026-12-22"
+      }
+     }
+    ]
+   },
+   {
+    "resourceinstance": {
+     "graph_id": "1f714ffb-809f-48eb-a4c5-d214369619ce",
+     "resourceinstanceid": "b05c96b9-1388-5c5c-b7d2-097e9d4fa8cf",
+     "legacyid": "SITE-ZWE-99000003"
+    },
+    "tiles": [
+     {
+      "tileid": "0db2e2fe-684b-578f-9d1e-bb0d06981919",
+      "resourceinstance_id": "b05c96b9-1388-5c5c-b7d2-097e9d4fa8cf",
+      "nodegroup_id": "1e91418d-77df-5adb-9618-dfff98e7cd4b",
+      "parenttile_id": null,
+      "sortorder": 0,
+      "provisionaledits": null,
+      "data": {
+       "6072d865-10d9-51c5-b612-24a041543e07": {
+        "en": {
+         "value": "SITE-ZWE-99000003",
+         "direction": "ltr"
+        }
+       },
+       "04558864-1172-5eee-a0aa-32174e846ca3": null
+      }
+     },
+     {
+      "tileid": "280d1bbc-345c-55c8-b30d-a60cbc623323",
+      "resourceinstance_id": "b05c96b9-1388-5c5c-b7d2-097e9d4fa8cf",
+      "nodegroup_id": "9c8b1bf9-b70b-545a-8885-8620447d355c",
+      "parenttile_id": "0db2e2fe-684b-578f-9d1e-bb0d06981919",
+      "sortorder": 0,
+      "provisionaledits": null,
+      "data": {
+       "97437ae8-b3ac-5f52-94cf-78eeaea40c50": {
+        "en": {
+         "value": "TEST site 3 - repeated cards",
+         "direction": "ltr"
+        }
+       },
+       "43281b7e-1a2d-5250-a653-1a63d8429580": [
+        "b91b0491-8273-4b22-9fcf-b1b378cf15f5"
+       ],
+       "df5a697c-0024-52e9-baa8-9f4dcf03476d": [
+        "2e8ee2cc-f1c0-480d-9384-fa9027610fcf"
+       ]
+      }
+     },
+     {
+      "tileid": "aea9ef00-564b-5638-886f-67e81741a49d",
+      "resourceinstance_id": "b05c96b9-1388-5c5c-b7d2-097e9d4fa8cf",
+      "nodegroup_id": "9c8b1bf9-b70b-545a-8885-8620447d355c",
+      "parenttile_id": "0db2e2fe-684b-578f-9d1e-bb0d06981919",
+      "sortorder": 1,
+      "provisionaledits": null,
+      "data": {
+       "97437ae8-b3ac-5f52-94cf-78eeaea40c50": {
+        "en": {
+         "value": "TEST site 3 - second name \u00e9 \u00fc \u0639",
+         "direction": "ltr"
+        }
+       },
+       "43281b7e-1a2d-5250-a653-1a63d8429580": [
+        "019d0493-747f-404d-b462-c148efc4624f"
+       ],
+       "df5a697c-0024-52e9-baa8-9f4dcf03476d": [
+        "3d1bb33e-1477-445e-89db-b69c7824e981"
+       ]
+      }
+     },
+     {
+      "tileid": "f03fcc2e-8d57-5a1a-9d53-9be9e1b0b41a",
+      "resourceinstance_id": "b05c96b9-1388-5c5c-b7d2-097e9d4fa8cf",
+      "nodegroup_id": "2d675f6f-52b7-56d6-aaf7-a8af66a2034c",
+      "parenttile_id": "0db2e2fe-684b-578f-9d1e-bb0d06981919",
+      "sortorder": 0,
+      "provisionaledits": null,
+      "data": {
+       "2bde11d2-0680-5d96-83ce-d52cd556cb8b": {
+        "en": {
+         "value": "TEST-A",
+         "direction": "ltr"
+        }
+       },
+       "552e83b4-3694-5cb9-bead-a04af763bd2f": [
+        "3effcf07-b7d0-4a26-a83b-1453a8aea386"
+       ]
+      }
+     },
+     {
+      "tileid": "155a66a2-e2d3-57c3-a8cf-bcc871aedf60",
+      "resourceinstance_id": "b05c96b9-1388-5c5c-b7d2-097e9d4fa8cf",
+      "nodegroup_id": "2d675f6f-52b7-56d6-aaf7-a8af66a2034c",
+      "parenttile_id": "0db2e2fe-684b-578f-9d1e-bb0d06981919",
+      "sortorder": 1,
+      "provisionaledits": null,
+      "data": {
+       "2bde11d2-0680-5d96-83ce-d52cd556cb8b": {
+        "en": {
+         "value": "TEST-B",
+         "direction": "ltr"
+        }
+       },
+       "552e83b4-3694-5cb9-bead-a04af763bd2f": [
+        "60c2b132-1891-4aa4-851c-3e1e26f68015"
+       ]
+      }
+     },
+     {
+      "tileid": "4350b3e0-a36f-5619-9fc4-7adb8eecba43",
+      "resourceinstance_id": "b05c96b9-1388-5c5c-b7d2-097e9d4fa8cf",
+      "nodegroup_id": "6347d747-882d-5120-9a89-4ef46a0e2c1c",
+      "parenttile_id": null,
+      "sortorder": 0,
+      "provisionaledits": null,
+      "data": {
+       "0445b42b-2373-5ce7-a02e-4322ba221e06": [
+        "976a1b59-0373-46f5-a467-a3407f539484"
+       ],
+       "4c0fcfd4-0154-5299-8786-47cab87f2e71": [
+        "a1cc3d7c-71fa-411c-9a03-fbaa4a08d78d"
+       ],
+       "7f6534ee-6486-5179-a4f9-a5d253f1e157": null,
+       "81ea2e2c-29b7-5858-8fe8-027762d3a4cd": null,
+       "262b189a-f02a-5619-8c92-4adf859e8c5d": null,
+       "9887da8d-f91b-5bc6-ab70-46b141c43eaf": [
+        "82c193d2-26a5-4a47-9279-6aa0cdab7771",
+        "81d43065-9629-4548-b2a3-926a9521868c"
+       ],
+       "50f104a5-248d-55d1-b5cb-b6dd8dd196f2": [
+        "54197b2f-0235-407d-8860-533d46caed23",
+        "08ef9c92-c14d-4a59-903e-9d6d178982aa"
+       ],
+       "efe60b10-9880-5c85-8ed9-db24068bf2f9": [
+        "cebfc7c0-a199-4170-9ca6-8650b1bb8b25"
+       ],
+       "fefa3d6f-a8f5-5ff5-9dfc-6825ab03147d": [
+        "b586bfd6-7aed-4ea8-b509-b2e178f502a2"
+       ]
+      }
+     },
+     {
+      "tileid": "af7144ee-299c-5d94-9a7f-03c62f03c424",
+      "resourceinstance_id": "b05c96b9-1388-5c5c-b7d2-097e9d4fa8cf",
+      "nodegroup_id": "c16fded9-54c6-54e2-9fdc-cf11c4c2a821",
+      "parenttile_id": null,
+      "sortorder": 0,
+      "provisionaledits": null,
+      "data": {
+       "50053192-b381-5728-bc5f-e8ead741f130": [
+        "34e89d9b-0095-4e3c-8979-9431b6c10a11"
+       ],
+       "56e396cc-fb87-5793-a005-658b712f30bc": {
+        "type": "FeatureCollection",
+        "properties": {},
+        "features": [
+         {
+          "type": "Feature",
+          "id": "1ddc79aa-4bf5-571d-8c25-7fc6dff3a652",
+          "properties": {},
+          "geometry": {
+           "type": "Point",
+           "coordinates": [
+            31.105,
+            -18.105
+           ]
+          }
+         }
+        ]
+       },
+       "666d57fa-3685-5f09-9b1d-7652587240ca": [
+        "dff7ee33-f650-4851-af31-d2115e36890d"
+       ],
+       "8d0e4ab4-8ac6-5c15-9b33-4222225c1ea8": {
+        "en": {
+         "value": "-18.105",
+         "direction": "ltr"
+        }
+       },
+       "1af8e942-7d7e-51cd-ac4b-3e9e4cc2aef1": {
+        "en": {
+         "value": "31.105",
+         "direction": "ltr"
+        }
+       },
+       "d4f77685-8d82-563e-aab0-ccc8a97c23f4": [
+        "4ae85fc5-4832-42a4-9bce-9468fbeb9424"
+       ],
+       "1f9312de-6ebd-5d0d-a405-b2e46741af97": [
+        "84f858ff-81ff-4560-9fd5-c97e35042050"
+       ],
+       "328d7ca5-b7c7-5ac7-8b4f-996590838482": [
+        "283237e7-f081-4bc0-a7b2-c568983ecbb4"
+       ],
+       "e03ef5e1-ce48-54a4-8af4-6ba4f1eced73": [
+        "b4f4a06b-64c6-420c-bc48-8353abddb6fb"
+       ],
+       "2d3f68d3-f90e-530a-b839-6c2e9a3bd133": [
+        "cd71107a-3a5e-430f-a458-4844ba62b485"
+       ],
+       "7dd51a02-610e-5060-8f58-1669014a3c0e": null,
+       "fd9f8a0f-2807-5c81-affd-f2229fd4a9dd": null,
+       "2057263e-9f40-5801-af05-7ab2bb4d398b": [
+        "8ec52c31-a8e8-4793-ad47-41508142c3a0"
+       ],
+       "338c6543-958b-59e0-8885-5e0bc86dfe6b": [
+        "8ec52c31-a8e8-4793-ad47-41508142c3a0"
+       ],
+       "311cdc46-eda9-5ab3-9fdb-8c876ec0c6fd": null
+      }
+     },
+     {
+      "tileid": "0d18c492-f4b5-5bf7-aa6a-59f2d81fccb8",
+      "resourceinstance_id": "b05c96b9-1388-5c5c-b7d2-097e9d4fa8cf",
+      "nodegroup_id": "c16fded9-54c6-54e2-9fdc-cf11c4c2a821",
+      "parenttile_id": null,
+      "sortorder": 1,
+      "provisionaledits": null,
+      "data": {
+       "50053192-b381-5728-bc5f-e8ead741f130": [
+        "abc08a2b-bd0c-4241-b748-c3bab147f0c4"
+       ],
+       "56e396cc-fb87-5793-a005-658b712f30bc": {
+        "type": "FeatureCollection",
+        "properties": {},
+        "features": [
+         {
+          "type": "Feature",
+          "id": "ad286079-889c-552c-9d14-142c32843f34",
+          "properties": {},
+          "geometry": {
+           "type": "Polygon",
+           "coordinates": [
+            [
+             [
+              31.1,
+              -18.11
+             ],
+             [
+              31.11,
+              -18.11
+             ],
+             [
+              31.11,
+              -18.1
+             ],
+             [
+              31.1,
+              -18.1
+             ],
+             [
+              31.1,
+              -18.11
+             ]
+            ]
+           ]
+          }
+         }
+        ]
+       },
+       "666d57fa-3685-5f09-9b1d-7652587240ca": [
+        "2dd3fa67-54e2-4b44-b1a4-331caea13525"
+       ],
+       "8d0e4ab4-8ac6-5c15-9b33-4222225c1ea8": {
+        "en": {
+         "value": "-18.105",
+         "direction": "ltr"
+        }
+       },
+       "1af8e942-7d7e-51cd-ac4b-3e9e4cc2aef1": {
+        "en": {
+         "value": "31.105",
+         "direction": "ltr"
+        }
+       },
+       "d4f77685-8d82-563e-aab0-ccc8a97c23f4": [
+        "4ae85fc5-4832-42a4-9bce-9468fbeb9424"
+       ],
+       "1f9312de-6ebd-5d0d-a405-b2e46741af97": [
+        "84f858ff-81ff-4560-9fd5-c97e35042050"
+       ],
+       "328d7ca5-b7c7-5ac7-8b4f-996590838482": [
+        "283237e7-f081-4bc0-a7b2-c568983ecbb4"
+       ],
+       "e03ef5e1-ce48-54a4-8af4-6ba4f1eced73": [
+        "b4f4a06b-64c6-420c-bc48-8353abddb6fb"
+       ],
+       "2d3f68d3-f90e-530a-b839-6c2e9a3bd133": [
+        "cd71107a-3a5e-430f-a458-4844ba62b485"
+       ],
+       "7dd51a02-610e-5060-8f58-1669014a3c0e": null,
+       "fd9f8a0f-2807-5c81-affd-f2229fd4a9dd": null,
+       "2057263e-9f40-5801-af05-7ab2bb4d398b": [
+        "26fb5cf7-4e26-4198-b091-5d4009e9c31f"
+       ],
+       "338c6543-958b-59e0-8885-5e0bc86dfe6b": [
+        "26fb5cf7-4e26-4198-b091-5d4009e9c31f"
+       ],
+       "311cdc46-eda9-5ab3-9fdb-8c876ec0c6fd": null
+      }
+     },
+     {
+      "tileid": "f9114b77-8674-564f-8148-ef4cc66718a9",
+      "resourceinstance_id": "b05c96b9-1388-5c5c-b7d2-097e9d4fa8cf",
+      "nodegroup_id": "4dbb24ec-8a64-58e7-864d-2177ee67aafa",
+      "parenttile_id": null,
+      "sortorder": 0,
+      "provisionaledits": null,
+      "data": {
+       "12309c18-9ed6-5821-b7e1-0e0f10b18f65": [
+        "54356ffa-739b-44cb-b6a9-80d052e8a0d3"
+       ],
+       "e59814d2-1fc5-5416-9808-a5b8b8dcbd09": [
+        {
+         "resourceId": "f1436ffc-4721-5719-866f-e91d30034f87",
+         "ontologyProperty": "",
+         "resourceXresourceId": "",
+         "inverseOntologyProperty": ""
+        }
+       ]
+      }
+     },
+     {
+      "tileid": "39ceac1c-09cd-5bbc-84ef-8f324ebe7233",
+      "resourceinstance_id": "b05c96b9-1388-5c5c-b7d2-097e9d4fa8cf",
+      "nodegroup_id": "4dbb24ec-8a64-58e7-864d-2177ee67aafa",
+      "parenttile_id": null,
+      "sortorder": 1,
+      "provisionaledits": null,
+      "data": {
+       "12309c18-9ed6-5821-b7e1-0e0f10b18f65": [
+        "7747ca91-4a30-458c-8bd8-6ae0d80ad221"
+       ],
+       "e59814d2-1fc5-5416-9808-a5b8b8dcbd09": [
+        {
+         "resourceId": "508f908d-381f-5001-acef-062595d6c279",
+         "ontologyProperty": "",
+         "resourceXresourceId": "",
+         "inverseOntologyProperty": ""
+        }
+       ]
+      }
+     },
+     {
+      "tileid": "7259e0d9-2926-5618-8e7c-a942d2559fd5",
+      "resourceinstance_id": "b05c96b9-1388-5c5c-b7d2-097e9d4fa8cf",
+      "nodegroup_id": "fc8cd176-ef4f-5f7a-8cd6-501c26685a69",
+      "parenttile_id": null,
+      "sortorder": 0,
+      "provisionaledits": null,
+      "data": {
+       "bfde6737-479a-5874-bcc8-95245aec5919": [
+        {
+         "resourceId": "1d4e56e7-2b97-4ab3-a663-cda356346f34",
+         "ontologyProperty": "",
+         "resourceXresourceId": "",
+         "inverseOntologyProperty": ""
+        }
+       ],
+       "34ba9ecd-856a-5783-94f0-fc983057c326": [
+        "8ec52c31-a8e8-4793-ad47-41508142c3a0"
+       ],
+       "fe0b37b7-8be5-5e5b-9578-747089cc2f46": [
+        "57d30dd1-2f82-43f4-8900-b18973b0ee13"
+       ],
+       "91b2cf93-bccf-5887-8bfc-6e210e627122": null,
+       "5362b684-92d0-5caa-83aa-c3e4ca355137": null,
+       "51a430cf-a603-5111-88b5-c461920100d0": null
+      }
+     },
+     {
+      "tileid": "a6bbb637-d1bf-5e83-b20d-c33ce31c0089",
+      "resourceinstance_id": "b05c96b9-1388-5c5c-b7d2-097e9d4fa8cf",
+      "nodegroup_id": "fc8cd176-ef4f-5f7a-8cd6-501c26685a69",
+      "parenttile_id": null,
+      "sortorder": 1,
+      "provisionaledits": null,
+      "data": {
+       "bfde6737-479a-5874-bcc8-95245aec5919": [
+        {
+         "resourceId": "d96aa782-1027-4b49-a018-1b1710cd0741",
+         "ontologyProperty": "",
+         "resourceXresourceId": "",
+         "inverseOntologyProperty": ""
+        }
+       ],
+       "34ba9ecd-856a-5783-94f0-fc983057c326": [
+        "26fb5cf7-4e26-4198-b091-5d4009e9c31f"
+       ],
+       "fe0b37b7-8be5-5e5b-9578-747089cc2f46": [
+        "8665d5c2-ba5b-49e8-8cc2-d7595ffb899d"
+       ],
+       "91b2cf93-bccf-5887-8bfc-6e210e627122": "0900",
+       "5362b684-92d0-5caa-83aa-c3e4ca355137": "0950",
+       "51a430cf-a603-5111-88b5-c461920100d0": null
+      }
+     },
+     {
+      "tileid": "6d9014ef-2e42-56c9-8cf4-70eaffab0304",
+      "resourceinstance_id": "b05c96b9-1388-5c5c-b7d2-097e9d4fa8cf",
+      "nodegroup_id": "12249b1e-8342-5952-98a8-384a57544ce7",
+      "parenttile_id": null,
+      "sortorder": 0,
+      "provisionaledits": null,
+      "data": {
+       "b6b4703f-9f1e-53e8-8178-20710ca6a164": null,
+       "056c4b6b-da89-5aae-95a7-7ac7e9cd8c99": null,
+       "595fb1a7-199e-5093-bee4-8d2101563817": null,
+       "c9bc1477-2093-5b60-8e6e-f755587f32bb": null,
+       "adb539e6-7c8a-5d49-9453-ac75c7080950": [
+        "5619aa3e-6d3f-4562-a358-9967cb98d7e2"
+       ],
+       "8cccd367-e307-5577-8f1f-5e7fde608c9a": [
+        "48561b13-8284-40a4-8f3b-db6de3bb6299"
+       ],
+       "1cc5985b-b9ab-534c-a024-02b91ed1f64a": null,
+       "a59f490a-5a49-504d-9a16-6f3c0aa3ea08": null,
+       "ef5afdc5-7b2b-5085-8c90-d2c7d97759de": null
+      }
+     },
+     {
+      "tileid": "7472ccde-d9c1-5fe0-ae88-d17980628f36",
+      "resourceinstance_id": "b05c96b9-1388-5c5c-b7d2-097e9d4fa8cf",
+      "nodegroup_id": "12249b1e-8342-5952-98a8-384a57544ce7",
+      "parenttile_id": null,
+      "sortorder": 1,
+      "provisionaledits": null,
+      "data": {
+       "b6b4703f-9f1e-53e8-8178-20710ca6a164": null,
+       "056c4b6b-da89-5aae-95a7-7ac7e9cd8c99": null,
+       "595fb1a7-199e-5093-bee4-8d2101563817": null,
+       "c9bc1477-2093-5b60-8e6e-f755587f32bb": null,
+       "adb539e6-7c8a-5d49-9453-ac75c7080950": [
+        "8ff11482-da16-43fa-ba02-2b285d01a6c3"
+       ],
+       "8cccd367-e307-5577-8f1f-5e7fde608c9a": [
+        "95f0ec1c-42ec-4ec3-a208-f8f18b4b7bbc"
+       ],
+       "1cc5985b-b9ab-534c-a024-02b91ed1f64a": null,
+       "a59f490a-5a49-504d-9a16-6f3c0aa3ea08": null,
+       "ef5afdc5-7b2b-5085-8c90-d2c7d97759de": null
+      }
+     },
+     {
+      "tileid": "50f06fe9-170d-5e52-9508-5585f4e9fc02",
+      "resourceinstance_id": "b05c96b9-1388-5c5c-b7d2-097e9d4fa8cf",
+      "nodegroup_id": "b4931e04-3618-5f9b-b0ef-82c82087a66f",
+      "parenttile_id": null,
+      "sortorder": 0,
+      "provisionaledits": null,
+      "data": {
+       "b4931e04-3618-5f9b-b0ef-82c82087a66f": [
+        {
+         "resourceId": "1367ecea-5e37-4597-9491-b6adb6f6b17b",
+         "ontologyProperty": "",
+         "resourceXresourceId": "",
+         "inverseOntologyProperty": ""
+        }
+       ]
+      }
+     },
+     {
+      "tileid": "c030a7d9-70a3-5ea2-ab17-0b6e98cec426",
+      "resourceinstance_id": "b05c96b9-1388-5c5c-b7d2-097e9d4fa8cf",
+      "nodegroup_id": "b4931e04-3618-5f9b-b0ef-82c82087a66f",
+      "parenttile_id": null,
+      "sortorder": 1,
+      "provisionaledits": null,
+      "data": {
+       "b4931e04-3618-5f9b-b0ef-82c82087a66f": [
+        {
+         "resourceId": "78040f2d-3e24-4527-be10-73269fe16f01",
+         "ontologyProperty": "",
+         "resourceXresourceId": "",
+         "inverseOntologyProperty": ""
+        }
+       ]
+      }
+     },
+     {
+      "tileid": "29821920-9881-598f-bfa6-254e4c0aeea9",
+      "resourceinstance_id": "b05c96b9-1388-5c5c-b7d2-097e9d4fa8cf",
+      "nodegroup_id": "82d752af-5d4a-58f1-8861-07403cd01fca",
+      "parenttile_id": null,
+      "sortorder": 0,
+      "provisionaledits": null,
+      "data": {
+       "b6fab2ca-6f75-5ec2-aed7-417d522c7d22": [
+        "a2ee9bfa-0b43-451e-97a6-bf4604857d30"
+       ],
+       "655e9198-45e2-5cb6-8fe0-163368d9d25e": [
+        "71cdb65e-90e4-41e0-86bd-ab44eee3f8b3"
+       ],
+       "c9797753-a24d-5558-91d0-c1017c3b05a8": [
+        {
+         "resourceId": "c87930be-4d82-4353-a80e-abfe6d354327",
+         "ontologyProperty": "",
+         "resourceXresourceId": "",
+         "inverseOntologyProperty": ""
+        }
+       ],
+       "6a722222-454b-5bdc-b23f-37306bfa979f": null,
+       "5dbdbaf4-84ce-50e7-9956-95ee145b132c": {
+        "en": {
+         "value": "TEST record, not real data.",
+         "direction": "ltr"
+        }
+       }
+      }
+     },
+     {
+      "tileid": "221247e9-3488-5c29-ab68-2bb72b8f762c",
+      "resourceinstance_id": "b05c96b9-1388-5c5c-b7d2-097e9d4fa8cf",
+      "nodegroup_id": "907a339b-f687-5f11-a209-e805f3fd056a",
+      "parenttile_id": null,
+      "sortorder": 0,
+      "provisionaledits": null,
+      "data": {
+       "9531ab86-b39c-5ac5-bfca-0eca22ad2984": [
+        {
+         "resourceId": "c87930be-4d82-4353-a80e-abfe6d354327",
+         "ontologyProperty": "",
+         "resourceXresourceId": "",
+         "inverseOntologyProperty": ""
+        }
+       ],
+       "c66b80c7-173c-5595-8da9-986cf36418f4": null,
+       "c332add7-3bee-5a73-a19d-5f521e74f835": "2026-12-22"
+      }
+     },
+     {
+      "tileid": "61190825-8f00-55ad-9505-4f06593821c5",
+      "resourceinstance_id": "b05c96b9-1388-5c5c-b7d2-097e9d4fa8cf",
+      "nodegroup_id": "7ef66543-8d36-5fec-b984-b62fb9dd41dd",
+      "parenttile_id": null,
+      "sortorder": 0,
+      "provisionaledits": null,
+      "data": {
+       "239260bd-965c-5ead-b354-a2daacd11a67": [
+        {
+         "resourceId": "c87930be-4d82-4353-a80e-abfe6d354327",
+         "ontologyProperty": "",
+         "resourceXresourceId": "",
+         "inverseOntologyProperty": ""
+        }
+       ],
+       "cb50fc26-fefe-5e03-9c1b-af1eab91b6c9": null,
+       "3bedad66-4060-5571-8bee-ce5d08d87fa1": null
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

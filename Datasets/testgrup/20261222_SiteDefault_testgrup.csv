@@ -1,0 +1,220 @@
+﻿MAEASaM ID,Group,Card,Sub-card,Field,Value
+SITE-ZWE-99000001,Identifiers,1,,MAEASaM ID,SITE-ZWE-99000001
+SITE-ZWE-99000001,Identifiers,1,1,Name value,TEST site 1 - required fields only
+SITE-ZWE-99000001,Identifiers,1,1,Name type,Primary name
+SITE-ZWE-99000001,Site summary,1,,Site type,Archaeological site
+SITE-ZWE-99000001,Site summary,1,,Site information source type,Publication
+SITE-ZWE-99000001,Site summary,1,,Summary chronology,Iron Age (Senegal)
+SITE-ZWE-99000001,Site summary,1,,Summary materials/finds,Pottery
+SITE-ZWE-99000001,Site summary,1,,Summary site shape,Irregular
+SITE-ZWE-99000001,Site summary,1,,Site descriptive type,Burial
+SITE-ZWE-99000001,Geometry information,1,,Geometry qualifier,Point
+SITE-ZWE-99000001,Geometry information,1,,Geometry (WKT),POINT (31.0 -18.0)
+SITE-ZWE-99000001,Geometry information,1,,Geometry status,Current
+SITE-ZWE-99000001,Geometry information,1,,Coordinates latitude Y,-18.0
+SITE-ZWE-99000001,Geometry information,1,,Coordinates longitude X,31.0
+SITE-ZWE-99000001,Geometry information,1,,Datum,WGS84
+SITE-ZWE-99000001,Geometry information,1,,Ellipsoid,WGS84
+SITE-ZWE-99000001,Geometry information,1,,Coordinate system,"Ellipsoidal 2D. Axes: latitude, longitude. Orientations: north, east. UoM: degree"
+SITE-ZWE-99000001,Geometry information,1,,EPSG,4326
+SITE-ZWE-99000001,Geometry information,1,,Geometry recording method,Remote sensing
+SITE-ZWE-99000001,Geometry information,1,,Geometry location certainty,High
+SITE-ZWE-99000001,Geometry information,1,,Geometry extent certainty,High
+SITE-ZWE-99000001,Copyright/Access,1,,Licence,CC BY
+SITE-ZWE-99000001,Copyright/Access,1,,Access level,Open access
+SITE-ZWE-99000001,Copyright/Access,1,,Rights holder,ACT-00000056
+SITE-ZWE-99000001,Copyright/Access,1,,Preferred Citation,"TEST record, not real data."
+SITE-ZWE-99000001,Recording details,1,,Recorder,ACT-00000056
+SITE-ZWE-99000001,Recording details,1,,Created at,2026-12-22
+SITE-ZWE-99000001,Uploading details,1,,Uploader,ACT-00000056
+SITE-ZWE-99000002,Identifiers,1,,MAEASaM ID,SITE-ZWE-99000002
+SITE-ZWE-99000002,Identifiers,1,1,Name value,TEST site 2 - all fields
+SITE-ZWE-99000002,Identifiers,1,1,Name type,Primary name
+SITE-ZWE-99000002,Identifiers,1,1,Name currency,Current
+SITE-ZWE-99000002,Identifiers,1,1,Associated ID value,1720
+SITE-ZWE-99000002,Identifiers,1,1,Associated ID type,UNESCO ID
+SITE-ZWE-99000002,Identifiers,1,,Persistent ID,https://example.org/test-site-2
+SITE-ZWE-99000002,Designation,1,,Designation,World heritage site in danger
+SITE-ZWE-99000002,Designation,1,,Designation date from,2024-01-08
+SITE-ZWE-99000002,Designation,1,,Designation date to,2025-01-08
+SITE-ZWE-99000002,Site summary,1,,Site type,Archaeological site
+SITE-ZWE-99000002,Site summary,1,,Site information source type,Publication
+SITE-ZWE-99000002,Site summary,1,,Site description short,TEST site 2 - every field filled in once.
+SITE-ZWE-99000002,Site summary,1,,Summary chronology,Middle Stone Age (Southern Africa)
+SITE-ZWE-99000002,Site summary,1,,Summary materials/finds,Pottery
+SITE-ZWE-99000002,Site summary,1,,Summary site shape,Rectangular/Square
+SITE-ZWE-99000002,Site summary,1,,Site descriptive type,Cultural landscape
+SITE-ZWE-99000002,Geometry information,1,,Geometry qualifier,Point
+SITE-ZWE-99000002,Geometry information,1,,Geometry (WKT),POINT (31.05 -18.05)
+SITE-ZWE-99000002,Geometry information,1,,Geometry status,Current
+SITE-ZWE-99000002,Geometry information,1,,Coordinates latitude Y,-18.05
+SITE-ZWE-99000002,Geometry information,1,,Coordinates longitude X,31.05
+SITE-ZWE-99000002,Geometry information,1,,Datum,WGS84
+SITE-ZWE-99000002,Geometry information,1,,Ellipsoid,WGS84
+SITE-ZWE-99000002,Geometry information,1,,Coordinate system,"Ellipsoidal 2D. Axes: latitude, longitude. Orientations: north, east. UoM: degree"
+SITE-ZWE-99000002,Geometry information,1,,EPSG,4326
+SITE-ZWE-99000002,Geometry information,1,,Geometry recording method,Legacy document
+SITE-ZWE-99000002,Geometry information,1,,Geometry information source,INFO-00000658
+SITE-ZWE-99000002,Geometry information,1,,Visible on satellite imagery,Yes
+SITE-ZWE-99000002,Geometry information,1,,Geometry location certainty,Definite
+SITE-ZWE-99000002,Geometry information,1,,Geometry extent certainty,Definite
+SITE-ZWE-99000002,Geometry information,1,,Geometry notes and editorial comments,The coordinates were obtained from Google Earth Pro after searching and confirming the site location.
+SITE-ZWE-99000002,Location,1,,Address,TEST address
+SITE-ZWE-99000002,Location,1,,Nearest settlement,Mafuluto
+SITE-ZWE-99000002,Location,1,,Direction to site,West of Mombasa across Likoni creek although about 23 KM by road
+SITE-ZWE-99000002,Landowner,1,,Ownership type,Community land
+SITE-ZWE-99000002,Landowner,1,,Landowner contacts,TEST contact
+SITE-ZWE-99000002,Landowner,1,,Landowner name,TEST landowner
+SITE-ZWE-99000002,Landowner,1,,Ownership from,2024-01-08
+SITE-ZWE-99000002,Landowner,1,,Ownership to,2026-01-08
+SITE-ZWE-99000002,Site description,1,,Site description long,"A stone-walled enclosure complex of about 2 ha on a granite hilltop, with at least six circular hut platforms, a central cattle byre, and pottery and grindstones scattered on the surface."
+SITE-ZWE-99000002,Site description,1,,Site shape,Irregular
+SITE-ZWE-99000002,Site description,1,,Site descriptive type,Shell midden
+SITE-ZWE-99000002,Site description,1,,Site descriptive type certainty,High
+SITE-ZWE-99000002,Associated materials,1,,Material collection activity/event,Excavation
+SITE-ZWE-99000002,Associated materials,1,,Material type,Ceramic
+SITE-ZWE-99000002,Associated materials,1,,Material collection method,Systematic sampling
+SITE-ZWE-99000002,Associated materials,1,,Density of materials,Sparse
+SITE-ZWE-99000002,Associated materials,1,,Quantity of excavation specimens collected,3
+SITE-ZWE-99000002,Associated materials,1,,Materials location,"Department of National Museum and Monuments, Botswana"
+SITE-ZWE-99000002,Associated materials,1,,Materials accession number,KNM 3827
+SITE-ZWE-99000002,Associated materials,1,,Collection provenance,TEST provenance
+SITE-ZWE-99000002,Measurements,1,,Site dimension source,Ground-truthing/assessment
+SITE-ZWE-99000002,Measurements,1,,Measurement type,Length
+SITE-ZWE-99000002,Measurements,1,,Measurement unit,Hectare (ha)
+SITE-ZWE-99000002,Measurements,1,,Measurement value,145.811
+SITE-ZWE-99000002,Relationships to other sites,1,,Relationship type,falls within (contains)
+SITE-ZWE-99000002,Relationships to other sites,1,,Connected to,SITE-ZWE-99000001
+SITE-ZWE-99000002,Chronology,1,,Chronology name,CHRN-00000001
+SITE-ZWE-99000002,Chronology,1,,Chronology certainty,High
+SITE-ZWE-99000002,Chronology,1,,Continuity of occupation,Continuous
+SITE-ZWE-99000002,Chronology,1,,Chronology start period,1220
+SITE-ZWE-99000002,Chronology,1,,Chronology end period,1250
+SITE-ZWE-99000002,Chronology,1,,Comments on chronology,TEST comment on chronology
+SITE-ZWE-99000002,Absolute dates,1,,Dated find ID,TEST-FIND-1
+SITE-ZWE-99000002,Absolute dates,1,,Dated find type,Charcoal
+SITE-ZWE-99000002,Absolute dates,1,,Dated find description,TEST find description
+SITE-ZWE-99000002,Absolute dates,1,,Dating method,Radiocarbon dating
+SITE-ZWE-99000002,Absolute dates,1,,Uncalibrated date,1980
+SITE-ZWE-99000002,Absolute dates,1,,Standard deviation,60
+SITE-ZWE-99000002,Absolute dates,1,,Laboratory ID,Pta-1853
+SITE-ZWE-99000002,Absolute dates,1,,Stratigraphic level or context,"Trench A, Level 1.b"
+SITE-ZWE-99000002,Absolute dates,1,,Calibration,TEST calibration
+SITE-ZWE-99000002,Absolute dates,1,,Calibrated range,TEST range
+SITE-ZWE-99000002,Absolute dates,1,,Find start date,1220
+SITE-ZWE-99000002,Absolute dates,1,,Find end date,1250
+SITE-ZWE-99000002,Absolute dates,1,,Comment on find,TEST comment on find
+SITE-ZWE-99000002,Environmental description/site settings,1,,Land use land cover,Mangroves
+SITE-ZWE-99000002,Environmental description/site settings,1,,Geomorphology,Active channel floodplain
+SITE-ZWE-99000002,Environmental description/site settings,1,,Geology,Sedimentary
+SITE-ZWE-99000002,Environmental description/site settings,1,,Vegetation,Mangrove
+SITE-ZWE-99000002,Environmental description/site settings,1,,Soil type,Gleysols
+SITE-ZWE-99000002,Environmental description/site settings,1,,Environmental description date,2025
+SITE-ZWE-99000002,Environmental description/site settings,1,,Environmental/site setting description,"Situated within the Arabuko-Sokoke coastal forest reserve, the largest remaining coastal forest in EA."
+SITE-ZWE-99000002,Condition assessment,1,,Assessment date,2025-07-11
+SITE-ZWE-99000002,Condition assessment,1,,Date of image used,2013
+SITE-ZWE-99000002,Condition assessment,1,,Assessor name,ACT-00000072
+SITE-ZWE-99000002,Condition assessment,1,,Basis of condition assessment,Ground-truthing/assessment
+SITE-ZWE-99000002,Condition assessment,1,,Overall condition,Good
+SITE-ZWE-99000002,Condition assessment,1,,Disturbance cause,Agricultural activities
+SITE-ZWE-99000002,Condition assessment,1,,Disturbance frequency,Yearly
+SITE-ZWE-99000002,Condition assessment,1,,Disturbance effect,Artefact displacement
+SITE-ZWE-99000002,Condition assessment,1,,Extent of impact,Small loss
+SITE-ZWE-99000002,Condition assessment,1,,Severity of impact,High
+SITE-ZWE-99000002,Condition assessment,1,,Condition comments,Consult with local communities regarding initiatives that can help them to protect the site.
+SITE-ZWE-99000002,Condition assessment,1,,Recommendation for management of disturbance,Create fire breaks which serve to limit spread of fire from one area to another.
+SITE-ZWE-99000002,Threats,1,,Threat assessment date,2022-03-24
+SITE-ZWE-99000002,Threats,1,,Date of image used,2016-05-26
+SITE-ZWE-99000002,Threats,1,,Threat assessor name,ACT-00000072
+SITE-ZWE-99000002,Threats,1,,Basis of threat assessment,Google Earth imagery inspection
+SITE-ZWE-99000002,Threats,1,,Threat type,Climate change
+SITE-ZWE-99000002,Threats,1,,Threat severity,Minor
+SITE-ZWE-99000002,Threats,1,,Probability of threat affecting site,Probable
+SITE-ZWE-99000002,Threats,1,,Threat comments,"These are not all the threats, the others need to be assessed by physical inspection of the site."
+SITE-ZWE-99000002,Threats,1,,Recommendation for management of threat,Consult with local communities regarding initiatives that can help them to protect the site.
+SITE-ZWE-99000002,Activity,1,,Type of activity/event,Excavation
+SITE-ZWE-99000002,Activity,1,,Actor,TEST actor
+SITE-ZWE-99000002,Activity,1,,Date of activity/event,1939
+SITE-ZWE-99000002,Intangible heritage,1,,Associated activity information,"Joint reactive monitoring mission with UNESCO, ICOMOS, ICCROM and GACIM."
+SITE-ZWE-99000002,Intangible heritage,1,,Associated oral histories and or traditions,The engravings are the work of Basarwa.
+SITE-ZWE-99000002,Intangible heritage,1,,Associated events,People who attempt to climb Lentswe la Baratani do not come back.
+SITE-ZWE-99000002,Intangible heritage,1,,Name of informant,TEST informant
+SITE-ZWE-99000002,Intangible heritage,1,,Date of interview or recording,2022-07-27
+SITE-ZWE-99000002,Sources,1,,Sources,INFO-00000543
+SITE-ZWE-99000002,Copyright/Access,1,,Licence,CC BY-SA
+SITE-ZWE-99000002,Copyright/Access,1,,Access level,Open access
+SITE-ZWE-99000002,Copyright/Access,1,,Rights holder,ACT-00000056
+SITE-ZWE-99000002,Copyright/Access,1,,Rights Notes,TEST rights note
+SITE-ZWE-99000002,Copyright/Access,1,,Preferred Citation,"TEST record, not real data."
+SITE-ZWE-99000002,Recording details,1,,Recorder,ACT-00000056
+SITE-ZWE-99000002,Recording details,1,,Comment,TEST comment
+SITE-ZWE-99000002,Recording details,1,,Created at,2026-12-22
+SITE-ZWE-99000002,Uploading details,1,,Uploader,ACT-00000056
+SITE-ZWE-99000002,Uploading details,1,,Uploaded at,2026-12-22
+SITE-ZWE-99000002,Uploading details,1,,Last modified at,2026-12-22
+SITE-ZWE-99000003,Identifiers,1,,MAEASaM ID,SITE-ZWE-99000003
+SITE-ZWE-99000003,Identifiers,1,1,Name value,TEST site 3 - repeated cards
+SITE-ZWE-99000003,Identifiers,1,1,Name type,Primary name
+SITE-ZWE-99000003,Identifiers,1,1,Name currency,Current
+SITE-ZWE-99000003,Identifiers,1,2,Name value,TEST site 3 - second name é ü ع
+SITE-ZWE-99000003,Identifiers,1,2,Name type,Alternative name
+SITE-ZWE-99000003,Identifiers,1,2,Name currency,Former
+SITE-ZWE-99000003,Identifiers,1,1,Associated ID value,TEST-A
+SITE-ZWE-99000003,Identifiers,1,1,Associated ID type,UNESCO ID
+SITE-ZWE-99000003,Identifiers,1,2,Associated ID value,TEST-B
+SITE-ZWE-99000003,Identifiers,1,2,Associated ID type,SASES ID
+SITE-ZWE-99000003,Site summary,1,,Site type,Archaeological site
+SITE-ZWE-99000003,Site summary,1,,Site information source type,Publication
+SITE-ZWE-99000003,Site summary,1,,Summary chronology,Iron Age (Senegal); Middle Stone Age (Southern Africa)
+SITE-ZWE-99000003,Site summary,1,,Summary materials/finds,Pottery; Grinding stone
+SITE-ZWE-99000003,Site summary,1,,Summary site shape,Irregular
+SITE-ZWE-99000003,Site summary,1,,Site descriptive type,Burial
+SITE-ZWE-99000003,Geometry information,1,,Geometry qualifier,Point
+SITE-ZWE-99000003,Geometry information,1,,Geometry (WKT),POINT (31.105 -18.105)
+SITE-ZWE-99000003,Geometry information,1,,Geometry status,Current
+SITE-ZWE-99000003,Geometry information,1,,Coordinates latitude Y,-18.105
+SITE-ZWE-99000003,Geometry information,1,,Coordinates longitude X,31.105
+SITE-ZWE-99000003,Geometry information,1,,Datum,WGS84
+SITE-ZWE-99000003,Geometry information,1,,Ellipsoid,WGS84
+SITE-ZWE-99000003,Geometry information,1,,Coordinate system,"Ellipsoidal 2D. Axes: latitude, longitude. Orientations: north, east. UoM: degree"
+SITE-ZWE-99000003,Geometry information,1,,EPSG,4326
+SITE-ZWE-99000003,Geometry information,1,,Geometry recording method,Remote sensing
+SITE-ZWE-99000003,Geometry information,1,,Geometry location certainty,High
+SITE-ZWE-99000003,Geometry information,1,,Geometry extent certainty,High
+SITE-ZWE-99000003,Geometry information,2,,Geometry qualifier,Official boundary
+SITE-ZWE-99000003,Geometry information,2,,Geometry (WKT),"POLYGON ((31.10 -18.11, 31.11 -18.11, 31.11 -18.10, 31.10 -18.10, 31.10 -18.11))"
+SITE-ZWE-99000003,Geometry information,2,,Geometry status,Former
+SITE-ZWE-99000003,Geometry information,2,,Coordinates latitude Y,-18.105
+SITE-ZWE-99000003,Geometry information,2,,Coordinates longitude X,31.105
+SITE-ZWE-99000003,Geometry information,2,,Datum,WGS84
+SITE-ZWE-99000003,Geometry information,2,,Ellipsoid,WGS84
+SITE-ZWE-99000003,Geometry information,2,,Coordinate system,"Ellipsoidal 2D. Axes: latitude, longitude. Orientations: north, east. UoM: degree"
+SITE-ZWE-99000003,Geometry information,2,,EPSG,4326
+SITE-ZWE-99000003,Geometry information,2,,Geometry recording method,Remote sensing
+SITE-ZWE-99000003,Geometry information,2,,Geometry location certainty,Low
+SITE-ZWE-99000003,Geometry information,2,,Geometry extent certainty,Low
+SITE-ZWE-99000003,Relationships to other sites,1,,Relationship type,falls within (contains)
+SITE-ZWE-99000003,Relationships to other sites,1,,Connected to,SITE-ZWE-99000001
+SITE-ZWE-99000003,Relationships to other sites,2,,Relationship type,is composed of (forms part of)
+SITE-ZWE-99000003,Relationships to other sites,2,,Connected to,SITE-ZWE-99000002
+SITE-ZWE-99000003,Chronology,1,,Chronology name,CHRN-00000001
+SITE-ZWE-99000003,Chronology,1,,Chronology certainty,High
+SITE-ZWE-99000003,Chronology,1,,Continuity of occupation,Discontinuous
+SITE-ZWE-99000003,Chronology,2,,Chronology name,CHRN-00000015
+SITE-ZWE-99000003,Chronology,2,,Chronology certainty,Low
+SITE-ZWE-99000003,Chronology,2,,Continuity of occupation,Unknown
+SITE-ZWE-99000003,Chronology,2,,Chronology start period,0900
+SITE-ZWE-99000003,Chronology,2,,Chronology end period,0950
+SITE-ZWE-99000003,Threats,1,,Threat type,Climate change
+SITE-ZWE-99000003,Threats,1,,Threat severity,Minor
+SITE-ZWE-99000003,Threats,2,,Threat type,Looting
+SITE-ZWE-99000003,Threats,2,,Threat severity,High
+SITE-ZWE-99000003,Sources,1,,Sources,INFO-00000658
+SITE-ZWE-99000003,Sources,2,,Sources,INFO-00000543
+SITE-ZWE-99000003,Copyright/Access,1,,Licence,CC BY
+SITE-ZWE-99000003,Copyright/Access,1,,Access level,Open access
+SITE-ZWE-99000003,Copyright/Access,1,,Rights holder,ACT-00000056
+SITE-ZWE-99000003,Copyright/Access,1,,Preferred Citation,"TEST record, not real data."
+SITE-ZWE-99000003,Recording details,1,,Recorder,ACT-00000056
+SITE-ZWE-99000003,Recording details,1,,Created at,2026-12-22
+SITE-ZWE-99000003,Uploading details,1,,Uploader,ACT-00000056
