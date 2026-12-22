@@ -1,6 +1,7 @@
 Scripts/
 Datasets/Versions/
 Datasets/Countries/
+Datasets/HumanReadable/
 Reference Documents/others
 Reference Documents/Daily_Report_*.md
 CLAUDE.md

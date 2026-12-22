@@ -57,10 +57,10 @@ Whenever someone asks "is this term / vocab in our thesaurus?", or before a mode
 
 1. **The four sources**
    - `xml/` - the Arches export. **Always read both files together:**
-     - `_collections.xml` lists only each collection's **top-level** members (e.g. Resource type: 9).
+     - `_collections.xml` holds the `skos:member` chain: each collection's **top-level** members (e.g. Resource type: 9) and, under each of them, its narrower terms as nested `skos:member` entries. **The Arches form dropdown is built only from this chain**, so a new narrower term must be added here under its parent as well as in `_thesauri.xml`; otherwise it exists in Arches but cannot be chosen (found 2026-12-22, CV-67).
      - The narrower terms (e.g. Journal article, Thesis) come from the `skos:narrower` hierarchy in `_thesauri.xml`.
 
-     A collection's real term list = its top-level members + every narrower descendant (Resource type: 126). Counting only `_collections.xml` has produced the same false "terms missing from Arches" finding twice (`CV_Task_List.md` CV-10, `Reference Documents/Task_List.md` #118).
+     A collection's real term list = its top-level members + every narrower descendant (Resource type: 126). The two files should give the same list; a narrower term that is only in `_thesauri.xml` is an error. Counting only the direct members in `_collections.xml` has produced the same false "terms missing from Arches" finding twice (`CV_Task_List.md` CV-10, `Reference Documents/Task_List.md` #118).
    - `csv/` - the per-vocab files (`CV_Reference_Schema.csv` layout). Compare by `Term ID` first, then by `Term (En)`, because a csv can carry the same term under an id from another Arches instance.
    - `xlsx/` - the master workbook, one sheet per vocab. Also report terms that differ only in capitalisation.
    - The running Arches (`http://localhost:8000`), when it is up - the collection dropdown endpoint returns exactly what a data-entry form offers.
