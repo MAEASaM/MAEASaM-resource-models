@@ -1279,7 +1279,7 @@
                     "graph_id": "809f0b43-a066-482f-bd2c-e62bc51e04cb",
                     "hascustomalias": false,
                     "is_collector": false,
-                    "isrequired": true,
+                    "isrequired": false,
                     "issearchable": true,
                     "istopnode": false,
                     "name": "Preferred Citation",

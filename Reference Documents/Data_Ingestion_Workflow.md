@@ -74,3 +74,11 @@ Worth building once intake becomes regular (several partners, recurring batches)
 - Whether to add a `ResourceID` column to the templates for pre-assignment (Task_List #66).
 - Exact business-data JSON shape per model - confirm with a test import on one model (suggested pilot: Map -> Grid via SASES code, Task_List #115).
 - Whether Phase 2 is needed, and when.
+
+## Information: Zotero data is published as exported
+
+Decided by the user 2026-12-22; to be stated in the project's publication policy as well.
+
+- Information records come from Zotero and are shared as they are exported. MAEASaM does not correct or complete the bibliographic fields (DOI format, URL, Language, Year of publication, Author, APA Reference, Copyright and so on).
+- **Exceptions MAEASaM does review:** duplicate records, titles (`Title of resource`), and URLs that point to a file on someone's own computer (`file:///...`).
+- Do not report other bibliographic irregularities as errors in dataset checks.

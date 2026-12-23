@@ -19,7 +19,7 @@
     "GeoJSON-feature-collection": "Please provide the geometry as coordinates in Well-Known Text (WKT) format.",
     "Number": "Please enter a numeric value only (no units or additional text).",
     "URL": "Please enter a complete, valid web address (URL), including the http:// or https:// prefix.",
-    "File-list": "Please upload one digital file."
+    "File-list": "Please upload one digital file. Name the file with the MAEASaM ID, an underscore and a short readable title in CamelCase, e.g. MED-SEN-00001_StoneEnclosureWall.jpg. The title may have at most 50 characters, letters (without accents) and numbers only, no spaces or symbols."
   },
 
   "input_instructions_csv": {

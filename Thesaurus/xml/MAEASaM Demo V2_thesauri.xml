@@ -69,6 +69,7 @@
         <skos:hasTopConcept rdf:resource="http://localhost:8000/8c1d6527-fd5a-4cfa-a1df-abf3ae94bc04"/>
         <skos:hasTopConcept rdf:resource="http://localhost:8000/185da0b4-cfbf-4162-973c-54f215c36081"/>
         <skos:hasTopConcept rdf:resource="http://localhost:8000/753dc320-6c1c-4ed7-9bb1-dabb67c861c1"/>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/d8679752-380f-46ad-8876-a66d2560f6f6"/>
         <skos:hasTopConcept rdf:resource="http://localhost:8000/ec47f63b-4d8a-414e-9153-927e576f59f3"/>
       </skos:ConceptScheme>
     </skos:inScheme>
@@ -43595,6 +43596,49 @@
     <skos:prefLabel xml:lang="en">{"id": "8665d5c2-ba5b-49e8-8cc2-d7595ffb899d", "value": "Unknown"}</skos:prefLabel>
     <skos:scopeNote xml:lang="en">{"id": "aac6a629-11c6-4a89-8d41-856708565b04", "value": "The actual value is not known or has not been recorded."}</skos:scopeNote>
     <dcterms:identifier xml:lang="en">{"id": "331df71e-ff5c-4fe1-a010-9a182df4f69b", "value": "http://localhost:8000/5fcd18a3-e12b-4fd3-8cdd-8ebc0a3e4b01"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/d8679752-380f-46ad-8876-a66d2560f6f6">
+    <skos:prefLabel xml:lang="en">{"id": "64ecc5c1-a16c-4525-9f81-2963b425b95d", "value": "Media relationship type"}</skos:prefLabel>
+    <skos:narrower rdf:resource="http://localhost:8000/6a2ab21f-5c61-4e5e-b8eb-ea61cfb40f5c"/>
+    <skos:narrower rdf:resource="http://localhost:8000/fac726c9-1b9e-48c8-ad0e-f1eadee81370"/>
+    <skos:narrower rdf:resource="http://localhost:8000/965fc6d5-3567-4bf4-9e0d-fb14a055a2e4"/>
+    <skos:narrower rdf:resource="http://localhost:8000/f228278b-c77e-4274-8d2f-11a8876ac5e5"/>
+    <skos:narrower rdf:resource="http://localhost:8000/38c16249-fd7a-400d-9ab0-c9aa4e388247"/>
+    <dcterms:identifier xml:lang="en">{"id": "dc51c30f-f1ad-40fb-a256-6137592dc644", "value": "http://localhost:8000/d8679752-380f-46ad-8876-a66d2560f6f6"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/6a2ab21f-5c61-4e5e-b8eb-ea61cfb40f5c">
+    <skos:prefLabel xml:lang="en">{"id": "f8f60174-63ab-4578-9753-d6fd864c0f73", "value": "Is derived from"}</skos:prefLabel>
+    <skos:altLabel xml:lang="en">{"id": "776dade3-ca36-46c2-87d4-11903149ba33", "value": "IsDerivedFrom"}</skos:altLabel>
+    <skos:note xml:lang="en">{"id": "18e2e9ea-def6-4924-a850-04e93827e48e", "value": "Source: DataCite Metadata Schema 4.6, relationType IsDerivedFrom: https://datacite-metadata-schema.readthedocs.io/en/4.6/appendices/appendix-1/relationType/"}</skos:note>
+    <dcterms:identifier xml:lang="en">{"id": "bc9fe045-ab7a-4a35-bae9-3d96b20d868f", "value": "http://localhost:8000/6a2ab21f-5c61-4e5e-b8eb-ea61cfb40f5c"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/fac726c9-1b9e-48c8-ad0e-f1eadee81370">
+    <skos:prefLabel xml:lang="en">{"id": "4ac2757e-b424-4a77-9020-bca20e3f59ea", "value": "Is part of"}</skos:prefLabel>
+    <skos:altLabel xml:lang="en">{"id": "42270973-3c41-4a5e-bec9-ab75095344bd", "value": "IsPartOf"}</skos:altLabel>
+    <skos:note xml:lang="en">{"id": "256c9e22-841b-479b-971a-adf12f968029", "value": "Source: DataCite Metadata Schema 4.6, relationType IsPartOf: https://datacite-metadata-schema.readthedocs.io/en/4.6/appendices/appendix-1/relationType/"}</skos:note>
+    <dcterms:identifier xml:lang="en">{"id": "792f4b37-80dd-4d76-9f26-8738b910ce4a", "value": "http://localhost:8000/fac726c9-1b9e-48c8-ad0e-f1eadee81370"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/965fc6d5-3567-4bf4-9e0d-fb14a055a2e4">
+    <skos:prefLabel xml:lang="en">{"id": "50019c4b-d89c-4190-a1ee-2351daa92726", "value": "Is new version of"}</skos:prefLabel>
+    <skos:altLabel xml:lang="en">{"id": "3771b739-be07-4e8c-9bc9-10c93100646d", "value": "IsNewVersionOf"}</skos:altLabel>
+    <skos:note xml:lang="en">{"id": "f0c28117-fad2-4885-9939-6e30c8b7f1f1", "value": "Source: DataCite Metadata Schema 4.6, relationType IsNewVersionOf: https://datacite-metadata-schema.readthedocs.io/en/4.6/appendices/appendix-1/relationType/"}</skos:note>
+    <dcterms:identifier xml:lang="en">{"id": "06f4518e-2ced-4144-87b8-f78e68e79717", "value": "http://localhost:8000/965fc6d5-3567-4bf4-9e0d-fb14a055a2e4"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/f228278b-c77e-4274-8d2f-11a8876ac5e5">
+    <skos:prefLabel xml:lang="en">{"id": "521eba69-bd20-4c64-bd3d-0adaf450f6eb", "value": "Is variant form of"}</skos:prefLabel>
+    <skos:altLabel xml:lang="en">{"id": "4c98930b-ea1d-473c-b565-2efbed7df5b2", "value": "IsVariantFormOf"}</skos:altLabel>
+    <skos:note xml:lang="en">{"id": "c6b0d63f-97fd-498a-9963-0145aef3e29c", "value": "Source: DataCite Metadata Schema 4.6, relationType IsVariantFormOf: https://datacite-metadata-schema.readthedocs.io/en/4.6/appendices/appendix-1/relationType/"}</skos:note>
+    <dcterms:identifier xml:lang="en">{"id": "e6d3660b-08a4-40c5-9751-88c434e0c73b", "value": "http://localhost:8000/f228278b-c77e-4274-8d2f-11a8876ac5e5"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/38c16249-fd7a-400d-9ab0-c9aa4e388247">
+    <skos:prefLabel xml:lang="en">{"id": "f349c8b9-e08a-4665-9c5d-d0f2cd409f5a", "value": "Shows the same subject as"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "2af7dd79-42c3-4109-868f-c1338b6ae45a", "value": "http://localhost:8000/38c16249-fd7a-400d-9ab0-c9aa4e388247"}</dcterms:identifier>
     <skos:inScheme rdf:resource="http://localhost:8000/3f5606bd-cc32-38e7-8cd7-89e6eba4eb48"/>
   </skos:Concept>
 </rdf:RDF>

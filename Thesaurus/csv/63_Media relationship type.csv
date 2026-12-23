@@ -1,0 +1,6 @@
+Term ID,Parent Term ID,Term (En),Term (Fr),Term (Ar),Term (Pt),Alt Label(s) (En),Definition (En),Definition (Fr),Definition (Ar),Definition (Pt),Source (En),Status
+6a2ab21f-5c61-4e5e-b8eb-ea61cfb40f5c,,Is derived from,,,,IsDerivedFrom,,,,,"DataCite Metadata Schema 4.6, relationType IsDerivedFrom: https://datacite-metadata-schema.readthedocs.io/en/4.6/appendices/appendix-1/relationType/",
+fac726c9-1b9e-48c8-ad0e-f1eadee81370,,Is part of,,,,IsPartOf,,,,,"DataCite Metadata Schema 4.6, relationType IsPartOf: https://datacite-metadata-schema.readthedocs.io/en/4.6/appendices/appendix-1/relationType/",
+965fc6d5-3567-4bf4-9e0d-fb14a055a2e4,,Is new version of,,,,IsNewVersionOf,,,,,"DataCite Metadata Schema 4.6, relationType IsNewVersionOf: https://datacite-metadata-schema.readthedocs.io/en/4.6/appendices/appendix-1/relationType/",
+f228278b-c77e-4274-8d2f-11a8876ac5e5,,Is variant form of,,,,IsVariantFormOf,,,,,"DataCite Metadata Schema 4.6, relationType IsVariantFormOf: https://datacite-metadata-schema.readthedocs.io/en/4.6/appendices/appendix-1/relationType/",
+38c16249-fd7a-400d-9ab0-c9aa4e388247,,Shows the same subject as,,,,,,,,,,

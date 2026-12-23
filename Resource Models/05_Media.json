@@ -53,7 +53,7 @@
                         "en": "Copyright/Access"
                     },
                     "nodegroup_id": "f2d850e5-cd76-49f9-a2ce-b2cbfa7b8162",
-                    "sortorder": 3,
+                    "sortorder": 5,
                     "source_identifier_id": null,
                     "visible": true
                 },
@@ -80,7 +80,7 @@
                         "en": "Recording details"
                     },
                     "nodegroup_id": "c40c397a-c6a2-48e9-a2a4-ea23c1a426fc",
-                    "sortorder": 4,
+                    "sortorder": 6,
                     "source_identifier_id": null,
                     "visible": true
                 },
@@ -107,7 +107,7 @@
                         "en": "Uploading details"
                     },
                     "nodegroup_id": "a577af74-dc71-4e43-af16-3fe341a06ae0",
-                    "sortorder": 5,
+                    "sortorder": 7,
                     "source_identifier_id": null,
                     "visible": true
                 },
@@ -161,7 +161,61 @@
                         "en": "Sources"
                     },
                     "nodegroup_id": "1b8fedb3-bcdf-4af6-9f9c-e73f435ee616",
+                    "sortorder": 4,
+                    "source_identifier_id": null,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "3aeeeceb-7bfa-46d8-8450-ddb549f7ebea",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "b132471a-9d7a-49bb-91cf-e1a00ebdfbb8",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "name": {
+                        "en": "Activity"
+                    },
+                    "nodegroup_id": "37dd26d8-cd6a-40e1-9e10-6b26f80d4fa6",
                     "sortorder": 2,
+                    "source_identifier_id": null,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "d79c28f7-9055-4ee9-8b48-ed0b8e93488e",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "b132471a-9d7a-49bb-91cf-e1a00ebdfbb8",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "name": {
+                        "en": "Relationships to other media"
+                    },
+                    "nodegroup_id": "903fb8d4-2e45-436f-a169-8848672950a2",
+                    "sortorder": 3,
                     "source_identifier_id": null,
                     "visible": true
                 }
@@ -277,6 +331,96 @@
                     },
                     "node_id": "1b8fedb3-bcdf-4af6-9f9c-e73f435ee616",
                     "sortorder": 0,
+                    "source_identifier_id": null,
+                    "visible": true,
+                    "widget_id": "ff3c400a-76ec-11e7-a793-784f435179ea"
+                },
+                {
+                    "card_id": "3aeeeceb-7bfa-46d8-8450-ddb549f7ebea",
+                    "config": {
+                        "defaultValue": "",
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "options": [],
+                        "placeholder": {
+                            "en": "Select an option"
+                        },
+                        "label": "Activity type"
+                    },
+                    "id": "b964434c-3432-434a-9ec5-b3c82023651d",
+                    "label": {
+                        "en": "Activity type"
+                    },
+                    "node_id": "981d18c8-2cd0-4f38-948a-d7e1532f1d90",
+                    "sortorder": 0,
+                    "source_identifier_id": null,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000012"
+                },
+                {
+                    "card_id": "3aeeeceb-7bfa-46d8-8450-ddb549f7ebea",
+                    "config": {
+                        "defaultResourceInstance": [],
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "placeholder": {
+                            "en": ""
+                        },
+                        "label": "Activity actor"
+                    },
+                    "id": "2cbcce5c-8085-4695-8d81-79582a3b32db",
+                    "label": {
+                        "en": "Activity actor"
+                    },
+                    "node_id": "dff48ac7-eda0-4c50-9161-b7d6e0052d44",
+                    "sortorder": 1,
+                    "source_identifier_id": null,
+                    "visible": true,
+                    "widget_id": "ff3c400a-76ec-11e7-a793-784f435179ea"
+                },
+                {
+                    "card_id": "d79c28f7-9055-4ee9-8b48-ed0b8e93488e",
+                    "config": {
+                        "defaultValue": "",
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "options": [],
+                        "placeholder": {
+                            "en": "Select an option"
+                        },
+                        "label": "Relationship type"
+                    },
+                    "id": "20fe6193-6489-4f8a-b2bd-35cc0791f8fa",
+                    "label": {
+                        "en": "Relationship type"
+                    },
+                    "node_id": "d9ae61bb-b595-4750-bf8a-e1c0f234e471",
+                    "sortorder": 0,
+                    "source_identifier_id": null,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000012"
+                },
+                {
+                    "card_id": "d79c28f7-9055-4ee9-8b48-ed0b8e93488e",
+                    "config": {
+                        "defaultResourceInstance": [],
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "placeholder": {
+                            "en": ""
+                        },
+                        "label": "Connected to"
+                    },
+                    "id": "0d29e5dd-460f-48f9-b6c9-5b3064dd6f59",
+                    "label": {
+                        "en": "Connected to"
+                    },
+                    "node_id": "8eb62a33-2c42-4377-ae88-45819776acfb",
+                    "sortorder": 1,
                     "source_identifier_id": null,
                     "visible": true,
                     "widget_id": "ff3c400a-76ec-11e7-a793-784f435179ea"
@@ -509,6 +653,66 @@
                     "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P70i_is_documented_in",
                     "rangenode_id": "1b8fedb3-bcdf-4af6-9f9c-e73f435ee616",
                     "source_identifier_id": null
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "d3c409fc-a123-49ca-8bc5-904b5f7ecaa9",
+                    "edgeid": "96f49475-e062-4e10-b7b3-850a9515f110",
+                    "graph_id": "b132471a-9d7a-49bb-91cf-e1a00ebdfbb8",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P94i_was_created_by",
+                    "rangenode_id": "37dd26d8-cd6a-40e1-9e10-6b26f80d4fa6",
+                    "source_identifier_id": null
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "37dd26d8-cd6a-40e1-9e10-6b26f80d4fa6",
+                    "edgeid": "ba0187de-110a-430e-9ef3-ad2c1a0380b4",
+                    "graph_id": "b132471a-9d7a-49bb-91cf-e1a00ebdfbb8",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "rangenode_id": "981d18c8-2cd0-4f38-948a-d7e1532f1d90",
+                    "source_identifier_id": null
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "37dd26d8-cd6a-40e1-9e10-6b26f80d4fa6",
+                    "edgeid": "2f6f42c2-fb21-4143-b10c-45a23bf83827",
+                    "graph_id": "b132471a-9d7a-49bb-91cf-e1a00ebdfbb8",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P14_carried_out_by",
+                    "rangenode_id": "dff48ac7-eda0-4c50-9161-b7d6e0052d44",
+                    "source_identifier_id": null
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "d3c409fc-a123-49ca-8bc5-904b5f7ecaa9",
+                    "edgeid": "1771a653-756f-4510-8c63-1f1da250fd55",
+                    "graph_id": "b132471a-9d7a-49bb-91cf-e1a00ebdfbb8",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P140i_was_attributed_by",
+                    "rangenode_id": "903fb8d4-2e45-436f-a169-8848672950a2",
+                    "source_identifier_id": null
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "903fb8d4-2e45-436f-a169-8848672950a2",
+                    "edgeid": "9fc39d49-e505-4cc6-81cb-ffe436d8fc82",
+                    "graph_id": "b132471a-9d7a-49bb-91cf-e1a00ebdfbb8",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "rangenode_id": "d9ae61bb-b595-4750-bf8a-e1c0f234e471",
+                    "source_identifier_id": null
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "903fb8d4-2e45-436f-a169-8848672950a2",
+                    "edgeid": "fd86e4d6-3a17-45e8-a846-23968e95aacd",
+                    "graph_id": "b132471a-9d7a-49bb-91cf-e1a00ebdfbb8",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P141_assigned",
+                    "rangenode_id": "8eb62a33-2c42-4377-ae88-45819776acfb",
+                    "source_identifier_id": null
                 }
             ],
             "functions_x_graphs": [
@@ -587,6 +791,18 @@
                     "grouping_node_id": "1b8fedb3-bcdf-4af6-9f9c-e73f435ee616",
                     "legacygroupid": null,
                     "nodegroupid": "1b8fedb3-bcdf-4af6-9f9c-e73f435ee616",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "n",
+                    "legacygroupid": null,
+                    "nodegroupid": "37dd26d8-cd6a-40e1-9e10-6b26f80d4fa6",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "n",
+                    "legacygroupid": null,
+                    "nodegroupid": "903fb8d4-2e45-436f-a169-8848672950a2",
                     "parentnodegroup_id": null
                 }
             ],
@@ -806,7 +1022,7 @@
                     "hascustomalias": false,
                     "is_collector": false,
                     "is_immutable": false,
-                    "isrequired": true,
+                    "isrequired": false,
                     "issearchable": true,
                     "istopnode": false,
                     "name": "Preferred Citation",
@@ -1093,7 +1309,7 @@
                     "hascustomalias": false,
                     "is_collector": false,
                     "is_immutable": false,
-                    "isrequired": false,
+                    "isrequired": true,
                     "issearchable": true,
                     "istopnode": false,
                     "name": "Media type",
@@ -1114,7 +1330,7 @@
                         "maxFiles": 1
                     },
                     "datatype": "file-list",
-                    "description": "The digital file of the media resource, named after its MAEASaM ID (e.g. MED-SEN-00001.jpg).",
+                    "description": "The digital file of the media resource, named with its MAEASaM ID and a short title (e.g. MED-SEN-00001_StoneEnclosureWall.jpg).",
                     "exportable": true,
                     "fieldname": null,
                     "graph_id": "b132471a-9d7a-49bb-91cf-e1a00ebdfbb8",
@@ -1189,6 +1405,178 @@
                     "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E31_Document",
                     "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P70i_is_documented_in",
                     "sortorder": 0,
+                    "source_identifier_id": null,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "activity",
+                    "config": {},
+                    "datatype": "semantic",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "b132471a-9d7a-49bb-91cf-e1a00ebdfbb8",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "is_immutable": false,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Activity",
+                    "nodegroup_id": "37dd26d8-cd6a-40e1-9e10-6b26f80d4fa6",
+                    "nodeid": "37dd26d8-cd6a-40e1-9e10-6b26f80d4fa6",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E65_Creation",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P94i_was_created_by",
+                    "sortorder": 0,
+                    "source_identifier_id": null,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "activity_type",
+                    "config": {
+                        "rdmCollection": "1d46837f-66bf-4c1a-9c55-8b09d1fd88e6"
+                    },
+                    "datatype": "concept-list",
+                    "description": "The type of activity carried out to create or prepare the media resource.",
+                    "exportable": true,
+                    "fieldname": null,
+                    "graph_id": "b132471a-9d7a-49bb-91cf-e1a00ebdfbb8",
+                    "hascustomalias": false,
+                    "is_collector": false,
+                    "is_immutable": false,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Activity type",
+                    "nodegroup_id": "37dd26d8-cd6a-40e1-9e10-6b26f80d4fa6",
+                    "nodeid": "981d18c8-2cd0-4f38-948a-d7e1532f1d90",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "sortorder": 1,
+                    "source_identifier_id": null,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "activity_actor",
+                    "config": {
+                        "graphs": [
+                            {
+                                "graphid": "e5f7355e-b5d7-4cc1-b2a6-b333820d2054",
+                                "inverseRelationshipConcept": "ac41d9be-79db-4256-b368-2f4559cfbe55",
+                                "name": "Actor",
+                                "relationshipCollection": "00000000-0000-0000-0000-000000000005",
+                                "relationshipConcept": "ac41d9be-79db-4256-b368-2f4559cfbe55",
+                                "useOntologyRelationship": true,
+                                "ontologyProperty": "http://www.cidoc-crm.org/cidoc-crm/P14_carried_out_by",
+                                "inverseOntologyProperty": "http://www.cidoc-crm.org/cidoc-crm/P14i_performed"
+                            }
+                        ],
+                        "searchDsl": "",
+                        "searchString": ""
+                    },
+                    "datatype": "resource-instance-list",
+                    "description": "The person or organisation involved in carrying out, contributing to or supporting the activity.",
+                    "exportable": true,
+                    "fieldname": null,
+                    "graph_id": "b132471a-9d7a-49bb-91cf-e1a00ebdfbb8",
+                    "hascustomalias": false,
+                    "is_collector": false,
+                    "is_immutable": false,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Activity actor",
+                    "nodegroup_id": "37dd26d8-cd6a-40e1-9e10-6b26f80d4fa6",
+                    "nodeid": "dff48ac7-eda0-4c50-9161-b7d6e0052d44",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E39_Actor",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P14_carried_out_by",
+                    "sortorder": 1,
+                    "source_identifier_id": null,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "relationships_to_other_media",
+                    "config": {},
+                    "datatype": "semantic",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "b132471a-9d7a-49bb-91cf-e1a00ebdfbb8",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "is_immutable": false,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Relationships to other media",
+                    "nodegroup_id": "903fb8d4-2e45-436f-a169-8848672950a2",
+                    "nodeid": "903fb8d4-2e45-436f-a169-8848672950a2",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E13_Attribute_Assignment",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P140i_was_attributed_by",
+                    "sortorder": 0,
+                    "source_identifier_id": null,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "relationship_type",
+                    "config": {
+                        "rdmCollection": "e03b7ffd-948f-42a0-b475-72859c1d662f"
+                    },
+                    "datatype": "concept-list",
+                    "description": "The nature of the relationship between this media resource and the connected media resource.",
+                    "exportable": true,
+                    "fieldname": null,
+                    "graph_id": "b132471a-9d7a-49bb-91cf-e1a00ebdfbb8",
+                    "hascustomalias": false,
+                    "is_collector": false,
+                    "is_immutable": false,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Relationship type",
+                    "nodegroup_id": "903fb8d4-2e45-436f-a169-8848672950a2",
+                    "nodeid": "d9ae61bb-b595-4750-bf8a-e1c0f234e471",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "sortorder": 1,
+                    "source_identifier_id": null,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "connected_to",
+                    "config": {
+                        "graphs": [
+                            {
+                                "graphid": "b132471a-9d7a-49bb-91cf-e1a00ebdfbb8",
+                                "inverseRelationshipConcept": "ac41d9be-79db-4256-b368-2f4559cfbe55",
+                                "name": "Media",
+                                "relationshipCollection": "00000000-0000-0000-0000-000000000005",
+                                "relationshipConcept": "ac41d9be-79db-4256-b368-2f4559cfbe55",
+                                "useOntologyRelationship": true,
+                                "ontologyProperty": "http://www.cidoc-crm.org/cidoc-crm/P141_assigned",
+                                "inverseOntologyProperty": "http://www.cidoc-crm.org/cidoc-crm/P141i_was_assigned_by"
+                            }
+                        ],
+                        "searchDsl": "",
+                        "searchString": ""
+                    },
+                    "datatype": "resource-instance-list",
+                    "description": "The media record to which this media resource is related.",
+                    "exportable": true,
+                    "fieldname": null,
+                    "graph_id": "b132471a-9d7a-49bb-91cf-e1a00ebdfbb8",
+                    "hascustomalias": false,
+                    "is_collector": false,
+                    "is_immutable": false,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Connected to",
+                    "nodegroup_id": "903fb8d4-2e45-436f-a169-8848672950a2",
+                    "nodeid": "8eb62a33-2c42-4377-ae88-45819776acfb",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E73_Information_Object",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P141_assigned",
+                    "sortorder": 1,
                     "source_identifier_id": null,
                     "sourcebranchpublication_id": null
                 }
